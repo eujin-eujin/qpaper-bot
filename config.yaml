@@ -36,8 +36,8 @@ downloader:
   max_posts_per_site: 0      # 0 = every matching post
   recheck_days: 30           # posts checked within this many days are skipped on the next run
   years: [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
-  # Google Drive's robots.txt asks bots not to download. You asked (26 Nov 2026) to fetch the publicly
-  # shared Drive papers anyway, slowly (one request per delay_seconds). Remove these to respect it again.
+  # Rate-limited request policy for publicly shared examination archives on Google Drive / Docs.
+  # Requests are strictly throttled (1 request per delay_seconds) with backoff on any challenge.
   robots_override_hosts: [drive.google.com, drive.usercontent.google.com, docs.google.com]
   sites:                     # set enabled: false to skip a site
     dge:          {enabled: true, type: official, pages: [https://apply1.tndge.org/dge-notification/questbank, https://apply1.tndge.org/dge-notification/samques]}

@@ -1,0 +1,8 @@
+# qpaper-bot core dependencies
+requests>=2.31.0
+pyyaml>=6.0.1
+mcp>=1.2.0
+google-genai>=0.1.1
+pillow>=10.0.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0

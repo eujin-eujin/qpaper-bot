@@ -1,0 +1,5014 @@
+[
+ {
+  "ex": "1.1",
+  "no": "1",
+  "text": "Find $A \\times B$, $A \\times A$ and $B \\times A$ \\n (i) $A = \\{2, -2, 3\\}$ and $B = \\{1, -4\\}$ \\n (ii) $A = B = \\{p, q\\}$ \\n (iii) $A = \\{m, n\\}$; $B = \\emptyset$",
+  "opts": null,
+  "page": 12
+ },
+ {
+  "ex": "1.1",
+  "no": "2",
+  "text": "Let $A = \\{1, 2, 3\\}$ and $B = \\{x \\mid x \\text{ is a prime number less than } 10\\}$. Find $A \\times B$ and $B \\times A$.",
+  "opts": null,
+  "page": 12
+ },
+ {
+  "ex": "1.1",
+  "no": "3",
+  "text": "If $B \\times A = \\{(-2, 3), (-2, 4), (0, 3), (0, 4), (3, 3), (3, 4)\\}$ find $A$ and $B$.",
+  "opts": null,
+  "page": 12
+ },
+ {
+  "ex": "1.1",
+  "no": "4",
+  "text": "If $A = \\{5, 6\\}$, $B = \\{4, 5, 6\\}$, $C = \\{5, 6, 7\\}$, Show that $A \\times A = (B \\times B) \\cap (C \\times C)$.",
+  "opts": null,
+  "page": 12
+ },
+ {
+  "ex": "1.1",
+  "no": "5",
+  "text": "Given $A = \\{1, 2, 3\\}$, $B = \\{2, 3, 5\\}$, $C = \\{3, 4\\}$ and $D = \\{1, 3, 5\\}$, check if $(A \\cap C) \\times (B \\cap D) = (A \\times B) \\cap (C \\times D)$ is true?",
+  "opts": null,
+  "page": 12
+ },
+ {
+  "ex": "1.1",
+  "no": "6",
+  "text": "Let $A = \\{x \\in \\mathbb{W} \\mid x < 2\\}$, $B = \\{x \\in \\mathbb{N} \\mid 1 < x \\le 4\\}$ and $C = \\{3, 5\\}$. Verify that \\n (i) $A \\times (B \\cup C) = (A \\times B) \\cup (A \\times C)$ \\n (ii) $A \\times (B \\cap C) = (A \\times B) \\cap (A \\times C)$ \\n (iii) $(A \\cup B) \\times C = (A \\times C) \\cup (B \\times C)$",
+  "opts": null,
+  "page": 12
+ },
+ {
+  "ex": "1.1",
+  "no": "7",
+  "text": "Let $A = $ The set of all natural numbers less than 8, $B = $ The set of all prime numbers less than 8, $C = $ The set of even prime number. Verify that \\n (i) $(A \\cap B) \\times C = (A \\times C) \\cap (B \\times C)$ \\n (ii) $A \\times (B - C) = (A \\times B) - (A \\times C)$",
+  "opts": null,
+  "page": 12
+ },
+ {
+  "ex": "1.2",
+  "no": "1",
+  "text": "Let $A = \\{1,2,3,7\\}$ and $B = \\{3,0,-1,7\\}$, which of the following are relation from $A$ to $B$? (i) $R_1 = \\{(2,1), (7,1)\\}$ (ii) $R_2 = \\{(-1,1)\\}$ (iii) $R_3 = \\{(2,-1), (7,7), (1,3)\\}$ (iv) $R_4 = \\{(7,-1), (0,3), (3,3), (0,7)\\}$",
+  "opts": null,
+  "page": 15
+ },
+ {
+  "ex": "1.2",
+  "no": "2",
+  "text": "Let $A = \\{1,2,3,4,...,45\\}$ and $R$ be the relation defined as \"square is of a number\" on $A$. Write $R$ as a subset of $A \\times A$. Also, find the domain and range of $R$.",
+  "opts": null,
+  "page": 15
+ },
+ {
+  "ex": "1.2",
+  "no": "3",
+  "text": "A Relation $R$ is given by the set $\\{(x,y) / y = x + 3, x \\in \\{0,1,2,3,4,5\\}\\}$. Determine its domain and range.",
+  "opts": null,
+  "page": 15
+ },
+ {
+  "ex": "1.2",
+  "no": "4",
+  "text": "Represent each of the given relations by (a) an arrow diagram, (b) a graph and (c) a set in roster form, wherever possible. (i) $\\{(x,y) | x = 2y, x \\in \\{2,3,4,5\\}, y \\in \\{1,2,3,4\\}\\}$ (ii) $\\{(x,y) | y = x+3, x, y \\text{ are natural numbers} < 10\\}$",
+  "opts": null,
+  "page": 15
+ },
+ {
+  "ex": "1.2",
+  "no": "5",
+  "text": "A company has four categories of employees given by Assistants $(A)$, Clerks $(C)$, Managers $(M)$ and an Executive Officer $(E)$. The company provide ₹10,000, ₹25,000, ₹50,000 and ₹1,00,000 as salaries to the people who work in the categories",
+  "opts": null,
+  "page": 15
+ },
+ {
+  "ex": "1.3",
+  "no": "1",
+  "text": "Let $f = \\{(x, y) \\mid x, y \\in \\mathbb{N}$ and $y = 2x\\}$ be a relation on $\\mathbb{N}$. Find the domain, co-domain and range. Is this relation a function?",
+  "opts": null,
+  "page": 19
+ },
+ {
+  "ex": "1.3",
+  "no": "2",
+  "text": "Let $X = \\{3, 4, 6, 8\\}$. Determine whether the relation $R = \\{(x, f(x)) \\mid x \\in X, f(x) = x^2 + 1\\}$ is a function from $X$ to $\\mathbb{N}$?",
+  "opts": null,
+  "page": 19
+ },
+ {
+  "ex": "1.3",
+  "no": "3",
+  "text": "Given the function $f: x \\to x^2 - 5x + 6$, evaluate (i) $f(-1)$ (ii) $f(2a)$ (iii) $f(2)$ (iv) $f(x-1)$",
+  "opts": null,
+  "page": 20
+ },
+ {
+  "ex": "1.3",
+  "no": "4",
+  "text": "A graph representing the function $f(x)$ is given in Fig.1.16 it is clear that $f(9) = 2$. (i) Find the following values of the function (a) $f(0)$ (b) $f(7)$ (c) $f(2)$ (d) $f(10)$ (ii) For what value of $x$ is $f(x) = 1$? (iii) Describe the following (i) Domain (ii) Range. (iv) What is the image of 6 under $f$?",
+  "opts": null,
+  "page": 20
+ },
+ {
+  "ex": "1.3",
+  "no": "5",
+  "text": "Let $f(x) = 2x+5$. If $x \\neq 0$ then find $\\frac{f(x+2) - f(2)}{x}$.",
+  "opts": null,
+  "page": 20
+ },
+ {
+  "ex": "1.3",
+  "no": "6",
+  "text": "A function $f$ is defined by $f(x) = 2x - 3$ (i) find $\\frac{f(0) + f(1)}{2}$. (ii) find $x$ such that $f(x) = 0$. (iii) find $x$ such that $f(x) = x$. (iv) find $x$ such that $f(x) = f(1-x)$.",
+  "opts": null,
+  "page": 20
+ },
+ {
+  "ex": "1.3",
+  "no": "7",
+  "text": "An open box is to be made from a square piece of material, 24 cm on a side, by cutting equal squares from the corners and turning up the sides as shown (Fig.1.17). Express the volume $V$ of the box as a function of $x$.",
+  "opts": null,
+  "page": 20
+ },
+ {
+  "ex": "1.3",
+  "no": "8",
+  "text": "A function $f$ is defined by $f(x) = 3 - 2x$. Find $x$ such that $f(x^2) = (f(x))^2$.",
+  "opts": null,
+  "page": 20
+ },
+ {
+  "ex": "1.3",
+  "no": "9",
+  "text": "A plane is flying at a speed of 500 km per hour. Express the distance ‘d’ travelled by the plane as function of time $t$ in hours.",
+  "opts": null,
+  "page": 20
+ },
+ {
+  "ex": "1.3",
+  "no": "10",
+  "text": "The data in the adjacent table depicts the length of a person forehand and their corresponding height. Based on this data, a student finds a relationship between the height $(y)$ and the forehand length$(x)$ as $y = ax + b$, where $a, b$ are constants. (i) Check if this relation is a function. (ii) Find $a$ and $b$.",
+  "opts": null,
+  "page": 20
+ },
+ {
+  "ex": "1.4",
+  "no": "1",
+  "text": "Determine whether the graph given below represent functions. Give reason for your answers concerning each graph.\\n(i) \\n(ii) \\n(iii) \\n(iv)",
+  "opts": null,
+  "page": 30
+ },
+ {
+  "ex": "1.4",
+  "no": "2",
+  "text": "Let $f: A \\to B$ be a function defined by $f(x) = \\frac{x}{2} - 1$, where $A = \\{2, 4, 6, 10, 12\\}$, $B = \\{0, 1, 2, 4, 5, 9\\}$. Represent $f$ by (i) set of ordered pairs (ii) a table (iii) an arrow diagram (iv) a graph",
+  "opts": null,
+  "page": 31
+ },
+ {
+  "ex": "1.4",
+  "no": "3",
+  "text": "Represent the function $f = \\{(1, 2), (2, 2), (3, 2), (4, 3), (5, 4)\\}$ through (i) an arrow diagram (ii) a table form (iii) a graph",
+  "opts": null,
+  "page": 31
+ },
+ {
+  "ex": "1.4",
+  "no": "4",
+  "text": "Show that the function $f: \\mathbb{N} \\to \\mathbb{N}$ defined by $f(x) = 2x - 1$ is one-one but not onto.",
+  "opts": null,
+  "page": 31
+ },
+ {
+  "ex": "1.4",
+  "no": "5",
+  "text": "Show that the function $f: \\mathbb{N} \\to \\mathbb{N}$ defined by $f(m) = m^2 + m + 3$ is one-one function.",
+  "opts": null,
+  "page": 31
+ },
+ {
+  "ex": "1.4",
+  "no": "6",
+  "text": "Let $A = \\{1, 2, 3, 4\\}$ and $B = \\mathbb{N}$. Let $f: A \\to B$ be defined by $f(x) = x^3$ then, (i) find the range of $f$ (ii) identify the type of function",
+  "opts": null,
+  "page": 31
+ },
+ {
+  "ex": "1.4",
+  "no": "7",
+  "text": "In each of the following cases state whether the function is bijective or not. Justify your answer. (i) $f: \\mathbb{R} \\to \\mathbb{R}$ defined by $f(x) = 2x + 1$ (ii) $f: \\mathbb{R} \\to \\mathbb{R}$ defined by $f(x) = 3 - 4x^2$",
+  "opts": null,
+  "page": 31
+ },
+ {
+  "ex": "1.4",
+  "no": "8",
+  "text": "Let $A = \\{-1, 1\\}$ and $B = \\{0, 2\\}$. If the function $f: A \\to B$ defined by $f(x) = ax + b$ is an onto function? Find $a$ and $b$.",
+  "opts": null,
+  "page": 31
+ },
+ {
+  "ex": "1.4",
+  "no": "9",
+  "text": "If the function $f$ is defined by $f(x) = \\begin{cases} x+2; & x > 1 \\\\ 2; & -1 \\le x \\le 1 \\\\ x-1; & -3 < x < -1 \\end{cases}$ find the values of (i) $f(3)$ (ii) $f(0)$ (iii) $f(-1.5)$ (iv) $f(2) + f(-2)$",
+  "opts": null,
+  "page": 31
+ },
+ {
+  "ex": "1.4",
+  "no": "10",
+  "text": "A function $f: [-5, 9] \\to \\mathbb{R}$ is defined as follows: $f(x) = \\begin{cases} 6x+1; & -5 \\le x < 2 \\\\ 5x^2 - 1; & 2 \\le x < 6 \\\\ 3x - 4; & 6 \\le x \\le 9 \\end{cases}$. Find (i) $f(-3) + f(2)$ (ii) $f(7) - f(1)$ (iii) $2f(4) + f(8)$ (iv) $\\frac{2f(-2) - f(6)}{f(4) + f(-2)}$",
+  "opts": null,
+  "page": 31
+ },
+ {
+  "ex": "1.4",
+  "no": "11",
+  "text": "The distance $S$ an object travels under the influence of gravity in time $t$ seconds is given by $S(t) = \\frac{1}{2}gt^2 + at + b$ where, ($g$ is the acceleration due to gravity), $a$, $b$ are constants. Verify wheather the function $S(t)$ is one-one or not.",
+  "opts": null,
+  "page": 31
+ },
+ {
+  "ex": "1.4",
+  "no": "12",
+  "text": "The function $t$ which maps temperature in Celsius ($C$) into temperature in Fahrenheit ($F$) is defined by $t(C) = F$ where $F = \\frac{9}{5}C + 32$. Find, (i) $t(0)$ (ii) $t(28)$ (iii) $t(-10)$ (iv) the value of $C$ when $t(C) = 212$ (v) the temperature when the Celsius value is equal to the Farenheit value.",
+  "opts": null,
+  "page": 31
+ },
+ {
+  "ex": "1.5",
+  "no": "1",
+  "text": "Using the functions $f$ and $g$ given below, find $f \\circ g$ and $g \\circ f$. Check whether $f \\circ g = g \\circ f$. (i) $f(x) = x - 6, g(x) = x^2$ (ii) $f(x) = \\frac{2}{x}, g(x) = 2x^2 - 1$ (iii) $f(x) = \\frac{x + 6}{3}, g(x) = 3 - x$ (iv) $f(x) = 3 + x, g(x) = x - 4$ (v) $f(x) = 4x^2 - 1, g(x) = 1 + x$",
+  "opts": null,
+  "page": 37
+ },
+ {
+  "ex": "1.5",
+  "no": "2",
+  "text": "Find the value of $k$, such that $f \\circ g = g \\circ f$ (i) $f(x) = 3x + 2, g(x) = 6x - k$ (ii) $f(x) = 2x - k, g(x) = 4x + 5$",
+  "opts": null,
+  "page": 37
+ },
+ {
+  "ex": "1.5",
+  "no": "3",
+  "text": "If $f(x) = 2x - 1, g(x) = \\frac{x + 1}{2}$, show that $f \\circ g = g \\circ f = x$",
+  "opts": null,
+  "page": 37
+ },
+ {
+  "ex": "1.5",
+  "no": "4",
+  "text": "If $f(x) = x^2 - 1, g(x) = x - 2$ find $a$, if $g \\circ f(a) = 1$.",
+  "opts": null,
+  "page": 37
+ },
+ {
+  "ex": "1.5",
+  "no": "5",
+  "text": "Let $A, B, C \\subseteq \\mathbb{N}$ and a function $f: A \\to B$ be defined by $f(x) = 2x + 1$ and $g: B \\to C$ be defined by $g(x) = x^2$. Find the range of $f \\circ g$ and $g \\circ f$.",
+  "opts": null,
+  "page": 37
+ },
+ {
+  "ex": "1.5",
+  "no": "6",
+  "text": "Let $f(x) = x^2 - 1$. Find (i) $f \\circ f$ (ii) $f \\circ f \\circ f$",
+  "opts": null,
+  "page": 37
+ },
+ {
+  "ex": "1.5",
+  "no": "7",
+  "text": "If $f: \\mathbb{R} \\to \\mathbb{R}$ and $g: \\mathbb{R} \\to \\mathbb{R}$ are defined by $f(x) = x^5$ and $g(x) = x^4$ then check if $f, g$ are one-one and $f \\circ g$ is one-one?",
+  "opts": null,
+  "page": 37
+ },
+ {
+  "ex": "1.5",
+  "no": "8",
+  "text": "Consider the functions $f(x)$, $g(x)$, $h(x)$ as given below. Show that $(f \\circ g) \\circ h = f \\circ (g \\circ h)$ in each case. (i) $f(x) = x-1$, $g(x) = 3x+1$ and $h(x) = x^2$ (ii) $f(x) = x^2$, $g(x) = 2x$ and $h(x) = x+4$ (iii) $f(x) = x-4$, $g(x) = x^2$ and $h(x) = 3x-5$",
+  "opts": null,
+  "page": 38
+ },
+ {
+  "ex": "1.5",
+  "no": "9",
+  "text": "Let $f = \\{(-1,3), (0,-1), (2,-9)\\}$ be a linear function from $\\mathbb{Z}$ into $\\mathbb{Z}$. Find $f(x)$.",
+  "opts": null,
+  "page": 38
+ },
+ {
+  "ex": "1.5",
+  "no": "10",
+  "text": "In electrical circuit theory, a circuit $C(t)$ is called a linear circuit if it satisfies the superposition principle given by $C(at_1+bt_2) = aC(t_1) + bC(t_2)$, where $a, b$ are constants. Show that the circuit $C(t) = 3t$ is linear.",
+  "opts": null,
+  "page": 38
+ },
+ {
+  "ex": "1.6",
+  "no": "1",
+  "text": "If $n(A \\times B) = 6$ and $A = \\{1,3\\}$ then $n(B)$ is",
+  "opts": [
+   "1",
+   "2",
+   "3",
+   "6"
+  ],
+  "page": 38
+ },
+ {
+  "ex": "1.6",
+  "no": "2",
+  "text": "$A = \\{a,b,p\\}$, $B = \\{2,3\\}$, $C = \\{p,q,r,s\\}$ then $n[(A \\cup C) \\times B]$ is",
+  "opts": [
+   "8",
+   "20",
+   "12",
+   "16"
+  ],
+  "page": 38
+ },
+ {
+  "ex": "1.6",
+  "no": "3",
+  "text": "If $A = \\{1,2\\}$, $B = \\{1,2,3,4\\}$, $C = \\{5,6\\}$ and $D = \\{5, 6, 7, 8\\}$ then state which of the following statement is true.",
+  "opts": [
+   "(A \\times C) \\subset (B \\times D)",
+   "(B \\times D) \\subset (A \\times C)",
+   "(A \\times B) \\subset (A \\times D)",
+   "(D \\times A) \\subset (B \\times A)"
+  ],
+  "page": 38
+ },
+ {
+  "ex": "1.6",
+  "no": "4",
+  "text": "If there are 1024 relations from a set $A = \\{1, 2, 3, 4, 5\\}$ to a set $B$, then the number of elements in $B$ is",
+  "opts": [
+   "3",
+   "2",
+   "4",
+   "8"
+  ],
+  "page": 38
+ },
+ {
+  "ex": "1.6",
+  "no": "5",
+  "text": "The range of the relation $R = \\{(x,x^2) \\mid x \\text{ is a prime number less than } 13\\}$ is",
+  "opts": [
+   "\\{2,3,5,7\\}",
+   "\\{2,3,5,7,11\\}",
+   "\\{4,9,25,49,121\\}",
+   "\\{1,4,9,25,49,121\\}"
+  ],
+  "page": 38
+ },
+ {
+  "ex": "1.6",
+  "no": "6",
+  "text": "If the ordered pairs $(a+2,4)$ and $(5,2a+b)$ are equal then $(a,b)$ is",
+  "opts": [
+   "(2, -2)",
+   "(5,1)",
+   "(2,3)",
+   "(3, -2)"
+  ],
+  "page": 38
+ },
+ {
+  "ex": "1.6",
+  "no": "7",
+  "text": "Let $n(A) = m$ and $n(B) = n$ then the total number of non-empty relations that can be defined from $A$ to $B$ is",
+  "opts": [
+   "$m^n$",
+   "$n^m$",
+   "$2^{mn} - 1$",
+   "$2^{mn}$"
+  ],
+  "page": 38
+ },
+ {
+  "ex": "1.6",
+  "no": "8",
+  "text": "If $\\{(a,8), (6,b)\\}$ represents an identity function, then the value of $a$ and $b$ are respectively",
+  "opts": [
+   "(8,6)",
+   "(8,8)",
+   "(6,8)",
+   "(6,6)"
+  ],
+  "page": 38
+ },
+ {
+  "ex": "1.6",
+  "no": "9",
+  "text": "Let $A = \\{1,2,3,4\\}$ and $B = \\{4,8,9,10\\}$. A function $f : A \\to B$ given by $f = \\{(1,4),(2,8),(3,9),(4,10)\\}$ is a",
+  "opts": [
+   "Many-one function",
+   "Identity function",
+   "One-to-one function",
+   "Into function"
+  ],
+  "page": 39
+ },
+ {
+  "ex": "1.6",
+  "no": "10",
+  "text": "If $f(x) = 2x^2$ and $g(x) = \\frac{1}{3x}$, then $f \\circ g$ is",
+  "opts": [
+   "$\\frac{3}{2x^2}$",
+   "$\\frac{2}{3x^2}$",
+   "$\\frac{2}{9x^2}$",
+   "$\\frac{1}{6x^2}$"
+  ],
+  "page": 39
+ },
+ {
+  "ex": "1.6",
+  "no": "11",
+  "text": "If $f : A \\to B$ is a bijective function and if $n(B) = 7$, then $n(A)$ is equal to",
+  "opts": [
+   "7",
+   "49",
+   "1",
+   "14"
+  ],
+  "page": 39
+ },
+ {
+  "ex": "1.6",
+  "no": "12",
+  "text": "Let $f$ and $g$ be two functions given by $f = \\{(0,1),(2,0),(3,-4),(4,2),(5,7)\\}$ $g = \\{(0,2),(1,0),(2,4),(-4,2),(7,0)\\}$ then the range of $f \\circ g$ is",
+  "opts": [
+   "\\{0,2,3,4,5\\}",
+   "\\{-4,1,0,2,7\\}",
+   "\\{1,2,3,4,5\\}",
+   "\\{0,1,2\\}"
+  ],
+  "page": 39
+ },
+ {
+  "ex": "1.6",
+  "no": "13",
+  "text": "Let $f(x) = \\sqrt{1+x^2}$ then",
+  "opts": [
+   "$f(xy) = f(x).f(y)$",
+   "$f(xy) \\geq f(x).f(y)$",
+   "$f(xy) \\leq f(x).f(y)$",
+   "None of these"
+  ],
+  "page": 39
+ },
+ {
+  "ex": "1.6",
+  "no": "14",
+  "text": "If $g = \\{(1,1),(2,3),(3,5),(4,7)\\}$ is a function given by $g(x) = \\alpha x + \\beta$ then the values of $\\alpha$ and $\\beta$ are",
+  "opts": [
+   "(-1,2)",
+   "(2, -1)",
+   "(-1, -2)",
+   "(1,2)"
+  ],
+  "page": 39
+ },
+ {
+  "ex": "1.6",
+  "no": "15",
+  "text": "$f(x) = (x+1)^3 - (x-1)^3$ represents a function which is",
+  "opts": [
+   "linear",
+   "cubic",
+   "reciprocal",
+   "quadratic"
+  ],
+  "page": 39
+ },
+ {
+  "ex": "Unit Exercise - 1",
+  "no": "1",
+  "text": "If the ordered pairs $(x^2 - 3x, y^2 + 4y)$ and $(-2,5)$ are equal, then find $x$ and $y$.",
+  "opts": null,
+  "page": 39
+ },
+ {
+  "ex": "Unit Exercise - 1",
+  "no": "2",
+  "text": "The cartesian product $A \\times A$ has 9 elements among which $(-1, 0)$ and $(0,1)$ are found. Find the set $A$ and the remaining elements of $A \\times A$.",
+  "opts": null,
+  "page": 39
+ },
+ {
+  "ex": "Unit Exercise - 1",
+  "no": "3",
+  "text": "Given that $f(x) = \\begin{cases} \\sqrt{x-1} & x \\geq 1 \\\\ 4 & x < 1 \\end{cases}$. Find (i) $f(0)$ (ii) $f(3)$ (iii) $f(a + 1)$ in terms of $a$.(Given that $a \\geq 0$)",
+  "opts": null,
+  "page": 39
+ },
+ {
+  "ex": "Unit Exercise - 1",
+  "no": "4",
+  "text": "Let $A = \\{9,10,11,12,13,14,15,16,17\\}$ and let $f : A \\to N$ be defined by $f(n) =$ the highest prime factor of $n \\in A$. Write $f$ as a set of ordered pairs and find the range of $f$.",
+  "opts": null,
+  "page": 39
+ },
+ {
+  "ex": "2.1",
+  "no": "1",
+  "text": "Find all positive integers, when divided by 3 leaves remainder 2.",
+  "opts": null,
+  "page": 48
+ },
+ {
+  "ex": "2.1",
+  "no": "2",
+  "text": "A man has 532 flower pots. He wants to arrange them in rows such that each row contains 21 flower pots. Find the number of completed rows and how many flower pots are left over.",
+  "opts": null,
+  "page": 48
+ },
+ {
+  "ex": "2.1",
+  "no": "3",
+  "text": "Prove that the product of two consecutive positive integers is divisible by 2.",
+  "opts": null,
+  "page": 49
+ },
+ {
+  "ex": "2.1",
+  "no": "4",
+  "text": "When the positive integers $a$, $b$ and $c$ are divided by 13, the respective remainders are 9, 7 and 10. Show that $a+b+c$ is divisible by 13.",
+  "opts": null,
+  "page": 49
+ },
+ {
+  "ex": "2.1",
+  "no": "5",
+  "text": "Prove that square of any integer leaves the remainder either 0 or 1 when divided by 4.",
+  "opts": null,
+  "page": 49
+ },
+ {
+  "ex": "2.1",
+  "no": "6",
+  "text": "Use Euclid's Division Algorithm to find the Highest Common Factor (HCF) of\n(i) 340 and 412\n(ii) 867 and 255\n(iii) 10224 and 9648\n(iv) 84, 90 and 120",
+  "opts": null,
+  "page": 49
+ },
+ {
+  "ex": "2.1",
+  "no": "7",
+  "text": "Find the largest number which divides 1230 and 1926 leaving remainder 12 in each case.",
+  "opts": null,
+  "page": 49
+ },
+ {
+  "ex": "2.1",
+  "no": "8",
+  "text": "If $d$ is the Highest Common Factor of 32 and 60, find $x$ and $y$ satisfying $d = 32x + 60y$.",
+  "opts": null,
+  "page": 49
+ },
+ {
+  "ex": "2.1",
+  "no": "9",
+  "text": "A positive integer when divided by 88 gives the remainder 61. What will be the remainder when the same number is divided by 11?",
+  "opts": null,
+  "page": 49
+ },
+ {
+  "ex": "2.1",
+  "no": "10",
+  "text": "Prove that two consecutive positive integers are always coprime.",
+  "opts": null,
+  "page": 49
+ },
+ {
+  "ex": "2.2",
+  "no": "1",
+  "text": "For what values of natural number $n$, $4^n$ can end with the digit 6?",
+  "opts": null,
+  "page": 52
+ },
+ {
+  "ex": "2.2",
+  "no": "2",
+  "text": "If $m$, $n$ are natural numbers, for what values of $m$, does $2^n \\times 5^m$ ends in 5?",
+  "opts": null,
+  "page": 52
+ },
+ {
+  "ex": "2.2",
+  "no": "3",
+  "text": "Find the HCF of 252525 and 363636.",
+  "opts": null,
+  "page": 52
+ },
+ {
+  "ex": "2.2",
+  "no": "4",
+  "text": "If $13824 = 2^a \\times 3^b$ then find $a$ and $b$.",
+  "opts": null,
+  "page": 52
+ },
+ {
+  "ex": "2.2",
+  "no": "5",
+  "text": "If $p_1^{x_1} \\times p_2^{x_2} \\times p_3^{x_3} \\times p_4^{x_4} = 113400$ where $p_1, p_2, p_3, p_4$ are primes in ascending order and $x_1, x_2, x_3, x_4$ are integers, find the value of $p_1, p_2, p_3, p_4$ and $x_1, x_2, x_3, x_4$.",
+  "opts": null,
+  "page": 52
+ },
+ {
+  "ex": "2.2",
+  "no": "6",
+  "text": "Find the LCM and HCF of 408 and 170 by applying the fundamental theorem of arithmetic.",
+  "opts": null,
+  "page": 52
+ },
+ {
+  "ex": "2.2",
+  "no": "7",
+  "text": "Find the greatest number consisting of 6 digits which is exactly divisible by 24,15,36?",
+  "opts": null,
+  "page": 52
+ },
+ {
+  "ex": "2.2",
+  "no": "8",
+  "text": "What is the smallest number that when divided by three numbers such as 35, 56 and 91 leaves remainder 7 in each case?",
+  "opts": null,
+  "page": 52
+ },
+ {
+  "ex": "2.2",
+  "no": "9",
+  "text": "Find the least number that is divisible by the first ten natural numbers.",
+  "opts": null,
+  "page": 52
+ },
+ {
+  "ex": "2.3",
+  "no": "1",
+  "text": "Find the least positive value of $x$ such that (i) $71 \\equiv x \\pmod 8$ (ii) $78 + x \\equiv 3 \\pmod 5$ (iii) $89 \\equiv (x + 3) \\pmod 4$ (iv) $96 \\equiv \\frac{x}{7} \\pmod 5$ (v) $5x \\equiv 4 \\pmod 6$",
+  "opts": null,
+  "page": 57
+ },
+ {
+  "ex": "2.3",
+  "no": "2",
+  "text": "If $x$ is congruent to 13 modulo 17 then $7x - 3$ is congruent to which number modulo 17?",
+  "opts": null,
+  "page": 57
+ },
+ {
+  "ex": "2.3",
+  "no": "3",
+  "text": "Solve $5x \\equiv 4 \\pmod 6$",
+  "opts": null,
+  "page": 57
+ },
+ {
+  "ex": "2.3",
+  "no": "4",
+  "text": "Solve $3x - 2 \\equiv 0 \\pmod{11}$",
+  "opts": null,
+  "page": 57
+ },
+ {
+  "ex": "2.3",
+  "no": "5",
+  "text": "What is the time 100 hours after 7 a.m.?",
+  "opts": null,
+  "page": 57
+ },
+ {
+  "ex": "2.3",
+  "no": "6",
+  "text": "What is the time 15 hours before 11 p.m.?",
+  "opts": null,
+  "page": 57
+ },
+ {
+  "ex": "2.3",
+  "no": "7",
+  "text": "Today is Tuesday. My uncle will come after 45 days. In which day my uncle will be coming?",
+  "opts": null,
+  "page": 57
+ },
+ {
+  "ex": "2.3",
+  "no": "8",
+  "text": "Prove that $2^n + 6 \\times 9^n$ is always divisible by 7 for any positive integer $n$.",
+  "opts": null,
+  "page": 57
+ },
+ {
+  "ex": "2.3",
+  "no": "9",
+  "text": "Find the remainder when $2^{81}$ is divided by 17.",
+  "opts": null,
+  "page": 57
+ },
+ {
+  "ex": "2.3",
+  "no": "10",
+  "text": "The duration of flight travel from Chennai to London through British Airlines is approximately 11 hours. The airplane begins its journey on Sunday at 23:30 hours. If the time at Chennai is four and half hours ahead to that of London's time, then find the time at London, when will the flight lands at London Airport.",
+  "opts": null,
+  "page": 58
+ },
+ {
+  "ex": "2.4",
+  "no": "1",
+  "text": "Find the next three terms of the following sequence.\n(i) $8, 24, 72, \\dots$\n(ii) $5, 1, -3, \\dots$\n(iii) $\\frac{1}{4}, \\frac{2}{9}, \\frac{3}{16}, \\dots$",
+  "opts": null,
+  "page": 61
+ },
+ {
+  "ex": "2.4",
+  "no": "2",
+  "text": "Find the first four terms of the sequences whose $n^{th}$ terms are given by\n(i) $a_n = n^3 - 2$\n(ii) $a_n = (-1)^{n+1}n(n+1)$\n(iii) $a_n = 2n^2 - 6$",
+  "opts": null,
+  "page": 61
+ },
+ {
+  "ex": "2.4",
+  "no": "3",
+  "text": "Find the $n^{th}$ term of the following sequences\n(i) $2, 5, 10, 17, \\dots$\n(ii) $0, \\frac{1}{2}, \\frac{2}{3}, \\dots$\n(iii) $3, 8, 13, 18, \\dots$",
+  "opts": null,
+  "page": 61
+ },
+ {
+  "ex": "2.4",
+  "no": "4",
+  "text": "Find the indicated terms of the sequences whose $n^{th}$ terms are given by\n(i) $a_n = \\frac{5n}{n+2}; a_6$ and $a_{13}$\n(ii) $a_n = -(n^2 - 4); a_4$ and $a_{11}$",
+  "opts": null,
+  "page": 61
+ },
+ {
+  "ex": "2.4",
+  "no": "5",
+  "text": "Find $a_8$ and $a_{15}$ whose $n^{th}$ term is $a_n = \\begin{cases} \\frac{n^2 - 1}{n + 3} ; n \\text{ is even, } n \\in \\mathbb{N} \\\\ \\frac{n^2}{2n + 1} ; n \\text{ is odd, } n \\in \\mathbb{N} \\end{cases}$",
+  "opts": null,
+  "page": 61
+ },
+ {
+  "ex": "2.4",
+  "no": "6",
+  "text": "If $a_1 = 1, a_2 = 1$ and $a_n = 2a_{n-1} + a_{n-2}, n \\ge 3, n \\in \\mathbb{N}$, then find the first six terms of the sequence.",
+  "opts": null,
+  "page": 61
+ },
+ {
+  "ex": "2.5",
+  "no": "1",
+  "text": "Check whether the following sequences are in A.P.\n(i) $a-3, a-5, a-7, \\dots$ (ii) $\\frac{1}{2}, \\frac{1}{3}, \\frac{1}{4}, \\frac{1}{5}, \\dots$ (iii) $9, 13, 17, 21, 25, \\dots$\n(iv) $\\frac{-1}{3}, 0, \\frac{1}{3}, \\frac{2}{3}, \\dots$ (v) $1, -1, 1, -1, 1, \\dots$",
+  "opts": null,
+  "page": 67
+ },
+ {
+  "ex": "2.5",
+  "no": "2",
+  "text": "First term $a$ and common difference $d$ are given below. Find the corresponding A.P.\n(i) $a = 5, d = 6$ (ii) $a = 7, d = -5$ (iii) $a = \\frac{3}{4}, d = \\frac{1}{2}$",
+  "opts": null,
+  "page": 67
+ },
+ {
+  "ex": "2.5",
+  "no": "3",
+  "text": "Find the first term and common difference of the Arithmetic Progressions whose $n^{\\text{th}}$ terms are given below\n(i) $t_n = -3 + 2n$ \n(ii) $t_n = 4 - 7n$",
+  "opts": null,
+  "page": 68
+ },
+ {
+  "ex": "2.5",
+  "no": "4",
+  "text": "Find the $19^{\\text{th}}$ term of an A.P. $-11, -15, -19, \\dots$",
+  "opts": null,
+  "page": 68
+ },
+ {
+  "ex": "2.5",
+  "no": "5",
+  "text": "Which term of an A.P. $16, 11, 6, 1, \\dots$ is $-54$ ?",
+  "opts": null,
+  "page": 68
+ },
+ {
+  "ex": "2.5",
+  "no": "6",
+  "text": "Find the middle term(s) of an A.P. $9, 15, 21, 27, \\dots, 183$.",
+  "opts": null,
+  "page": 68
+ },
+ {
+  "ex": "2.5",
+  "no": "7",
+  "text": "If nine times ninth term is equal to the fifteen times fifteenth term, show that six times twenty fourth term is zero.",
+  "opts": null,
+  "page": 68
+ },
+ {
+  "ex": "2.5",
+  "no": "8",
+  "text": "If $3 + k, 18 - k, 5k + 1$ are in A.P. then find $k$.",
+  "opts": null,
+  "page": 68
+ },
+ {
+  "ex": "2.5",
+  "no": "9",
+  "text": "Find $x, y$ and $z$, given that the numbers $x, 10, y, 24, z$ are in A.P.",
+  "opts": null,
+  "page": 68
+ },
+ {
+  "ex": "2.5",
+  "no": "10",
+  "text": "In a theatre, there are 20 seats in the front row and 30 rows were allotted. Each successive row contains two additional seats than its front row. How many seats are there in the last row?",
+  "opts": null,
+  "page": 68
+ },
+ {
+  "ex": "2.5",
+  "no": "11",
+  "text": "The sum of three consecutive terms that are in A.P. is 27 and their product is 288. Find the three terms.",
+  "opts": null,
+  "page": 68
+ },
+ {
+  "ex": "2.5",
+  "no": "12",
+  "text": "The ratio of $6^{\\text{th}}$ and $8^{\\text{th}}$ term of an A.P. is 7:9. Find the ratio of $9^{\\text{th}}$ term to $13^{\\text{th}}$ term.",
+  "opts": null,
+  "page": 68
+ },
+ {
+  "ex": "2.5",
+  "no": "13",
+  "text": "In a winter season let us take the temperature of Ooty from Monday to Friday to be in A.P. The sum of temperatures from Monday to Wednesday is $0^{\\circ}$ C and the sum of the temperatures from Wednesday to Friday is $18^{\\circ}$ C. Find the temperature on each of the five days.",
+  "opts": null,
+  "page": 68
+ },
+ {
+  "ex": "2.5",
+  "no": "14",
+  "text": "Priya earned ₹15,000 in the first month. Thereafter her salary increased by ₹1500 per year. Her expenses are ₹13,000 during the first month and the expenses increases by ₹900 per year. How long will it take for her to save ₹20,000 per month.",
+  "opts": null,
+  "page": 68
+ },
+ {
+  "ex": "2.6",
+  "no": "1",
+  "text": "Find the sum of the following (i) 3, 7, 11,... up to 40 terms. (ii) 102, 97, 92,... up to 27 terms. (iii) $6 + 13 + 20 + \\cdots + 97$",
+  "opts": null,
+  "page": 73
+ },
+ {
+  "ex": "2.6",
+  "no": "2",
+  "text": "How many consecutive odd integers beginning with 5 will sum to 480?",
+  "opts": null,
+  "page": 73
+ },
+ {
+  "ex": "2.6",
+  "no": "3",
+  "text": "Find the sum of first 28 terms of an A.P. whose $n^{th}$ term is $4n - 3$.",
+  "opts": null,
+  "page": 73
+ },
+ {
+  "ex": "2.6",
+  "no": "4",
+  "text": "The sum of first $n$ terms of a certain series is given as $2n^2 - 3n$. Show that the series is an A.P.",
+  "opts": null,
+  "page": 73
+ },
+ {
+  "ex": "2.6",
+  "no": "5",
+  "text": "The $104^{th}$ term and $4^{th}$ term of an A.P. are 125 and 0. Find the sum of first 35 terms.",
+  "opts": null,
+  "page": 73
+ },
+ {
+  "ex": "2.6",
+  "no": "6",
+  "text": "Find the sum of all odd positive integers less than 450.",
+  "opts": null,
+  "page": 73
+ },
+ {
+  "ex": "2.6",
+  "no": "7",
+  "text": "Find the sum of all natural numbers between 602 and 902 which are not divisible by 4.",
+  "opts": null,
+  "page": 73
+ },
+ {
+  "ex": "2.6",
+  "no": "8",
+  "text": "Raghu wish to buy a laptop. He can buy it by paying ₹40,000 cash or by giving it in 10 installments as ₹4800 in the first month, ₹4750 in the second month, ₹4700 in the third month and so on. If he pays the money in this fashion, find (i) total amount paid in 10 installments. (ii) how much extra amount that he has to pay than the cost?",
+  "opts": null,
+  "page": 73
+ },
+ {
+  "ex": "2.6",
+  "no": "9",
+  "text": "A man repays a loan of ₹65,000 by paying ₹400 in the first month and then increasing the payment by ₹300 every month. How long will it take for him to clear the loan?",
+  "opts": null,
+  "page": 73
+ },
+ {
+  "ex": "2.6",
+  "no": "10",
+  "text": "A brick staircase has a total of 30 steps. The bottom step requires 100 bricks. Each successive step requires two bricks less than the previous step. (i) How many bricks are required for the top most step? (ii) How many bricks are required to build the stair case?",
+  "opts": null,
+  "page": 73
+ },
+ {
+  "ex": "2.6",
+  "no": "11",
+  "text": "If $S_1, S_2, S_3, \\dots, S_m$ are the sums of $n$ terms of $m$ A.P.'s whose first terms are $1, 2, 3, \\dots, m$ and whose common differences are $1, 3, 5, \\dots, (2m - 1)$ respectively, then show that $S_1 + S_2 + S_3 + \\cdots + S_m = \\frac{1}{2}mn(mn + 1)$.",
+  "opts": null,
+  "page": 73
+ },
+ {
+  "ex": "2.6",
+  "no": "12",
+  "text": "Find the sum $\\left[ \\frac{a-b}{a+b} + \\frac{3a-2b}{a+b} + \\frac{5a-3b}{a+b} + \\dots \\text{to } 12 \\text{ terms} \\right]$.",
+  "opts": null,
+  "page": 73
+ },
+ {
+  "ex": "2.7",
+  "no": "1",
+  "text": "Which of the following sequences are in G.P.? (i) 3, 9, 27, 81,... (ii) 4, 44, 444, 4444,... (iii) 0.5, 0.05, 0.005,... (iv) $1/3, 1/6, 1/12,...$ (v) 1, -5, 25, -125,... (vi) 120, 60, 30, 18,... (vii) $16, 4, 1, 1/4,...$",
+  "opts": null,
+  "page": 78
+ },
+ {
+  "ex": "2.7",
+  "no": "2",
+  "text": "Write the first three terms of the G.P. whose first term and the common ratio are given below. (i) $a = 6, r = 3$ (ii) $a = \\sqrt{2}, r = \\sqrt{2}$ (iii) $a = 1000, r = 2/5$",
+  "opts": null,
+  "page": 78
+ },
+ {
+  "ex": "2.7",
+  "no": "3",
+  "text": "In a G.P. 729, 243, 81,... find $t_7$.",
+  "opts": null,
+  "page": 78
+ },
+ {
+  "ex": "2.7",
+  "no": "4",
+  "text": "Find $x$ so that $x + 6, x + 12$ and $x + 15$ are consecutive terms of a Geometric Progression.",
+  "opts": null,
+  "page": 78
+ },
+ {
+  "ex": "2.7",
+  "no": "5",
+  "text": "Find the number of terms in the following G.P. (i) 4, 8, 16,..., 8192? (ii) $1/3, 1/9, 1/27,..., 1/2187$",
+  "opts": null,
+  "page": 78
+ },
+ {
+  "ex": "2.7",
+  "no": "6",
+  "text": "In a G.P. the $9^{\\text{th}}$ term is 32805 and $6^{\\text{th}}$ term is 1215. Find the $12^{\\text{th}}$ term.",
+  "opts": null,
+  "page": 79
+ },
+ {
+  "ex": "2.7",
+  "no": "7",
+  "text": "Find the $10^{\\text{th}}$ term of a G.P. whose $8^{\\text{th}}$ term is 768 and the common ratio is 2.",
+  "opts": null,
+  "page": 79
+ },
+ {
+  "ex": "2.7",
+  "no": "8",
+  "text": "If $a$, $b$, $c$ are in A.P. then show that $3^a, 3^b, 3^c$ are in G.P.",
+  "opts": null,
+  "page": 79
+ },
+ {
+  "ex": "2.7",
+  "no": "9",
+  "text": "In a G.P. the product of three consecutive terms is 27 and the sum of the product of two terms taken at a time is $\\frac{57}{2}$. Find the three terms.",
+  "opts": null,
+  "page": 79
+ },
+ {
+  "ex": "2.7",
+  "no": "10",
+  "text": "A man joined a company as Assistant Manager. The company gave him a starting salary of ₹60,000 and agreed to increase his salary 5% annually. What will be his salary after 5 years?",
+  "opts": null,
+  "page": 79
+ },
+ {
+  "ex": "2.7",
+  "no": "11",
+  "text": "Sivamani is attending an interview for a job and the company gave two offers to him.\nOffer A: ₹20,000 to start with followed by a guaranteed annual increase of 6% for the first 5 years.\nOffer B: ₹22,000 to start with followed by a guaranteed annual increase of 3% for the first 5 years.\nWhat is his salary in the $4^{\\text{th}}$ year with respect to the offers $A$ and $B$?",
+  "opts": null,
+  "page": 79
+ },
+ {
+  "ex": "2.7",
+  "no": "12",
+  "text": "If $a$, $b$, $c$ are three consecutive terms of an A.P. and $x$, $y$, $z$ are three consecutive terms of a G.P. then prove that $x^{b-c} \\times y^{c-a} \\times z^{a-b} = 1$.",
+  "opts": null,
+  "page": 79
+ },
+ {
+  "ex": "2.8",
+  "no": "1",
+  "text": "Find the sum of first n terms of the G.P. (i) $5, -3, \\frac{9}{5}, -\\frac{27}{25}, \\dots$ (ii) $256, 64, 16, \\dots$",
+  "opts": null,
+  "page": 82
+ },
+ {
+  "ex": "2.8",
+  "no": "2",
+  "text": "Find the sum of first six terms of the G.P. $5, 15, 45, \\dots$",
+  "opts": null,
+  "page": 82
+ },
+ {
+  "ex": "2.8",
+  "no": "3",
+  "text": "Find the first term of the G.P. whose common ratio 5 and whose sum to first 6 terms is 46872.",
+  "opts": null,
+  "page": 82
+ },
+ {
+  "ex": "2.8",
+  "no": "4",
+  "text": "Find the sum to infinity of (i) $9 + 3 + 1 + \\dots$ (ii) $21 + 14 + \\frac{28}{3} + \\dots$",
+  "opts": null,
+  "page": 82
+ },
+ {
+  "ex": "2.8",
+  "no": "5",
+  "text": "If the first term of an infinite G.P. is 8 and its sum to infinity is $\\frac{32}{3}$ then find the common ratio.",
+  "opts": null,
+  "page": 82
+ },
+ {
+  "ex": "2.8",
+  "no": "6",
+  "text": "Find the sum to n terms of the series (i) $0.4 + 0.44 + 0.444 + \\dots$ to n terms (ii) $3 + 33 + 333 + \\dots$ to n terms",
+  "opts": null,
+  "page": 82
+ },
+ {
+  "ex": "2.8",
+  "no": "7",
+  "text": "Find the sum of the Geometric series $3 + 6 + 12 + \\dots + 1536$.",
+  "opts": null,
+  "page": 82
+ },
+ {
+  "ex": "2.8",
+  "no": "8",
+  "text": "Kumar writes a letter to four of his friends. He asks each one of them to copy the letter and mail to four different persons with the instruction that they continue the process similarly. Assuming that the process is unaltered and it costs ₹2 to mail one letter, find the amount spent on postage when $8^{th}$ set of letters is mailed.",
+  "opts": null,
+  "page": 82
+ },
+ {
+  "ex": "2.8",
+  "no": "9",
+  "text": "Find the rational form of the number $0.1\\overline{23}$.",
+  "opts": null,
+  "page": 82
+ },
+ {
+  "ex": "2.8",
+  "no": "10",
+  "text": "If $S_n = (x + y) + (x^2 + xy + y^2) + (x^3 + x^2y + xy^2 + y^3) + \\dots n$ terms then prove that $(x - y)S_n = \\left[ \\frac{x^2(x^n - 1)}{x - 1} - \\frac{y^2(y^n - 1)}{y - 1} \\right]$",
+  "opts": null,
+  "page": 82
+ },
+ {
+  "ex": "2.9",
+  "no": "1",
+  "text": "Find the sum of the following series\n(i) $1 + 2 + 3 + \\dots + 60$\n(ii) $3 + 6 + 9 + \\dots + 96$\n(iii) $51 + 52 + 53 + \\dots + 92$\n(iv) $1 + 4 + 9 + 16 + \\dots + 225$\n(v) $6^2 + 7^2 + 8^2 + \\dots + 21^2$\n(vi) $10^3 + 11^3 + 12^3 + \\dots + 20^3$\n(vii) $1 + 3 + 5 + \\dots + 71$",
+  "opts": null,
+  "page": 87
+ },
+ {
+  "ex": "2.9",
+  "no": "2",
+  "text": "If $1 + 2 + 3 + \\dots + k = 325$, then find $1^3 + 2^3 + 3^3 + \\dots + k^3$.",
+  "opts": null,
+  "page": 87
+ },
+ {
+  "ex": "2.9",
+  "no": "3",
+  "text": "If $1^3 + 2^3 + 3^3 + \\dots + k^3 = 44100$ then find $1 + 2 + 3 + \\dots + k$.",
+  "opts": null,
+  "page": 87
+ },
+ {
+  "ex": "2.9",
+  "no": "4",
+  "text": "How many terms of the series $1^3 + 2^3 + 3^3 + \\dots$ should be taken to get the sum 14400?",
+  "opts": null,
+  "page": 87
+ },
+ {
+  "ex": "2.9",
+  "no": "5",
+  "text": "The sum of the cubes of the first $n$ natural numbers is 2025, then find the value of $n$.",
+  "opts": null,
+  "page": 87
+ },
+ {
+  "ex": "2.9",
+  "no": "6",
+  "text": "Rekha has 15 square colour papers of sizes $10\\text{ cm}, 11\\text{ cm}, 12\\text{ cm}, \\dots, 24\\text{ cm}$. How much area can be decorated with these colour papers?",
+  "opts": null,
+  "page": 87
+ },
+ {
+  "ex": "2.9",
+  "no": "7",
+  "text": "Find the sum of the series $(2^3 - 1^3) + (4^3 - 3^3) + (6^3 - 5^3) + \\dots$ to\n(i) $n$ terms (ii) 8 terms",
+  "opts": null,
+  "page": 87
+ },
+ {
+  "ex": "2.10",
+  "no": "1",
+  "text": "Euclid’s division lemma states that for positive integers a and b, there exist unique integers q and r such that a = bq + r, where r must satisfy.",
+  "opts": [
+   "1 < r < b",
+   "0 < r < b",
+   "0 ≤ r < b",
+   "0 < r ≤ b"
+  ],
+  "page": 88
+ },
+ {
+  "ex": "2.10",
+  "no": "2",
+  "text": "Using Euclid’s division lemma, if the cube of any positive integer is divided by 9 then the possible remainders are",
+  "opts": [
+   "0, 1, 8",
+   "1, 4, 8",
+   "0, 1, 3",
+   "1, 3, 5"
+  ],
+  "page": 88
+ },
+ {
+  "ex": "2.10",
+  "no": "3",
+  "text": "If the HCF of 65 and 117 is expressible in the form of $65m - 117$, then the value of m is",
+  "opts": [
+   "4",
+   "2",
+   "1",
+   "3"
+  ],
+  "page": 88
+ },
+ {
+  "ex": "2.10",
+  "no": "4",
+  "text": "The sum of the exponents of the prime factors in the prime factorization of 1729 is",
+  "opts": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "page": 88
+ },
+ {
+  "ex": "2.10",
+  "no": "5",
+  "text": "The least number that is divisible by all the numbers from 1 to 10 (both inclusive) is",
+  "opts": [
+   "2025",
+   "5220",
+   "5025",
+   "2520"
+  ],
+  "page": 88
+ },
+ {
+  "ex": "2.10",
+  "no": "6",
+  "text": "$7^{4k} \\equiv$ _____ (mod 100)",
+  "opts": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "page": 88
+ },
+ {
+  "ex": "2.10",
+  "no": "7",
+  "text": "Given $F_1 = 1, F_2 = 3$ and $F_n = F_{n-1} + F_{n-2}$ then $F_5$ is",
+  "opts": [
+   "3",
+   "5",
+   "8",
+   "11"
+  ],
+  "page": 88
+ },
+ {
+  "ex": "2.10",
+  "no": "8",
+  "text": "The first term of an arithmetic progression is unity and the common difference is 4. Which of the following will be a term of this A.P.",
+  "opts": [
+   "4551",
+   "10091",
+   "7881",
+   "13531"
+  ],
+  "page": 88
+ },
+ {
+  "ex": "2.10",
+  "no": "9",
+  "text": "If 6 times of 6th term of an A.P. is equal to 7 times the 7th term, then the 13th term of the A.P. is",
+  "opts": [
+   "0",
+   "6",
+   "7",
+   "13"
+  ],
+  "page": 88
+ },
+ {
+  "ex": "2.10",
+  "no": "10",
+  "text": "An A.P. consists of 31 terms. If its 16th term is m, then the sum of all the terms of this A.P. is",
+  "opts": [
+   "16 m",
+   "62 m",
+   "31 m",
+   "$\\frac{31}{2}$ m"
+  ],
+  "page": 88
+ },
+ {
+  "ex": "2.10",
+  "no": "11",
+  "text": "In an A.P., the first term is 1 and the common difference is 4. How many terms of the A.P. must be taken for their sum to be equal to 120?",
+  "opts": [
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "page": 88
+ },
+ {
+  "ex": "2.10",
+  "no": "12",
+  "text": "If $A = 2^{65}$ and $B = 2^{64} + 2^{63} + 2^{62} + \\dots + 2^0$ which of the following is true?",
+  "opts": [
+   "B is $2^{64}$ more than A",
+   "A and B are equal",
+   "B is larger than A by 1",
+   "A is larger than B by 1"
+  ],
+  "page": 88
+ },
+ {
+  "ex": "2.10",
+  "no": "13",
+  "text": "The next term of the sequence $\\frac{3}{16}, \\frac{1}{8}, \\frac{1}{12}, \\frac{1}{18}, \\dots$ is",
+  "opts": [
+   "(A) $\\frac{1}{24}$",
+   "(B) $\\frac{1}{27}$",
+   "(C) $\\frac{2}{3}$",
+   "(D) $\\frac{1}{81}$"
+  ],
+  "page": 89
+ },
+ {
+  "ex": "2.10",
+  "no": "14",
+  "text": "If the sequence $t_1, t_2, t_3, \\dots$ are in A.P. then the sequence $t_6, t_{12}, t_{18}, \\dots$ is",
+  "opts": [
+   "(A) a Geometric Progression",
+   "(B) an Arithmetic Progression",
+   "(C) neither an Arithmetic Progression nor a Geometric Progression",
+   "(D) a constant sequence"
+  ],
+  "page": 89
+ },
+ {
+  "ex": "2.10",
+  "no": "15",
+  "text": "The value of $(1^3 + 2^3 + 3^3 + \\dots + 15^3) - (1 + 2 + 3 + \\dots + 15)$ is",
+  "opts": [
+   "(A) 14400",
+   "(B) 14200",
+   "(C) 14280",
+   "(D) 14520"
+  ],
+  "page": 89
+ },
+ {
+  "ex": "Unit Exercise 2",
+  "no": "1",
+  "text": "Prove that $n^2 - n$ divisible by 2 for every positive integer $n$.",
+  "opts": null,
+  "page": 89
+ },
+ {
+  "ex": "Unit Exercise 2",
+  "no": "2",
+  "text": "A milk man has 175 litres of cow’s milk and 105 litres of buffalow’s milk. He wishes to sell the milk by filling the two types of milk in cans of equal capacity. Calculate the following (i) Capacity of a can (ii) Number of cans of cow’s milk (iii) Number of cans of buffalow’s milk.",
+  "opts": null,
+  "page": 89
+ },
+ {
+  "ex": "Unit Exercise 2",
+  "no": "3",
+  "text": "When the positive integers $a, b$ and $c$ are divided by 13 the respective remainders are 9, 7 and 10. Find the remainder when $a + 2b + 3c$ is divided by 13.",
+  "opts": null,
+  "page": 89
+ },
+ {
+  "ex": "Unit Exercise 2",
+  "no": "4",
+  "text": "Show that 107 is of the form $4q + 3$ for any integer $q$.",
+  "opts": null,
+  "page": 89
+ },
+ {
+  "ex": "Unit Exercise 2",
+  "no": "5",
+  "text": "If $(m + 1)^{th}$ term of an A.P. is twice the $(n + 1)^{th}$ term, then prove that $(3m+1)^{th}$ term is twice the $(m + n + 1)^{th}$ term.",
+  "opts": null,
+  "page": 89
+ },
+ {
+  "ex": "Unit Exercise 2",
+  "no": "6",
+  "text": "Find the $12^{th}$ term from the last term of the A. P $-2, -4, -6, \\dots -100$.",
+  "opts": null,
+  "page": 89
+ },
+ {
+  "ex": "Unit Exercise 2",
+  "no": "7",
+  "text": "Two A.P.’s have the same common difference. The first term of one A.P. is 2 and that of the other is 7. Show that the difference between their $10^{th}$ terms is the same as the difference between their $21^{st}$ terms, which is the same as the difference between any two corresponding terms.",
+  "opts": null,
+  "page": 89
+ },
+ {
+  "ex": "Unit Exercise 2",
+  "no": "8",
+  "text": "A man saved ₹16500 in ten years. In each year after the first he saved ₹100 more than he did in the preceding year. How much did he save in the first year?",
+  "opts": null,
+  "page": 89
+ },
+ {
+  "ex": "Unit Exercise 2",
+  "no": "9",
+  "text": "Find the G.P. in which the $2^{nd}$ term is $\\sqrt{6}$ and the $6^{th}$ term is $9\\sqrt{6}$.",
+  "opts": null,
+  "page": 89
+ },
+ {
+  "ex": "Unit Exercise 2",
+  "no": "10",
+  "text": "The value of a motor cycle depreciates at the rate of 15% per year. What will be the value of the motor cycle 3 year hence, which is now purchased for ₹ 45,000?",
+  "opts": null,
+  "page": 89
+ },
+ {
+  "ex": "3.1",
+  "no": "1",
+  "text": "Solve the following system of linear equations in three variables (i) $x + y + z = 5$; $2x - y + z = 9$; $x - 2y + 3z = 16$ (ii) $\\frac{1}{x} - \\frac{2}{y} + 4 = 0$; $\\frac{1}{y} - \\frac{1}{z} + 1 = 0$; $\\frac{2}{z} + \\frac{3}{x} = 14$ (iii) $x + 20 = \\frac{3y}{2} + 10 = 2z + 5 = 110 - (y + z)$",
+  "opts": null,
+  "page": 98
+ },
+ {
+  "ex": "3.1",
+  "no": "2",
+  "text": "Discuss the nature of solutions of the following system of equations\n(i) $x + 2y - z = 6$; $-3x - 2y + 5z = -12$; $x - 2z = 3$\n(ii) $2y + z = 3(-x + 1)$; $-x + 3y - z = -4$; $3x + 2y + z = -\\frac{1}{2}$\n(iii) $\\frac{y + z}{4} = \\frac{z + x}{3} = \\frac{x + y}{2}$; $x + y + z = 27$",
+  "opts": null,
+  "page": 99
+ },
+ {
+  "ex": "3.1",
+  "no": "3",
+  "text": "Vani, her father and her grand father have an average age of 53. One-half of her grand father’s age plus one-third of her father’s age plus one fourth of Vani’s age is 65. Four years ago if Vani’s grandfather was four times as old as Vani then how old are they all now ?",
+  "opts": null,
+  "page": 99
+ },
+ {
+  "ex": "3.1",
+  "no": "4",
+  "text": "The sum of the digits of a three-digit number is 11. If the digits are reversed, the new number is 46 more than five times the former number. If the hundreds digit plus twice the tens digit is equal to the units digit, then find the original three digit number ?",
+  "opts": null,
+  "page": 99
+ },
+ {
+  "ex": "3.1",
+  "no": "5",
+  "text": "There are 12 pieces of five, ten and twenty rupee currencies whose total value is ₹105. When first 2 sorts are interchanged in their numbers its value will be increased by ₹20. Find the number of currencies in each sort.",
+  "opts": null,
+  "page": 99
+ },
+ {
+  "ex": "3.2",
+  "no": "1",
+  "text": "Find the GCD of the given polynomials\n(i) $x^4 + 3x^3 - x - 3$, $x^3 + x^2 - 5x + 3$\n(ii) $x^4 - 1$, $x^3 - 11x^2 + x - 11$\n(iii) $3x^4 + 6x^3 - 12x^2 - 24x$, $4x^4 + 14x^3 + 8x^2 - 8x$\n(iv) $3x^3 + 3x^2 + 3x + 3$, $6x^3 + 12x^2 + 6x + 12$",
+  "opts": null,
+  "page": 102
+ },
+ {
+  "ex": "3.2",
+  "no": "2",
+  "text": "Find the LCM of the given expressions.\n(i) $4x^2y, 8x^3y^2$\n(ii) $9a^3b^2, 12a^2b^2c$\n(iii) $16m, 12m^2n^2, 8n^2$\n(iv) $p^2 - 3p + 2, p^2 - 4$\n(v) $2x^2 - 5x - 3, 4x^2 - 36$\n(vi) $(2x^2 - 3xy)^2, (4x - 6y)^3, 8x^3 - 27y^3$",
+  "opts": null,
+  "page": 103
+ },
+ {
+  "ex": "3.3",
+  "no": "1",
+  "text": "Find the LCM and GCD for the following and verify that $f(x) \\times g(x) = LCM \\times GCD$\n(i) $21x^2y, 35xy^2$\n(ii) $(x^3 - 1)(x + 1), (x^3 + 1)$\n(iii) $(x^2y + xy^2), (x^2 + xy)$",
+  "opts": null,
+  "page": 103
+ },
+ {
+  "ex": "3.3",
+  "no": "2",
+  "text": "Find the LCM of each pair of the following polynomials\n(i) $a^2 + 4a - 12, a^2 - 5a + 6$ whose $GCD$ is $a - 2$\n(ii) $x^4 - 27a^3x, (x - 3a)^2$ whose $GCD$ is $(x - 3a)$",
+  "opts": null,
+  "page": 103
+ },
+ {
+  "ex": "3.3",
+  "no": "3",
+  "text": "Find the GCD of each pair of the following polynomials\n(i) $12(x^4 - x^3)$, $8(x^4 - 3x^3 + 2x^2)$ whose LCM is $24x^3(x - 1)(x - 2)$\n(ii) $(x^3 + y^3)$, $(x^4 + x^2y^2 + y^4)$ whose LCM is $(x^3 + y^3)(x^2 + xy + y^2)$",
+  "opts": null,
+  "page": 104
+ },
+ {
+  "ex": "3.3",
+  "no": "4",
+  "text": "Given the LCM and GCD of the two polynomials $p(x)$ and $q(x)$ find the unknown polynomial in the following table\nS.No. | LCM | GCD | $p(x)$ | $q(x)$\n(i) | $a^3 - 10a^2 + 11a + 70$ | $a - 7$ | $a^2 - 12a + 35$ | ?\n(ii) | $(x^4 - y^4)(x^4 + x^2y^2 + y^4)$ | $(x^2 - y^2)$ | ? | $(x^4 - y^4)(x^2 + y^2 - xy)$",
+  "opts": null,
+  "page": 104
+ },
+ {
+  "ex": "3.4",
+  "no": "1",
+  "text": "Reduce each of the following rational expressions to its lowest form. (i) $\\frac{x^2 - 1}{x^2 + x}$ (ii) $\\frac{x^2 - 11x + 18}{x^2 - 4x + 4}$ (iii) $\\frac{9x^2 + 81x}{x^3 + 8x^2 - 9x}$ (iv) $\\frac{p^2 - 3p - 40}{2p^3 - 24p^2 + 64p}$",
+  "opts": null,
+  "page": 105
+ },
+ {
+  "ex": "3.4",
+  "no": "2",
+  "text": "Find the excluded values, if any of the following expressions. (i) $\\frac{y}{y^2 - 25}$ (ii) $\\frac{t}{t^2 - 5t + 6}$ (iii) $\\frac{x^2 + 6x + 8}{x^2 + x - 2}$ (iv) $\\frac{x^3 - 27}{x^3 + x^2 - 6x}$",
+  "opts": null,
+  "page": 105
+ },
+ {
+  "ex": "3.5",
+  "no": "1",
+  "text": "Simplify (i) $\\frac{4x^2y}{2z^2} \\times \\frac{6xz^3}{20y^4}$ (ii) $\\frac{p^2 - 10p + 21}{p - 7} \\times \\frac{p^2 + p - 12}{(p - 3)^2}$ (iii) $\\frac{5t^3}{4t - 8} \\times \\frac{6t - 12}{10t}$",
+  "opts": null,
+  "page": 107
+ },
+ {
+  "ex": "3.5",
+  "no": "2",
+  "text": "Simplify (i) $\\frac{x + 4}{3x + 4y} \\times \\frac{9x^2 - 16y^2}{2x^2 + 3x - 20}$ (ii) $\\frac{x^3 - y^3}{3x^2 + 9xy + 6y^2} \\times \\frac{x^2 + 2xy + y^2}{x^2 - y^2}$",
+  "opts": null,
+  "page": 107
+ },
+ {
+  "ex": "3.5",
+  "no": "3",
+  "text": "Simplify (i) $\\frac{2a^2 + 5a + 3}{2a^2 + 7a + 6} \\div \\frac{a^2 + 6a + 5}{-5a^2 - 35a - 50}$ (ii) $\\frac{b^2 + 3b - 28}{b^2 + 4b + 4} \\div \\frac{b^2 - 49}{b^2 - 5b - 14}$ (iii) $\\frac{x + 2}{4y} \\div \\frac{x^2 - x - 6}{12y^2}$ (iv) $\\frac{12t^2 - 22t + 8}{3t} \\div \\frac{3t^2 + 2t - 8}{2t^2 + 4t}$",
+  "opts": null,
+  "page": 107
+ },
+ {
+  "ex": "3.5",
+  "no": "4",
+  "text": "If $x = \\frac{a^2 + 3a - 4}{3a^2 - 3}$ and $y = \\frac{a^2 + 2a - 8}{2a^2 - 2a - 4}$ find the value of $x^2y^{-2}$.",
+  "opts": null,
+  "page": 107
+ },
+ {
+  "ex": "3.5",
+  "no": "5",
+  "text": "If a polynomial $p(x) = x^2 - 5x - 14$ is divided by another polynomial $q(x)$ we get $\\frac{x - 7}{x + 2}$, find $q(x)$.",
+  "opts": null,
+  "page": 107
+ },
+ {
+  "ex": "3.6",
+  "no": "1",
+  "text": "Simplify (i) $\\frac{x(x + 1)}{x - 2} + \\frac{x(1 - x)}{x - 2}$ (ii) $\\frac{x + 2}{x + 3} + \\frac{x - 1}{x - 2}$ (iii) $\\frac{x^3}{x - y} + \\frac{y^3}{y - x}$",
+  "opts": null,
+  "page": 109
+ },
+ {
+  "ex": "3.6",
+  "no": "2",
+  "text": "Simplify (i) $\\frac{(2x + 1)(x - 2)}{x - 4} - \\frac{(2x^2 - 5x + 2)}{x - 4}$ (ii) $\\frac{4x}{x^2 - 1} - \\frac{x + 1}{x - 1}$",
+  "opts": null,
+  "page": 109
+ },
+ {
+  "ex": "3.6",
+  "no": "3",
+  "text": "Subtract $\\frac{1}{x^2 + 2}$ from $\\frac{2x^3 + x^2 + 3}{(x^2 + 2)^2}$",
+  "opts": null,
+  "page": 109
+ },
+ {
+  "ex": "3.6",
+  "no": "4",
+  "text": "Which rational expression should be subtracted from $\\frac{x^2 + 6x + 8}{x^3 + 8}$ to get $\\frac{3}{x^2 - 2x + 4}$",
+  "opts": null,
+  "page": 109
+ },
+ {
+  "ex": "3.6",
+  "no": "5",
+  "text": "If $A = \\frac{2x + 1}{2x - 1}$, $B = \\frac{2x - 1}{2x + 1}$ find $\\frac{1}{A - B} - \\frac{2B}{A^2 - B^2}$",
+  "opts": null,
+  "page": 109
+ },
+ {
+  "ex": "3.6",
+  "no": "6",
+  "text": "If $A = \\frac{x}{x + 1}$, $B = \\frac{1}{x + 1}$, prove that $\\frac{(A + B)^2 + (A - B)^2}{A \\div B} = \\frac{2(x^2 + 1)}{x(x + 1)^2}$",
+  "opts": null,
+  "page": 109
+ },
+ {
+  "ex": "3.6",
+  "no": "7",
+  "text": "Pari needs 4 hours to complete a work. His friend Yuvan needs 6 hours to complete the same work. How long will it take to complete if they work together?",
+  "opts": null,
+  "page": 109
+ },
+ {
+  "ex": "3.6",
+  "no": "8",
+  "text": "Iniya bought 50 kg of fruits consisting of apples and bananas. She paid twice as much per kg for the apple as she did for the banana. If Iniya bought ₹ 1800 worth of apples and ₹ 600 worth bananas, then how many kgs of each fruit did she buy?",
+  "opts": null,
+  "page": 109
+ },
+ {
+  "ex": "3.7",
+  "no": "1",
+  "text": "Find the square root of the following rational expressions. (i) $\\frac{400x^4y^{12}z^{16}}{100x^8y^4z^4}$ (ii) $\\frac{7x^2+2\\sqrt{14}x+2}{x^2-\\frac{1}{2}x+\frac{1}{16}}$ (iii) $\\frac{121(a+b)^8(x+y)^8(b-c)^8}{81(b-c)^4(a-b)^{12}(b-c)^4}$",
+  "opts": null,
+  "page": 111
+ },
+ {
+  "ex": "3.7",
+  "no": "2",
+  "text": "Find the square root of the following (i) $4x^2+20x+25$ (ii) $9x^2-24xy+30xz-40yz+25z^2+16y^2$ (iii) $(4x^2-9x+2)(7x^2-13x-2)(28x^2-3x-1)$ (iv) $\\left(2x^2+\\frac{17}{6}x+1\\right)\\left(\\frac{3}{2}x^2+4x+2\\right)\\left(\\frac{4}{3}x^2+\\frac{11}{3}x+2\\right)$",
+  "opts": null,
+  "page": 111
+ },
+ {
+  "ex": "3.8",
+  "no": "1",
+  "text": "Find the square root of the following polynomials by division method (i) $x^4 - 12x^3 + 42x^2 - 36x + 9$ (ii) $37x^2 - 28x^3 + 4x^4 + 42x + 9$ (iii) $16x^4 + 8x^2 + 1$ (iv) $121x^4 - 198x^3 - 183x^2 + 216x + 144$",
+  "opts": null,
+  "page": 112
+ },
+ {
+  "ex": "3.8",
+  "no": "2",
+  "text": "Find the values of $a$ and $b$ if the following polynomials are perfect squares (i) $4x^4 - 12x^3 + 37x^2 + bx + a$ (ii) $ax^4 + bx^3 + 361x^2 + 220x + 100$",
+  "opts": null,
+  "page": 112
+ },
+ {
+  "ex": "3.8",
+  "no": "3",
+  "text": "Find the values of $m$ and $n$ if the following polynomials are perfect sqaures (i) $36x^4 - 60x^3 + 61x^2 - mx + n$ (ii) $x^4 - 8x^3 + mx^2 + nx + 16$",
+  "opts": null,
+  "page": 112
+ },
+ {
+  "ex": "3.9",
+  "no": "1",
+  "text": "Determine the quadratic equations, whose sum and product of roots are (i) $-9, 20$ (ii) $\\frac{5}{3}, 4$ (iii) $\\frac{-3}{2}, -1$ (iv) $-(2-a)^2, (a+5)^2$",
+  "opts": null,
+  "page": 115
+ },
+ {
+  "ex": "3.9",
+  "no": "2",
+  "text": "Find the sum and product of the roots for each of the following quadratic equations (i) $x^2 + 3x - 28 = 0$ (ii) $x^2 + 3x = 0$ (iii) $3 + \\frac{1}{a} = \\frac{10}{a^2}$ (iv) $3y^2 - y - 4 = 0$",
+  "opts": null,
+  "page": 115
+ },
+ {
+  "ex": "3.10",
+  "no": "1",
+  "text": "Solve the following quadratic equations by factorization method (i) $4x^2 - 7x - 2 = 0$ (ii) $3(p^2 - 6) = p(p + 5)$ (iii) $\\sqrt{a(a - 7)} = 3\\sqrt{2}$ (iv) $\\sqrt{2}x^2 + 7x + 5\\sqrt{2} = 0$ (v) $2x^2 - x + \\frac{1}{8} = 0$",
+  "opts": null,
+  "page": 117
+ },
+ {
+  "ex": "3.10",
+  "no": "2",
+  "text": "The number of volleyball games that must be scheduled in a league with $n$ teams is given by $g(n) = \\frac{n^2 - n}{2}$ where each team plays with every other team exactly once. A league schedules 15 games. How many teams are in the league?",
+  "opts": null,
+  "page": 117
+ },
+ {
+  "ex": "3.11",
+  "no": "1",
+  "text": "Solve the following quadratic equations by completing the square method\n(i) $9x^2 - 12x + 4 = 0$ \n(ii) $\\frac{5x + 7}{x - 1} = 3x + 2$",
+  "opts": null,
+  "page": 120
+ },
+ {
+  "ex": "3.11",
+  "no": "2",
+  "text": "Solve the following quadratic equations by formula method\n(i) $2x^2 - 5x + 2 = 0$\n(ii) $\\sqrt{2}f^2 - 6f + 3\\sqrt{2} = 0$\n(iii) $3y^2 - 20y - 23 = 0$\n(iv) $36y^2 - 12ay + (a^2 - b^2) = 0$",
+  "opts": null,
+  "page": 120
+ },
+ {
+  "ex": "3.11",
+  "no": "3",
+  "text": "A ball rolls down a slope and travels a distance $d = t^2 - 0.75t$ feet in $t$ seconds. Find the time when the distance travelled by the ball is 11.25 feet.",
+  "opts": null,
+  "page": 120
+ },
+ {
+  "ex": "3.12",
+  "no": "1",
+  "text": "If the difference between a number and its reciprocal is $\\frac{24}{5}$, find the number.",
+  "opts": null,
+  "page": 122
+ },
+ {
+  "ex": "3.12",
+  "no": "2",
+  "text": "A garden measuring 12m by 16m is to have a pedestrian pathway that is ‘w’ meters wide installed all the way around so that it increases the total area to 285 m². What is the width of the pathway?",
+  "opts": null,
+  "page": 122
+ },
+ {
+  "ex": "3.12",
+  "no": "3",
+  "text": "A bus covers a distance of 90 km at a uniform speed. Had the speed been 15 km/hour more it would have taken 30 minutes less for the journey. Find the original speed of the bus.",
+  "opts": null,
+  "page": 122
+ },
+ {
+  "ex": "3.12",
+  "no": "4",
+  "text": "A girl is twice as old as her sister. Five years hence, the product of their ages (in years) will be 375. Find their present ages.",
+  "opts": null,
+  "page": 122
+ },
+ {
+  "ex": "3.12",
+  "no": "5",
+  "text": "A pole has to be erected at a point on the boundary of a circular ground of diameter 20 m in such a way that the difference of its distances from two diametrically opposite fixed gates P and Q on the boundary is 4 m. Is it possible to do so? If answer is yes at what distance from the two gates should the pole be erected?",
+  "opts": null,
+  "page": 122
+ },
+ {
+  "ex": "3.12",
+  "no": "6",
+  "text": "From a group of $2x^2$ black bees , square root of half of the group went to a tree. Again eight-ninth of the bees went to the same tree. The remaining two got caught up in a fragrant lotus. How many bees were there in total?",
+  "opts": null,
+  "page": 122
+ },
+ {
+  "ex": "3.12",
+  "no": "7",
+  "text": "Music is been played in two opposite galleries with certain group of people. In the first gallery a group of 4 singers were singing and in the second gallery 9 singers were singing. The two galleries are separated by the distance of 70 m. Where should a person stand for hearing the same intensity of the singers voice? (Hint: The ratio of the sound intensity is equal to the square of the ratio of their corresponding distances).",
+  "opts": null,
+  "page": 123
+ },
+ {
+  "ex": "3.12",
+  "no": "8",
+  "text": "There is a square field whose side is 10 m. A square flower bed is prepared in its centre leaving a gravel path all round the flower bed. The total cost of laying the flower bed and gravelling the path at ₹3 and ₹4 per square metre respectively is ₹364. Find the width of the gravel path.",
+  "opts": null,
+  "page": 123
+ },
+ {
+  "ex": "3.12",
+  "no": "9",
+  "text": "The hypotenuse of a right angled triangle is 25 cm and its perimeter 56 cm. Find the length of the smallest side.",
+  "opts": null,
+  "page": 123
+ },
+ {
+  "ex": "3.13",
+  "no": "1",
+  "text": "Determine the nature of the roots for the following quadratic equations (i) $15x^2 + 11x + 2 = 0$ (ii) $x^2 - x - 1 = 0$ (iii) $\\sqrt{2}t^2 - 3t + 3\\sqrt{2} = 0$ (iv) $9y^2 - 6\\sqrt{2}y + 2 = 0$ (v) $9a^2b^2x^2 - 24abcdx + 16c^2d^2 = 0$, $a \\neq 0, b \\neq 0$",
+  "opts": null,
+  "page": 125
+ },
+ {
+  "ex": "3.13",
+  "no": "2",
+  "text": "Find the value(s) of 'k' for which the roots of the following equations are real and equal. (i) $(5k - 6)x^2 + 2kx + 1 = 0$ (ii) $kx^2 + (6k + 2)x + 16 = 0$",
+  "opts": null,
+  "page": 125
+ },
+ {
+  "ex": "3.13",
+  "no": "3",
+  "text": "If the roots of $(a - b)x^2 + (b - c)x + (c - a) = 0$ are real and equal, then prove that $b, a, c$ are in arithmetic progression.",
+  "opts": null,
+  "page": 125
+ },
+ {
+  "ex": "3.13",
+  "no": "4",
+  "text": "If $a, b$ are real then show that the roots of the equation $(a - b)x^2 - 6(a + b)x - 9(a - b) = 0$ are real and unequal.",
+  "opts": null,
+  "page": 125
+ },
+ {
+  "ex": "3.13",
+  "no": "5",
+  "text": "If the roots of the equation $(c^2 - ab)x^2 - 2(a^2 - bc)x + b^2 - ac = 0$ are real and equal prove that either $a=0$ (or) $a^3 + b^3 + c^3 = 3abc$",
+  "opts": null,
+  "page": 125
+ },
+ {
+  "ex": "3.14",
+  "no": "1",
+  "text": "Write each of the following expression in terms of $\\alpha + \\beta$ and $\\alpha\\beta$. (i) $\\frac{\\alpha}{3\\beta} + \\frac{\\beta}{3\\alpha}$ (ii) $\\frac{1}{\\alpha^2\\beta} + \\frac{1}{\\beta^2\\alpha}$ (iii) $(3\\alpha - 1)(3\\beta - 1)$ (iv) $\\frac{\\alpha + 3}{\\beta} + \\frac{\\beta + 3}{\\alpha}$",
+  "opts": null,
+  "page": 128
+ },
+ {
+  "ex": "3.14",
+  "no": "2",
+  "text": "The roots of the equation $2x^2 - 7x + 5 = 0$ are $\\alpha$ and $\\beta$. Without solving for the roots, find (i) $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ (ii) $\\frac{\\alpha}{\\beta} + \\frac{\\beta}{\\alpha}$ (iii) $\\frac{\\alpha + 2}{\\beta + 2} + \\frac{\\beta + 2}{\\alpha + 2}$",
+  "opts": null,
+  "page": 128
+ },
+ {
+  "ex": "3.14",
+  "no": "3",
+  "text": "The roots of the equation $x^2 + 6x - 4 = 0$ are $\\alpha, \\beta$. Find the quadratic equation whose roots are (i) $\\alpha^2$ and $\\beta^2$ (ii) $\\frac{2}{\\alpha}$ and $\\frac{2}{\\beta}$ (iii) $\\alpha^2\\beta$ and $\\beta^2\\alpha$",
+  "opts": null,
+  "page": 128
+ },
+ {
+  "ex": "3.14",
+  "no": "4",
+  "text": "If $\\alpha, \\beta$ are the roots of $7x^2 + ax + 2 = 0$ and if $\\beta - \\alpha = \\frac{-13}{7}$. Find the values of $a$.",
+  "opts": null,
+  "page": 128
+ },
+ {
+  "ex": "3.14",
+  "no": "5",
+  "text": "If one root of the equation $2y^2 - ay + 64 = 0$ is twice the other then find the values of $a$.",
+  "opts": null,
+  "page": 128
+ },
+ {
+  "ex": "3.14",
+  "no": "6",
+  "text": "If one root of the equation $3x^2 + kx + 81 = 0$ (having real roots) is the square of the other then find $k$.",
+  "opts": null,
+  "page": 128
+ },
+ {
+  "ex": "3.15",
+  "no": "1",
+  "text": "A garment shop announces a flat 50% discount on every purchase of items for their customers. Draw the graph for the relation between the Marked Price and the Discount. Hence find (i) the marked price when a customer gets a discount of ₹3250 (from graph) (ii) the discount when the marked price is ₹2500",
+  "opts": null,
+  "page": 135
+ },
+ {
+  "ex": "3.15",
+  "no": "2",
+  "text": "Draw the graph of $xy = 24$, $x,y > 0$. Using the graph find, (i) $y$ when $x = 3$ and (ii) $x$ when $y = 6$.",
+  "opts": null,
+  "page": 135
+ },
+ {
+  "ex": "3.15",
+  "no": "3",
+  "text": "Graph the following linear function $y = \\frac{1}{2} x$. Identify the constant of variation and verify it with the graph. Also (i) find $y$ when $x = 9$ (ii) find $x$ when $y = 7.5$.",
+  "opts": null,
+  "page": 135
+ },
+ {
+  "ex": "3.15",
+  "no": "4",
+  "text": "The following table shows the data about the number of pipes and the time taken to fill the same tank.\n\nNo. of pipes ($x$) | 2 | 3 | 6 | 9\nTime Taken (in min) ($y$) | 45 | 30 | 15 | 10\n\nDraw the graph for the above data and hence (i) find the time taken to fill the tank when five pipes are used (ii) Find the number of pipes when the time is 9 minutes.",
+  "opts": null,
+  "page": 135
+ },
+ {
+  "ex": "3.15",
+  "no": "5",
+  "text": "A school announces that for a certain competitions, the cash price will be distributed for all the participants equally as show below\n\nNo. of participants ($x$) | 2 | 4 | 6 | 8 | 10\nAmount for each participant in ₹ ($y$) | 180 | 90 | 60 | 45 | 36\n\n(i) Find the constant of variation. (ii) Graph the above data and hence, find how much will each participant get if the number of participants are 12.",
+  "opts": null,
+  "page": 135
+ },
+ {
+  "ex": "3.15",
+  "no": "6",
+  "text": "A two wheeler parking zone near bus stand charges as below.\n\nTime (in hours) ($x$) | 4 | 8 | 12 | 24\nAmount ₹ ($y$) | 60 | 120 | 180 | 360\n\nCheck if the amount charged are in direct variation or in inverse variation to the parking time. Graph the data. Also (i) find the amount to be paid when parking time is 6 hr; (ii) find the parking duration when the amount paid is ₹150.",
+  "opts": null,
+  "page": 135
+ },
+ {
+  "ex": "3.16",
+  "no": "1",
+  "text": "Graph the following quadratic equations and state their nature of solutions. (i) $x^2 - 9x + 20 = 0$ (ii) $x^2 - 4x + 4 = 0$ (iii) $x^2 + x + 7 = 0$ (iv) $x^2 - 9 = 0$ (v) $x^2 - 6x + 9 = 0$ (vi) $(2x - 3)(x + 2) = 0$",
+  "opts": null,
+  "page": 143
+ },
+ {
+  "ex": "3.16",
+  "no": "2",
+  "text": "Draw the graph of $y = x^2 - 4$ and hence solve $x^2 - x - 12 = 0$",
+  "opts": null,
+  "page": 143
+ },
+ {
+  "ex": "3.16",
+  "no": "3",
+  "text": "Draw the graph of $y = x^2 + x$ and hence solve $x^2 + 1 = 0$",
+  "opts": null,
+  "page": 143
+ },
+ {
+  "ex": "3.16",
+  "no": "4",
+  "text": "Draw the graph of $y = x^2 + 3x + 2$ and use it to solve $x^2 + 2x + 1 = 0$",
+  "opts": null,
+  "page": 143
+ },
+ {
+  "ex": "3.16",
+  "no": "5",
+  "text": "Draw the graph of $y = x^2 + 3x - 4$ and hence use it to solve $x^2 + 3x - 4 = 0$",
+  "opts": null,
+  "page": 143
+ },
+ {
+  "ex": "3.16",
+  "no": "6",
+  "text": "Draw the graph of $y = x^2 - 5x - 6$ and hence solve $x^2 - 5x - 14 = 0$",
+  "opts": null,
+  "page": 143
+ },
+ {
+  "ex": "3.16",
+  "no": "7",
+  "text": "Draw the graph of $y = 2x^2 - 3x - 5$ and hence solve $2x^2 - 4x - 6 = 0$",
+  "opts": null,
+  "page": 143
+ },
+ {
+  "ex": "3.16",
+  "no": "8",
+  "text": "Draw the graph of $y = (x - 1)(x + 3)$ and hence solve $x^2 - x - 6 = 0$",
+  "opts": null,
+  "page": 143
+ },
+ {
+  "ex": "Progress Check",
+  "no": "1",
+  "text": "Find is the element in the second row and third column of the matrix $\\begin{pmatrix} 1 & -2 & 3 \\\\ 2 & 1 & 5 \\end{pmatrix}$",
+  "opts": null,
+  "page": 144
+ },
+ {
+  "ex": "Progress Check",
+  "no": "2",
+  "text": "Find is the order of the matrix $\\begin{pmatrix} \\sin \\theta \\\\ \\cos \\theta \\\\ \\tan \\theta \\end{pmatrix}$",
+  "opts": null,
+  "page": 144
+ },
+ {
+  "ex": "Progress Check",
+  "no": "3",
+  "text": "Determine the entries denoted by $a_{11}, a_{22}, a_{33}, a_{44}$ from the matrix $\\begin{pmatrix} 2 & 1 & 3 & 4 \\\\ 5 & 9 & -4 & \\sqrt{7} \\\\ 3 & \\frac{5}{2} & 8 & 9 \\\\ 7 & 0 & 1 & 4 \\end{pmatrix}$",
+  "opts": null,
+  "page": 144
+ },
+ {
+  "ex": "3.17",
+  "no": "1",
+  "text": "In the matrix $A = \\begin{bmatrix} 8 & 9 & 4 & 3 \\\\ -1 & \\sqrt{7} & \\frac{\\sqrt{3}}{2} & 5 \\\\ 1 & 4 & 3 & 0 \\\\ 6 & 8 & -11 & 1 \\end{bmatrix}$, write (i) The number of elements (ii) The order of the matrix (iii) Write the elements $a_{22}, a_{23}, a_{24}, a_{34}, a_{43}, a_{44}$.",
+  "opts": null,
+  "page": 150
+ },
+ {
+  "ex": "3.17",
+  "no": "2",
+  "text": "If a matrix has 18 elements, what are the possible orders it can have? What if it has 6 elements?",
+  "opts": null,
+  "page": 150
+ },
+ {
+  "ex": "3.17",
+  "no": "3",
+  "text": "Construct a $3 \\times 3$ matrix whose elements are given by (i) $a_{ij} = |i - 2j|$ (ii) $a_{ij} = \\frac{(i+j)^3}{3}$",
+  "opts": null,
+  "page": 150
+ },
+ {
+  "ex": "3.17",
+  "no": "4",
+  "text": "If $A = \\begin{bmatrix} 5 & 4 & 3 \\\\ 1 & -7 & 9 \\\\ 3 & 8 & 2 \\end{bmatrix}$ then find the transpose of $A$.",
+  "opts": null,
+  "page": 150
+ },
+ {
+  "ex": "3.17",
+  "no": "5",
+  "text": "If $A = \\begin{bmatrix} \\sqrt{7} & -3 \\\\ -\\sqrt{5} & 2 \\\\ \\sqrt{3} & -5 \\end{bmatrix}$ then find the transpose of $-A$.",
+  "opts": null,
+  "page": 150
+ },
+ {
+  "ex": "3.17",
+  "no": "6",
+  "text": "If $A = \\begin{bmatrix} 5 & 2 & 2 \\\\ -\\sqrt{17} & 0.7 & \\frac{5}{2} \\\\ 8 & 3 & 1 \\end{bmatrix}$ then verify $(A^T)^T = A$",
+  "opts": null,
+  "page": 150
+ },
+ {
+  "ex": "3.17",
+  "no": "7",
+  "text": "Find the values of $x, y$ and $z$ from the following equations (i) $\\begin{bmatrix} 12 & 3 \\\\ x & 5 \\end{bmatrix} = \\begin{bmatrix} y & z \\\\ 3 & 5 \\end{bmatrix}$ (ii) $\\begin{bmatrix} x + y & 2 \\\\ 5 + z & xy \\end{bmatrix} = \\begin{bmatrix} 6 & 2 \\\\ 5 & 8 \\end{bmatrix}$ (iii) $\\begin{bmatrix} x + y + z \\\\ x + z \\\\ y + z \\end{bmatrix} = \\begin{bmatrix} 9 \\\\ 5 \\\\ 7 \\end{bmatrix}$",
+  "opts": null,
+  "page": 150
+ },
+ {
+  "ex": "3.18",
+  "no": "1",
+  "text": "If $A = \\begin{pmatrix} 1 & 9 \\\\ 3 & 4 \\\\ 8 & -3 \\end{pmatrix}$, $B = \\begin{pmatrix} 5 & 7 \\\\ 3 & 3 \\\\ 1 & 0 \\end{pmatrix}$ then verify that (i) $A + B = B + A$ (ii) $A + (-A) = (-A) + A = O$.",
+  "opts": null,
+  "page": 154
+ },
+ {
+  "ex": "3.18",
+  "no": "2",
+  "text": "If $A = \\begin{pmatrix} 4 & 3 & 1 \\\\ 2 & 3 & -8 \\\\ 1 & 0 & -4 \\end{pmatrix}$, $B = \\begin{pmatrix} 2 & 3 & 4 \\\\ 1 & 9 & 2 \\\\ -7 & 1 & -1 \\end{pmatrix}$ and $C = \\begin{pmatrix} 8 & 3 & 4 \\\\ 1 & -2 & 3 \\\\ 2 & 4 & -1 \\end{pmatrix}$ then verify that $A + (B + C) = (A + B) + C$.",
+  "opts": null,
+  "page": 154
+ },
+ {
+  "ex": "3.18",
+  "no": "3",
+  "text": "Find $X$ and $Y$ if $X+Y = \\begin{pmatrix} 7 & 0 \\\\ 3 & 5 \\end{pmatrix}$ and $X-Y = \\begin{pmatrix} 3 & 0 \\\\ 0 & 4 \\end{pmatrix}$",
+  "opts": null,
+  "page": 155
+ },
+ {
+  "ex": "3.18",
+  "no": "4",
+  "text": "If $A = \\begin{pmatrix} 0 & 4 & 9 \\\\ 8 & 3 & 7 \\end{pmatrix}$, $B = \\begin{pmatrix} 7 & 3 & 8 \\\\ 1 & 4 & 9 \\end{pmatrix}$ find the value of (i) $B - 5A$ (ii) $3A - 9B$",
+  "opts": null,
+  "page": 155
+ },
+ {
+  "ex": "3.18",
+  "no": "5",
+  "text": "Find the values of $x, y, z$ if (i) $\\begin{pmatrix} x - 3 & 3x - z \\\\ x + y + 7 & x + y + z \\end{pmatrix} = \\begin{pmatrix} 1 & 0 \\\\ 1 & 6 \\end{pmatrix}$ (ii) $(x \\quad y - z \\quad z+3) + (y \\quad 4 \\quad 3) = (4 \\quad 8 \\quad 16)$",
+  "opts": null,
+  "page": 155
+ },
+ {
+  "ex": "3.18",
+  "no": "6",
+  "text": "Find $x$ and $y$ if $x \\begin{pmatrix} 4 \\\\ -3 \\end{pmatrix} + y \\begin{pmatrix} -2 \\\\ 3 \\end{pmatrix} = \\begin{pmatrix} 4 \\\\ 6 \\end{pmatrix}$",
+  "opts": null,
+  "page": 155
+ },
+ {
+  "ex": "3.18",
+  "no": "7",
+  "text": "Find the non-zero values of $x$ satisfying the matrix equation $x \\begin{pmatrix} 2x & 2 \\\\ 3 & x \\end{pmatrix} + 2 \\begin{pmatrix} 8 & 5x \\\\ 4 & 4x \\end{pmatrix} = 2 \\begin{pmatrix} x^2 + 8 & 24 \\\\ 10 & 6x \\end{pmatrix}$",
+  "opts": null,
+  "page": 155
+ },
+ {
+  "ex": "3.18",
+  "no": "8",
+  "text": "Solve for $x, y$: $\\begin{pmatrix} x^2 \\\\ y^2 \\end{pmatrix} + 2 \\begin{pmatrix} -2x \\\\ -y \\end{pmatrix} = \\begin{pmatrix} 5 \\\\ 8 \\end{pmatrix}$",
+  "opts": null,
+  "page": 155
+ },
+ {
+  "ex": "3.19",
+  "no": "1",
+  "text": "Find the order of the product matrix AB if\n\n| | (i) | (ii) | (iii) | (iv) | (v) |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| Orders of A | 3×3 | 4×3 | 4×2 | 4×5 | 1×1 |\n| Orders of B | 3×3 | 3×2 | 2×2 | 5×1 | 1×3 |",
+  "opts": null,
+  "page": 159
+ },
+ {
+  "ex": "3.19",
+  "no": "2",
+  "text": "If A is of order $p \\times q$ and B is of order $q \\times r$ what is the order of AB and BA?",
+  "opts": null,
+  "page": 159
+ },
+ {
+  "ex": "3.19",
+  "no": "3",
+  "text": "A has 'a' rows and 'a + 3' columns. B has 'b' rows and '17-b' columns, and if both products AB and BA exist, find a, b?",
+  "opts": null,
+  "page": 159
+ },
+ {
+  "ex": "3.19",
+  "no": "4",
+  "text": "If $A = \\begin{pmatrix} 2 & 5 \\\\ 4 & 3 \\end{pmatrix}$, $B = \\begin{pmatrix} 1 & -3 \\\\ 2 & 5 \\end{pmatrix}$ find AB, BA and verify AB = BA?",
+  "opts": null,
+  "page": 159
+ },
+ {
+  "ex": "3.19",
+  "no": "5",
+  "text": "Given that $A = \\begin{pmatrix} 1 & 3 \\\\ 5 & -1 \\end{pmatrix}$, $B = \\begin{pmatrix} 1 & -1 & 2 \\\\ 3 & 5 & 2 \\end{pmatrix}$, $C = \\begin{pmatrix} 1 & 3 & 2 \\\\ -4 & 1 & 3 \\end{pmatrix}$ verify that $A(B + C) = AB + AC$.",
+  "opts": null,
+  "page": 159
+ },
+ {
+  "ex": "3.19",
+  "no": "6",
+  "text": "Show that the matrices $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 1 \\end{pmatrix}$, $B = \\begin{pmatrix} 1 & -2 \\\\ -3 & 1 \\end{pmatrix}$ satisfy commutative property $AB=BA$",
+  "opts": null,
+  "page": 160
+ },
+ {
+  "ex": "3.19",
+  "no": "7",
+  "text": "Let $A = \\begin{pmatrix} 1 & 2 \\\\ 1 & 3 \\end{pmatrix}$, $B = \\begin{pmatrix} 4 & 0 \\\\ 1 & 5 \\end{pmatrix}$, $C = \\begin{pmatrix} 2 & 0 \\\\ 1 & 2 \\end{pmatrix}$ Show that (i) $A(BC) = (AB)C$ (ii) $(A - B)C = AC - BC$ (iii) $(A - B)^T = A^T - B^T$",
+  "opts": null,
+  "page": 160
+ },
+ {
+  "ex": "3.19",
+  "no": "8",
+  "text": "If $A = \\begin{pmatrix} \\cos \\theta & 0 \\\\ 0 & \\cos \\theta \\end{pmatrix}$, $B = \\begin{pmatrix} \\sin \\theta & 0 \\\\ 0 & \\sin \\theta \\end{pmatrix}$ then show that $A^2 + B^2 = I$.",
+  "opts": null,
+  "page": 160
+ },
+ {
+  "ex": "3.19",
+  "no": "9",
+  "text": "If $A = \\begin{pmatrix} \\cos \\theta & \\sin \\theta \\\\ -\\sin \\theta & \\cos \\theta \\end{pmatrix}$ prove that $AA^T = I$.",
+  "opts": null,
+  "page": 160
+ },
+ {
+  "ex": "3.19",
+  "no": "10",
+  "text": "Verify that $A^2 = I$ when $A = \\begin{pmatrix} 5 & -4 \\\\ 6 & -5 \\end{pmatrix}$",
+  "opts": null,
+  "page": 160
+ },
+ {
+  "ex": "3.19",
+  "no": "11",
+  "text": "If $A = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$ and $I = \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$ show that $A^2 - (a + d)A = (bc - ad)I_2$",
+  "opts": null,
+  "page": 160
+ },
+ {
+  "ex": "3.19",
+  "no": "12",
+  "text": "If $A = \\begin{pmatrix} 5 & 2 & 9 \\\\ 1 & 2 & 8 \\end{pmatrix}$, $B = \\begin{pmatrix} 1 & 7 \\\\ 1 & 2 \\\\ 5 & -1 \\end{pmatrix}$ verify that $(AB)^T = B^T A^T$",
+  "opts": null,
+  "page": 160
+ },
+ {
+  "ex": "3.19",
+  "no": "13",
+  "text": "If $A = \\begin{pmatrix} 3 & 1 \\\\ -1 & 2 \\end{pmatrix}$ show that $A^2 - 5A + 7I_2 = 0$",
+  "opts": null,
+  "page": 160
+ },
+ {
+  "ex": "3.20",
+  "no": "1",
+  "text": "A system of three linear equations in three variables is inconsistent if their planes",
+  "opts": [
+   "(A) intersect only at a point",
+   "(B) intersect in a line",
+   "(C) coincides with each other",
+   "(D) do not intersect"
+  ],
+  "page": 160
+ },
+ {
+  "ex": "3.20",
+  "no": "2",
+  "text": "The solution of the system $x + y - 3z = -6$, $-7y + 7z = 7$, $3z = 9$ is",
+  "opts": [
+   "(A) $x = 1, y = 2, z = 3$",
+   "(B) $x = -1, y = 2, z = 3$",
+   "(C) $x = -1, y = -2, z = 3$",
+   "(D) $x = 1, y = -2, z = 3$"
+  ],
+  "page": 160
+ },
+ {
+  "ex": "3.20",
+  "no": "3",
+  "text": "If $(x - 6)$ is the HCF of $x^2 - 2x - 24$ and $x^2 - kx - 6$ then the value of $k$ is",
+  "opts": [
+   "(A) 3",
+   "(B) 5",
+   "(C) 6",
+   "(D) 8"
+  ],
+  "page": 160
+ },
+ {
+  "ex": "3.20",
+  "no": "4",
+  "text": "$\\frac{3y - 3}{y} \\div \\frac{7y - 7}{3y^2}$ is",
+  "opts": [
+   "(A) $\\frac{9y}{7}$",
+   "(B) $\\frac{9y^3}{(21y - 21)}$",
+   "(C) $\\frac{21y^2 - 42y + 21}{3y^3}$",
+   "(D) $\\frac{7(y^2 - 2y + 1)}{y^2}$"
+  ],
+  "page": 160
+ },
+ {
+  "ex": "3.20",
+  "no": "5",
+  "text": "$y^{2} + \\frac{1}{y^{2}}$ is not equal to",
+  "opts": [
+   "(A) $\\frac{y^{4} + 1}{y^{2}}$",
+   "(B) $(y + \\frac{1}{y})^{2}$",
+   "(C) $(y - \\frac{1}{y})^{2} + 2$",
+   "(D) $(y + \\frac{1}{y})^{2} - 2$"
+  ],
+  "page": 161
+ },
+ {
+  "ex": "3.20",
+  "no": "6",
+  "text": "$\\frac{x}{x^{2} - 25} - \\frac{8}{x^{2} + 6x + 5}$ gives",
+  "opts": [
+   "(A) $\\frac{x^{2} - 7x + 40}{(x - 5)(x + 5)}$",
+   "(B) $\\frac{x^{2} + 7x + 40}{(x - 5)(x + 5)(x + 1)}$",
+   "(C) $\\frac{x^{2} - 7x + 40}{(x^{2} - 25)(x + 1)}$",
+   "(D) $\\frac{x^{2} + 10}{(x^{2} - 25)(x + 1)}$"
+  ],
+  "page": 161
+ },
+ {
+  "ex": "3.20",
+  "no": "7",
+  "text": "The square root of $\\frac{256x^{8}y^{4}z^{10}}{25x^{6}y^{6}z^{6}}$ is equal to",
+  "opts": [
+   "(A) $\\frac{16}{5} |\\frac{x^{2}z^{4}}{y^{2}}|$",
+   "(B) $16 |\\frac{y^{2}}{x^{2}z^{4}}|$",
+   "(C) $\\frac{16}{5} |\\frac{y}{xz^{2}}|$",
+   "(D) $\\frac{16}{5} |\\frac{xz^{2}}{y}|$"
+  ],
+  "page": 161
+ },
+ {
+  "ex": "3.20",
+  "no": "8",
+  "text": "Which of the following should be added to make $x^{4} + 64$ a perfect square",
+  "opts": [
+   "(A) $4x^{2}$",
+   "(B) $16x^{2}$",
+   "(C) $8x^{2}$",
+   "(D) $-8x^{2}$"
+  ],
+  "page": 161
+ },
+ {
+  "ex": "3.20",
+  "no": "9",
+  "text": "The solution of $(2x - 1)^{2} = 9$ is equal to",
+  "opts": [
+   "(A) $-1$",
+   "(B) $2$",
+   "(C) $-1, 2$",
+   "(D) None of these"
+  ],
+  "page": 161
+ },
+ {
+  "ex": "3.20",
+  "no": "10",
+  "text": "The values of $a$ and $b$ if $4x^{4} - 24x^{3} + 76x^{2} + ax + b$ is a perfect square are",
+  "opts": [
+   "(A) 100,120",
+   "(B) 10,12",
+   "(C) $-120,100$",
+   "(D) 12,10"
+  ],
+  "page": 161
+ },
+ {
+  "ex": "3.20",
+  "no": "11",
+  "text": "If the roots of the equation $q^{2}x^{2} + p^{2}x + r^{2} = 0$ are the squares of the roots of the equation $qx^{2} + px + r = 0$, then $q, p, r$ are in _________",
+  "opts": [
+   "(A) $A.P$",
+   "(B) $G.P$",
+   "(C) Both $A.P$ and $G.P$",
+   "(D) none of these"
+  ],
+  "page": 161
+ },
+ {
+  "ex": "3.20",
+  "no": "12",
+  "text": "Graph of a linear equation is a _________",
+  "opts": [
+   "(A) straight line",
+   "(B) circle",
+   "(C) parabola",
+   "(D) hyperbola"
+  ],
+  "page": 161
+ },
+ {
+  "ex": "3.20",
+  "no": "13",
+  "text": "The number of points of intersection of the quadratic polynomial $x^{2} + 4x + 4$ with the $X$ axis is",
+  "opts": [
+   "(A) 0",
+   "(B) 1",
+   "(C) 0 or 1",
+   "(D) 2"
+  ],
+  "page": 161
+ },
+ {
+  "ex": "3.20",
+  "no": "14",
+  "text": "For the given matrix $A = \\begin{pmatrix} 1 & 3 & 5 & 7 \\\\ 2 & 4 & 6 & 8 \\\\ 9 & 11 & 13 & 15 \\end{pmatrix}$ the order of the matrix $A^{T}$ is",
+  "opts": [
+   "(A) $2 \\times 3$",
+   "(B) $3 \\times 2$",
+   "(C) $3 \\times 4$",
+   "(D) $4 \\times 3$"
+  ],
+  "page": 161
+ },
+ {
+  "ex": "3.20",
+  "no": "15",
+  "text": "If $A$ is a $2 \\times 3$ matrix and $B$ is a $3 \\times 4$ matrix, how many columns does $AB$ have",
+  "opts": [
+   "(A) 3",
+   "(B) 4",
+   "(C) 2",
+   "(D) 5"
+  ],
+  "page": 161
+ },
+ {
+  "ex": "3.20",
+  "no": "16",
+  "text": "If number of columns and rows are not equal in a matrix then it is said to be a",
+  "opts": [
+   "(A) diagonal matrix",
+   "(B) rectangular matrix",
+   "(C) square matrix",
+   "(D) identity matrix"
+  ],
+  "page": 162
+ },
+ {
+  "ex": "3.20",
+  "no": "17",
+  "text": "Transpose of a column matrix is",
+  "opts": [
+   "(A) unit matrix",
+   "(B) diagonal matrix",
+   "(C) column matrix",
+   "(D) row matrix"
+  ],
+  "page": 162
+ },
+ {
+  "ex": "3.20",
+  "no": "18",
+  "text": "Find the matrix $X$ if $2X + \\begin{pmatrix} 1 & 3 \\\\ 5 & 7 \\end{pmatrix} = \\begin{pmatrix} 5 & 7 \\\\ 9 & 5 \\end{pmatrix}$",
+  "opts": [
+   "(A) $\\begin{pmatrix} -2 & -2 \\\\ 2 & -1 \\end{pmatrix}$",
+   "(B) $\\begin{pmatrix} 2 & 2 \\\\ 2 & -1 \\end{pmatrix}$",
+   "(C) $\\begin{pmatrix} 1 & 2 \\\\ 2 & 2 \\end{pmatrix}$",
+   "(D) $\\begin{pmatrix} 2 & 1 \\\\ 2 & 2 \\end{pmatrix}$"
+  ],
+  "page": 162
+ },
+ {
+  "ex": "3.20",
+  "no": "19",
+  "text": "Which of the following can be calculated from the given matrices $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\\\ 5 & 6 \\end{pmatrix}, B = \\begin{pmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\\\ 7 & 8 & 9 \\end{pmatrix}$, (i) $A^2$ (ii) $B^2$ (iii) $AB$ (iv) $BA$",
+  "opts": [
+   "(A) (i) and (ii) only",
+   "(B) (ii) and (iii) only",
+   "(C) (ii) and (iv) only",
+   "(D) all of these"
+  ],
+  "page": 162
+ },
+ {
+  "ex": "3.20",
+  "no": "20",
+  "text": "If $A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 3 & 2 & 1 \\end{pmatrix}, B = \\begin{pmatrix} 1 & 0 \\\\ 2 & -1 \\\\ 0 & 2 \\end{pmatrix}$ and $C = \\begin{pmatrix} 0 & 1 \\\\ -2 & 5 \\end{pmatrix}$. Which of the following statements are correct? (i) $AB + C = \\begin{pmatrix} 5 & 5 \\\\ 5 & 5 \\end{pmatrix}$ (ii) $BC = \\begin{pmatrix} 0 & 1 \\\\ 2 & -3 \\\\ -4 & 10 \\end{pmatrix}$ (iii) $BA + C = \\begin{pmatrix} 2 & 5 \\\\ 3 & 0 \\end{pmatrix}$ (iv) $(AB)C = \\begin{pmatrix} -8 & 20 \\\\ -8 & 13 \\end{pmatrix}$",
+  "opts": [
+   "(A) (i) and (ii) only",
+   "(B) (ii) and (iii) only",
+   "(C) (iii) and (iv) only",
+   "(D) all of these"
+  ],
+  "page": 162
+ },
+ {
+  "ex": "Unit Exercise - 3",
+  "no": "1",
+  "text": "Solve $\\frac{1}{3}(x + y - 5) = y - z = 2x - 11 = 9 - (x + 2z)$",
+  "opts": null,
+  "page": 162
+ },
+ {
+  "ex": "Unit Exercise - 3",
+  "no": "2",
+  "text": "One hundred and fifty students are admitted to a school. They are distrbuted over three sections $A, B$ and $C$. If 6 students are shifted from section $A$ to section $C$, the sections will have equal number of students. If 4 times of students of section $C$ exceeds the number of students of section $A$ by the number of students in section $B$, find the number of students in the three sections.",
+  "opts": null,
+  "page": 162
+ },
+ {
+  "ex": "4.1",
+  "no": "1",
+  "text": "Check whether the which triangles are similar and find the value of x. (i) [Diagram with triangle ABC, E on AC, D on AB] (ii) [Diagram with triangle ABC, P on AC, Q on BC]",
+  "opts": null,
+  "page": 176
+ },
+ {
+  "ex": "4.1",
+  "no": "2",
+  "text": "A girl looks the reflection of the top of the lamp post on the mirror which is 6.6 m away from the foot of the lamppost. The girl whose height is 1.25 m is standing 2.5 m away from the mirror. Assuming the mirror is placed on the ground facing the sky and the girl, mirror and the lamppost are in a same line, find the height of the lamp post.",
+  "opts": null,
+  "page": 176
+ },
+ {
+  "ex": "4.1",
+  "no": "3",
+  "text": "A vertical stick of length 6 m casts a shadow 400 cm long on the ground and at the same time a tower casts a shadow 28 m long. Using similarity, find the height of the tower.",
+  "opts": null,
+  "page": 176
+ },
+ {
+  "ex": "4.1",
+  "no": "4",
+  "text": "Two triangles $QPR$ and $QSR$, right angled at $P$ and $S$ respectively are drawn on the same base $QR$ and on the same side of $QR$. If $PR$ and $SQ$ intersect at $T$, prove that $PT \\times TR = ST \\times TQ$.",
+  "opts": null,
+  "page": 176
+ },
+ {
+  "ex": "4.1",
+  "no": "5",
+  "text": "In the adjacent figure, $\\Delta ABC$ is right angled at $C$ and $DE \\perp AB$ . Prove that $\\Delta ABC \\sim \\Delta ADE$ and hence find the lengths of $AE$ and $DE$.",
+  "opts": null,
+  "page": 176
+ },
+ {
+  "ex": "4.1",
+  "no": "6",
+  "text": "In the adjacent figure, $\\Delta ACB \\sim \\Delta APQ$ . If $BC = 8$ cm, $PQ = 4$ cm, $BA = 6.5$ cm and $AP = 2.8$ cm, find $CA$ and $AQ$.",
+  "opts": null,
+  "page": 176
+ },
+ {
+  "ex": "4.1",
+  "no": "7",
+  "text": "If figure $OPRQ$ is a square and $\\angle MLN = 90^\\circ$. Prove that (i) $\\Delta LOP \\sim \\Delta QMO$ (ii) $\\Delta LOP \\sim \\Delta RPN$ (iii) $\\Delta QMO \\sim \\Delta RPN$ (iv) $QR^2 = MQ \\times RN$",
+  "opts": null,
+  "page": 177
+ },
+ {
+  "ex": "4.1",
+  "no": "8",
+  "text": "If $\\Delta ABC \\sim \\Delta DEF$ such that area of $\\Delta ABC$ is $9\\text{cm}^2$ and the area of $\\Delta DEF$ is $16\\text{cm}^2$ and $BC = 2.1\\text{ cm}$. Find the length of $EF$.",
+  "opts": null,
+  "page": 177
+ },
+ {
+  "ex": "4.1",
+  "no": "9",
+  "text": "Two vertical poles of heights $6\\text{ m}$ and $3\\text{ m}$ are erected above a horizontal ground $AC$. Find the value of $y$.",
+  "opts": null,
+  "page": 177
+ },
+ {
+  "ex": "4.1",
+  "no": "10",
+  "text": "Construct a triangle similar to a given triangle $PQR$ with its sides equal to $\\frac{2}{3}$ of the corresponding sides of the triangle $PQR$ (scale factor $\\frac{2}{3} < 1$).",
+  "opts": null,
+  "page": 177
+ },
+ {
+  "ex": "4.1",
+  "no": "11",
+  "text": "Construct a triangle similar to a given triangle $LMN$ with its sides equal to $\\frac{4}{5}$ of the corresponding sides of the triangle $LMN$ (scale factor $\\frac{4}{5} < 1$).",
+  "opts": null,
+  "page": 177
+ },
+ {
+  "ex": "4.1",
+  "no": "12",
+  "text": "Construct a triangle similar to a given triangle $ABC$ with its sides equal to $\\frac{6}{5}$ of the corresponding sides of the triangle $ABC$ (scale factor $\\frac{6}{5} > 1$).",
+  "opts": null,
+  "page": 177
+ },
+ {
+  "ex": "4.1",
+  "no": "13",
+  "text": "Construct a triangle similar to a given triangle $PQR$ with its sides equal to $\\frac{7}{3}$ of the corresponding sides of the triangle $PQR$ (scale factor $\\frac{7}{3} > 1$).",
+  "opts": null,
+  "page": 177
+ },
+ {
+  "ex": "4.2",
+  "no": "1",
+  "text": "In $\\Delta ABC$, $D$ and $E$ are points on the sides $AB$ and $AC$ respectively such that $DE \\parallel BC$ (i) If $\\frac{AD}{DB} = \\frac{3}{4}$ and $AC = 15$ cm find $AE$. (ii) If $AD = 8x - 7$, $DB = 5x - 3$, $AE = 4x - 3$ and $EC = 3x - 1$, find the value of $x$.",
+  "opts": null,
+  "page": 187
+ },
+ {
+  "ex": "4.2",
+  "no": "2",
+  "text": "ABCD is a trapezium in which AB || DC and P,Q are points on AD and BC respectively, such that PQ || DC if PD = 18 cm, BQ = 35 cm and QC = 15 cm, find AD.",
+  "opts": null,
+  "page": 188
+ },
+ {
+  "ex": "4.2",
+  "no": "3",
+  "text": "In $\\Delta ABC$, D and E are points on the sides AB and AC respectively. Show that DE || BC if AB = 12 cm, AD = 8 cm, AE = 12 cm and AC = 18 cm.",
+  "opts": null,
+  "page": 188
+ },
+ {
+  "ex": "4.2",
+  "no": "4",
+  "text": "In fig. if PQ || BC and PR || CD prove that (i) $\\frac{AR}{AD} = \\frac{AQ}{AB}$ (ii) $\\frac{QB}{AQ} = \\frac{DR}{AR}$.",
+  "opts": null,
+  "page": 188
+ },
+ {
+  "ex": "4.2",
+  "no": "5",
+  "text": "Rhombus PQRB is inscribed in $\\Delta ABC$ such that $\\angle B$ is one of its angle. P, Q and R lie on AB, AC and BC respectively. If AB=12 cm and BC = 6 cm, find the sides PQ, RB of the rhombus.",
+  "opts": null,
+  "page": 188
+ },
+ {
+  "ex": "4.2",
+  "no": "6",
+  "text": "In trapezium ABCD, AB || DC , E and F are points on non-parallel sides AD and BC respectively, such that EF || AB . Show that $\\frac{AE}{ED} = \\frac{BF}{FC}$.",
+  "opts": null,
+  "page": 188
+ },
+ {
+  "ex": "4.2",
+  "no": "7",
+  "text": "In figure DE || BC and CD || EF . Prove that $AD^2 = AB \\times AF$.",
+  "opts": null,
+  "page": 188
+ },
+ {
+  "ex": "4.2",
+  "no": "8",
+  "text": "Check whether AD is bisector of $\\angle A$ of $\\Delta ABC$ in each of the following\n(i) AB = 5 cm, AC = 10 cm, BD= 1.5 cm and CD = 3.5 cm.\n(ii) AB = 4 cm, AC = 6 cm, BD = 1.6 cm and CD = 2.4 cm.",
+  "opts": null,
+  "page": 188
+ },
+ {
+  "ex": "4.2",
+  "no": "9",
+  "text": "In figure $\\angle QPR = 90^\\circ$, PS is its bisector.\nIf $ST \\perp PR$ , prove that $ST \\times (PQ+PR)=PQ \\times PR$.",
+  "opts": null,
+  "page": 188
+ },
+ {
+  "ex": "4.2",
+  "no": "10",
+  "text": "ABCD is a quadrilateral in which AB=AD, the bisector of $\\angle BAC$ and $\\angle CAD$ intersect the sides BC and CD at the points E and F respectively. Prove that EF || BD .",
+  "opts": null,
+  "page": 188
+ },
+ {
+  "ex": "4.2",
+  "no": "11",
+  "text": "Construct a $\\Delta PQR$ which the base PQ = 4.5 cm, $\\angle R = 35^\\circ$ and the median RG from R to PQ is 6 cm.",
+  "opts": null,
+  "page": 188
+ },
+ {
+  "ex": "4.2",
+  "no": "12",
+  "text": "Construct a $\\Delta PQR$ in which QR = 5 cm, $\\angle P = 40^\\circ$ and the median PG from P to QR is 4.4 cm. Find the length of the altitude from P to QR.",
+  "opts": null,
+  "page": 188
+ },
+ {
+  "ex": "4.2",
+  "no": "13",
+  "text": "Construct a $\\Delta PQR$ such that QR = 6.5 cm, $\\angle P = 60^\\circ$ and the altitude from P to QR is of length 4.5 cm.",
+  "opts": null,
+  "page": 188
+ },
+ {
+  "ex": "4.2",
+  "no": "14",
+  "text": "Construct a $\\Delta ABC$ such that AB = 5.5 cm, $\\angle C = 25^\\circ$ and the altitude from C to AB is 4 cm.",
+  "opts": null,
+  "page": 188
+ },
+ {
+  "ex": "4.2",
+  "no": "15",
+  "text": "Draw a triangle $ABC$ of base $BC = 5.6$ cm, $\\angle A = 40^\\circ$ and the bisector of $\\angle A$ meets $BC$ at $D$ such that $CD = 4$ cm.",
+  "opts": null,
+  "page": 189
+ },
+ {
+  "ex": "4.2",
+  "no": "16",
+  "text": "Draw $\\Delta PQR$ such that $PQ = 6.8$ cm, vertical angle is $50^\\circ$ and the bisector of the vertical angle meets the base at $D$ where $PD = 5.2$ cm.",
+  "opts": null,
+  "page": 189
+ },
+ {
+  "ex": "4.3",
+  "no": "1",
+  "text": "A man goes 18 m due east and then 24 m due north. Find the distance of his current position from the starting point?",
+  "opts": null,
+  "page": 193
+ },
+ {
+  "ex": "4.3",
+  "no": "2",
+  "text": "There are two paths that one can choose to go from Sarah's house to James house. One way is to take C street, and the other way requires to take B street and then A street. How much shorter is the direct path along C street? (Using figure).",
+  "opts": null,
+  "page": 193
+ },
+ {
+  "ex": "4.3",
+  "no": "3",
+  "text": "To get from point A to point B you must avoid walking through a pond. You must walk 34 m south and 41 m east. To the nearest meter, how many meters would be saved if it were possible to make a way through the pond?",
+  "opts": null,
+  "page": 193
+ },
+ {
+  "ex": "4.3",
+  "no": "4",
+  "text": "In the rectangle WXYZ, XY+YZ=17 cm, and XZ+YW=26 cm. Calculate the length and breadth of the rectangle?",
+  "opts": null,
+  "page": 193
+ },
+ {
+  "ex": "4.3",
+  "no": "5",
+  "text": "The hypotenuse of a right triangle is 6 m more than twice of the shortest side. If the third side is 2 m less than the hypotenuse, find the sides of the triangle.",
+  "opts": null,
+  "page": 193
+ },
+ {
+  "ex": "4.3",
+  "no": "6",
+  "text": "5 m long ladder is placed leaning towards a vertical wall such that it reaches the wall at a point 4m high. If the foot of the ladder is moved 1.6 m towards the wall, then find the distance by which the top of the ladder would slide upwards on the wall.",
+  "opts": null,
+  "page": 193
+ },
+ {
+  "ex": "4.3",
+  "no": "7",
+  "text": "The perpendicular $PS$ on the base $QR$ of a $\\Delta PQR$ intersects $QR$ at $S$, such that $QS = 3\\ SR$. Prove that $2PQ^2 = 2PR^2 + QR^2$",
+  "page": 194
+ },
+ {
+  "ex": "4.3",
+  "no": "8",
+  "text": "In the adjacent figure, $ABC$ is a right angled triangle with right angle at $B$ and points $D$, $E$ trisect $BC$. Prove that $8AE^2 = 3AC^2 + 5AD^2$",
+  "page": 194
+ },
+ {
+  "ex": "4.4",
+  "no": "1",
+  "text": "The length of the tangent to a circle from a point $P$, which is 25 cm away from the centre is 24 cm. What is the radius of the circle?",
+  "opts": null,
+  "page": 204
+ },
+ {
+  "ex": "4.4",
+  "no": "2",
+  "text": "$\\Delta LMN$ is a right angled triangle with $\\angle L = 90^\\circ$. A circle is inscribed in it. The lengths of the sides containing the right angle are 6 cm and 8 cm. Find the radius of the circle.",
+  "opts": null,
+  "page": 204
+ },
+ {
+  "ex": "4.4",
+  "no": "3",
+  "text": "A circle is inscribed in $\\Delta ABC$ having sides 8 cm, 10 cm and 12 cm as shown in figure, Find $AD$, $BE$ and $CF$.",
+  "opts": null,
+  "page": 204
+ },
+ {
+  "ex": "4.4",
+  "no": "4",
+  "text": "$PQ$ is a tangent drawn from a point $P$ to a circle with centre $O$ and $QOR$ is a diameter of the circle such that $\\angle POR = 120^\\circ$. Find $\\angle OPQ$.",
+  "opts": null,
+  "page": 204
+ },
+ {
+  "ex": "4.4",
+  "no": "5",
+  "text": "A tangent $ST$ to a circle touches it at $B$. $AB$ is a chord such that $\\angle ABT = 65^\\circ$. Find $\\angle AOB$, where “$O$” is the centre of the circle.",
+  "opts": null,
+  "page": 204
+ },
+ {
+  "ex": "4.4",
+  "no": "6",
+  "text": "In figure, $O$ is the centre of the circle with radius 5 cm. $T$ is a point such that $OT = 13$ cm and $OT$ intersects the circle $E$, if $AB$ is the tangent to the circle at $E$, find the lenght of $AB$.",
+  "opts": null,
+  "page": 204
+ },
+ {
+  "ex": "4.4",
+  "no": "7",
+  "text": "In two concentric circles, a chord of length 16 cm of larger circle becomes a tangent to the smaller circle whose radius is 6 cm. Find the radius of the larger circle.",
+  "opts": null,
+  "page": 204
+ },
+ {
+  "ex": "4.4",
+  "no": "8",
+  "text": "Two circles with centres $O$ and $O'$ of radii 3 cm and 4 cm, respectively intersect at two points $P$ and $Q$, such that $OP$ and $O'P$ are tangents to the two circles. Find the length of the common chord $PQ$.",
+  "opts": null,
+  "page": 204
+ },
+ {
+  "ex": "4.4",
+  "no": "9",
+  "text": "Show that the angle bisectors of a triangle are concurrent.",
+  "opts": null,
+  "page": 204
+ },
+ {
+  "ex": "4.4",
+  "no": "10",
+  "text": "An artist has created a triangular stained glass window and has one strip of small length left before completing the window. She needs to figure out the length of left out portion based on the lengths of the other sides as shown in the figure.",
+  "opts": null,
+  "page": 204
+ },
+ {
+  "ex": "4.4",
+  "no": "11",
+  "text": "Draw a tangent at any point $R$ on the circle of radius 3.4 cm and centre at $P$?",
+  "opts": null,
+  "page": 204
+ },
+ {
+  "ex": "4.4",
+  "no": "12",
+  "text": "Draw a circle of radius 4.5 cm. Take a point on the circle. Draw the tangent at that point using the alternate segment theorem.",
+  "opts": null,
+  "page": 204
+ },
+ {
+  "ex": "4.4",
+  "no": "13",
+  "text": "Draw the two tangents from a point which is 10 cm away from the centre of a circle of radius 5 cm. Also, measure the lengths of the tangents.",
+  "opts": null,
+  "page": 204
+ },
+ {
+  "ex": "4.4",
+  "no": "14",
+  "text": "Take a point which is 11 cm away from the centre of a circle of radius 4 cm and draw the two tangents to the circle from that point.",
+  "opts": null,
+  "page": 204
+ },
+ {
+  "ex": "4.4",
+  "no": "15",
+  "text": "Draw the two tangents from a point which is 5 cm away from the centre of a circle of diameter 6 cm. Also, measure the lengths of the tangents.",
+  "opts": null,
+  "page": 204
+ },
+ {
+  "ex": "4.5",
+  "no": "1",
+  "text": "If in triangles $ABC$ and $EDF$, $\\frac{AB}{DE} = \\frac{BC}{FD}$ then they will be similar, when",
+  "opts": [
+   "$\\angle B = \\angle E$",
+   "$\\angle A = \\angle D$",
+   "$\\angle B = \\angle D$",
+   "$\\angle A = \\angle F$"
+  ],
+  "page": 205
+ },
+ {
+  "ex": "4.5",
+  "no": "2",
+  "text": "In $\\Delta LMN$, $\\angle L = 60^{\\circ}$, $\\angle M = 50^{\\circ}$. If $\\Delta LMN \\sim \\Delta PQR$ then the value of $\\angle R$ is",
+  "opts": [
+   "$40^{\\circ}$",
+   "$70^{\\circ}$",
+   "$30^{\\circ}$",
+   "$110^{\\circ}$"
+  ],
+  "page": 205
+ },
+ {
+  "ex": "4.5",
+  "no": "3",
+  "text": "If $\\Delta ABC$ is an isosceles triangle with $\\angle C = 90^{\\circ}$ and $AC = 5$ cm, then $AB$ is",
+  "opts": [
+   "$2.5$ cm",
+   "$5$ cm",
+   "$10$ cm",
+   "$5\\sqrt{2}$ cm"
+  ],
+  "page": 205
+ },
+ {
+  "ex": "4.5",
+  "no": "4",
+  "text": "In a given figure $ST \\parallel QR$, $PS = 2$ cm and $SQ = 3$ cm. Then the ratio of the area of $\\Delta PQR$ to the area of $\\Delta PST$ is",
+  "opts": [
+   "$25 : 4$",
+   "$25 : 7$",
+   "$25 : 11$",
+   "$25 : 13$"
+  ],
+  "page": 205
+ },
+ {
+  "ex": "4.5",
+  "no": "5",
+  "text": "The perimeters of two similar triangles $\\Delta ABC$ and $\\Delta PQR$ are $36$ cm and $24$ cm respectively. If $PQ = 10$ cm, then the length of $AB$ is",
+  "opts": [
+   "$6\\frac{2}{3}$ cm",
+   "$\\frac{10\\sqrt{6}}{3}$ cm",
+   "$66\\frac{2}{3}$ cm",
+   "$15$ cm"
+  ],
+  "page": 205
+ },
+ {
+  "ex": "4.5",
+  "no": "6",
+  "text": "If in $\\Delta ABC$, $DE \\parallel BC$. $AB = 3.6$ cm, $AC = 2.4$ cm and $AD = 2.1$ cm then the length of $AE$ is",
+  "opts": [
+   "$1.4$ cm",
+   "$1.8$ cm",
+   "$1.2$ cm",
+   "$1.05$ cm"
+  ],
+  "page": 205
+ },
+ {
+  "ex": "4.5",
+  "no": "7",
+  "text": "In a $\\Delta ABC$, $AD$ is the bisector of $\\angle BAC$. If $AB = 8$ cm, $BD = 6$ cm and $DC = 3$ cm. The length of the side $AC$ is",
+  "opts": [
+   "$6$ cm",
+   "$4$ cm",
+   "$3$ cm",
+   "$8$ cm"
+  ],
+  "page": 205
+ },
+ {
+  "ex": "4.5",
+  "no": "8",
+  "text": "In the adjacent figure $\\angle BAC = 90^{\\circ}$ and $AD \\perp BC$ then",
+  "opts": [
+   "$BD \\cdot CD = BC^{2}$",
+   "$AB \\cdot AC = BC^{2}$",
+   "$BD \\cdot CD = AD^{2}$",
+   "$AB \\cdot AC = AD^{2}$"
+  ],
+  "page": 205
+ },
+ {
+  "ex": "4.5",
+  "no": "9",
+  "text": "Two poles of heights $6$ m and $11$ m stand vertically on a plane ground. If the distance between their feet is $12$ m, what is the distance between their tops?",
+  "opts": [
+   "$13$ m",
+   "$14$ m",
+   "$15$ m",
+   "$12.8$ m"
+  ],
+  "page": 205
+ },
+ {
+  "ex": "4.5",
+  "no": "10",
+  "text": "In the given figure, $PR = 26$ cm, $QR = 24$ cm, $\\angle PAQ = 90^{\\circ}$, $PA=6$ cm and $QA = 8$ cm. Find $\\angle PQR$",
+  "opts": [
+   "$80^{\\circ}$",
+   "$85^{\\circ}$",
+   "$75^{\\circ}$",
+   "$90^{\\circ}$"
+  ],
+  "page": 205
+ },
+ {
+  "ex": "4.5",
+  "no": "11",
+  "text": "A tangent is perpendicular to the radius at the",
+  "opts": [
+   "(A) centre",
+   "(B) point of contact",
+   "(C) infinity",
+   "(D) chord"
+  ],
+  "page": 206
+ },
+ {
+  "ex": "4.5",
+  "no": "12",
+  "text": "How many tangents can be drawn to the circle from an exterior point?",
+  "opts": [
+   "(A) one",
+   "(B) two",
+   "(C) infinite",
+   "(D) zero"
+  ],
+  "page": 206
+ },
+ {
+  "ex": "4.5",
+  "no": "13",
+  "text": "The two tangents from an external points $P$ to a circle with centre at $O$ are $PA$ and $PB$. If $\\angle APB = 70^\\circ$ then the value of $\\angle AOB$ is",
+  "opts": [
+   "(A) 100^\\circ",
+   "(B) 110^\\circ",
+   "(C) 120^\\circ",
+   "(D) 130^\\circ"
+  ],
+  "page": 206
+ },
+ {
+  "ex": "4.5",
+  "no": "14",
+  "text": "In figure $CP$ and $CQ$ are tangents to a circle with centre at $O$. $ARB$ is another tangent touching the circle at $R$. If $CP = 11$ cm and $BC = 7$ cm, then the length of $BR$ is",
+  "opts": [
+   "(A) 6 cm",
+   "(B) 5 cm",
+   "(C) 8 cm",
+   "(D) 4 cm"
+  ],
+  "page": 206
+ },
+ {
+  "ex": "4.5",
+  "no": "15",
+  "text": "In figure if $PR$ is tangent to the circle at $P$ and $O$ is the centre of the circle, then $\\angle POQ$ is",
+  "opts": [
+   "(A) 120^\\circ",
+   "(B) 100^\\circ",
+   "(C) 110^\\circ",
+   "(D) 90^\\circ"
+  ],
+  "page": 206
+ },
+ {
+  "ex": "Unit Exercise - 4",
+  "no": "1",
+  "text": "In the figure, if $BD \\perp AC$ and $CE \\perp AB$, prove that (i) $\\Delta AEC \\sim \\Delta ADB$ (ii) $\\frac{CA}{AB} = \\frac{CE}{DB}$",
+  "opts": null,
+  "page": 206
+ },
+ {
+  "ex": "Unit Exercise - 4",
+  "no": "2",
+  "text": "In the given figure $AB \\parallel CD \\parallel EF$. If $AB = 6$ cm, $CD = x$ cm, $EF = 4$ cm, $BD = 5$ cm and $DE = y$ cm. Find $x$ and $y$.",
+  "opts": null,
+  "page": 206
+ },
+ {
+  "ex": "Unit Exercise - 4",
+  "no": "3",
+  "text": "O is any point inside a triangle $ABC$. The bisector of $\\angle AOB$, $\\angle BOC$ and $\\angle COA$ meet the sides $AB$, $BC$ and $CA$ in point $D$, $E$ and $F$ respectively. Show that $AD \\times BE \\times CF = DB \\times EC \\times FA$",
+  "opts": null,
+  "page": 206
+ },
+ {
+  "ex": "Unit Exercise - 4",
+  "no": "4",
+  "text": "In the figure, $ABC$ is a triangle in which $AB = AC$. Points $D$ and $E$ are points on the side $AB$ and $AC$ respectively such that $AD = AE$. Show that the points $B$, $C$, $E$ and $D$ lie on a same circle.",
+  "opts": null,
+  "page": 206
+ },
+ {
+  "ex": "Unit Exercise - 4",
+  "no": "5",
+  "text": "Two trains leave a railway station at the same time. The first train travels due west and the second train due north. The first train travels at a speed of 20 km/hr and the second train travels at 30 km/hr. After 2 hours, what is the distance between them?",
+  "opts": null,
+  "page": 206
+ },
+ {
+  "ex": "5.1",
+  "no": "1",
+  "text": "Find the area of the triangle formed by the points (i) $(1,-1), (-4, 6)$ and $(-3, -5)$ (ii) $(-10, -4), (-8, -1)$ and $(-3, -5)$",
+  "opts": null,
+  "page": 217
+ },
+ {
+  "ex": "5.1",
+  "no": "2",
+  "text": "Determine whether the sets of points are collinear? (i) $\\left(\\frac{1}{2},3\\right), (-5, 6)$ and $(-8, 8)$ (ii) $(a, b+c), (b, c+a)$ and $(c, a+b)$",
+  "opts": null,
+  "page": 217
+ },
+ {
+  "ex": "5.1",
+  "no": "3",
+  "text": "Vertices of given triangles are taken in order and their areas are provided aside. In each case, find the value of 'p'.\nS.No. Vertices Area (sq.units)\n(i) $(0, 0), (p, 8), (6, 2)$ 20\n(ii) $(p, p), (5, 6), (5, -2)$ 32",
+  "opts": null,
+  "page": 217
+ },
+ {
+  "ex": "5.1",
+  "no": "4",
+  "text": "In each of the following, find the value of ‘a’ for which the given points are collinear.\n(i) (2, 3), (4, a) and (6, -3) (ii) (a, 2-2a), (-a+1, 2a) and (-4-a, 6-2a)",
+  "opts": null,
+  "page": 218
+ },
+ {
+  "ex": "5.1",
+  "no": "5",
+  "text": "Find the area of the quadrilateral whose vertices are at\n(i) (-9, -2), (-8, -4), (2, 2) and (1, -3) (ii) (-9, 0), (-8, 6), (-1, -2) and (-6, -3)",
+  "opts": null,
+  "page": 218
+ },
+ {
+  "ex": "5.1",
+  "no": "6",
+  "text": "Find the value of k, if the area of a quadrilateral is 28 sq.units, whose vertices are taken in the order (-4, -2), (-3, k), (3, -2) and (2, 3)",
+  "opts": null,
+  "page": 218
+ },
+ {
+  "ex": "5.1",
+  "no": "7",
+  "text": "If the points A(-3,9), B(a,b) and C(4,- 5) are collinear and if a + b = 1, then find a and b.",
+  "opts": null,
+  "page": 218
+ },
+ {
+  "ex": "5.1",
+  "no": "8",
+  "text": "Let P(11,7), Q(13.5,4) and R(9.5,4) be the mid-points of the sides AB, BC and AC respectively of $\\Delta ABC$ . Find the coordinates of the vertices A, B and C. Hence find the area of $\\Delta ABC$ and compare this with area of $\\Delta PQR$.",
+  "opts": null,
+  "page": 218
+ },
+ {
+  "ex": "5.1",
+  "no": "9",
+  "text": "In the figure, the quadrilateral swimming pool shown is surrounded by concrete patio. Find the area of the patio.",
+  "opts": null,
+  "page": 218
+ },
+ {
+  "ex": "5.1",
+  "no": "10",
+  "text": "A triangular shaped glass with vertices at A(-5,- 4), B(1,6) and C(7,- 4) has to be painted. If one bucket of paint covers 6 square feet, how many buckets of paint will be required to paint the whole glass, if only one coat of paint is applied.",
+  "opts": null,
+  "page": 218
+ },
+ {
+  "ex": "5.1",
+  "no": "11",
+  "text": "In the figure, find the area of (i) triangle AGF (ii) triangle FED (iii) quadrilateral BCEG.",
+  "opts": null,
+  "page": 218
+ },
+ {
+  "ex": "5.2",
+  "no": "1",
+  "text": "What is the slope of a line whose inclination with positive direction of $x$-axis is (i) $90^{\\circ}$ (ii) $0^{\\circ}$",
+  "opts": null,
+  "page": 226
+ },
+ {
+  "ex": "5.2",
+  "no": "2",
+  "text": "What is the inclination of a line whose slope is (i) 0 (ii) 1",
+  "opts": null,
+  "page": 226
+ },
+ {
+  "ex": "5.2",
+  "no": "3",
+  "text": "Find the slope of a line joining the points (i) $(5, \\sqrt{5})$ with the origin (ii) $(\\sin \\theta, -\\cos \\theta)$ and $(-\\sin \\theta, \\cos \\theta)$",
+  "opts": null,
+  "page": 226
+ },
+ {
+  "ex": "5.2",
+  "no": "4",
+  "text": "What is the slope of a line perpendicular to the line joining $A(5,1)$ and $P$ where $P$ is the mid-point of the segment joining $(4,2)$ and $(-6,4)$ .",
+  "opts": null,
+  "page": 226
+ },
+ {
+  "ex": "5.2",
+  "no": "5",
+  "text": "Show that the given points are collinear: $(-3, -4)$, $(7,2)$ and $(12,5)$",
+  "opts": null,
+  "page": 226
+ },
+ {
+  "ex": "5.2",
+  "no": "6",
+  "text": "If the three points $(3, -1)$, $(a, 3)$ and $(1, -3)$ are collinear, find the value of $a$.",
+  "opts": null,
+  "page": 226
+ },
+ {
+  "ex": "5.2",
+  "no": "7",
+  "text": "The line through the points $(-2,a)$ and $(9,3)$ has slope $-\\dfrac{1}{2}$. Find the value of $a$.",
+  "opts": null,
+  "page": 226
+ },
+ {
+  "ex": "5.2",
+  "no": "8",
+  "text": "The line through the points $(-2,6)$ and $(4,8)$ is perpendicular to the line through the points $(8,12)$ and $(x,24)$. Find the value of $x$.",
+  "opts": null,
+  "page": 226
+ },
+ {
+  "ex": "5.2",
+  "no": "9",
+  "text": "Show that the given points form a right angled triangle and check whether they satisfies pythagoras theorem (i) $A(1, -4)$, $B(2, -3)$ and $C(4, -7)$ (ii) $L(0,5)$, $M(9,12)$ and $N(3,14)$",
+  "opts": null,
+  "page": 226
+ },
+ {
+  "ex": "5.2",
+  "no": "10",
+  "text": "Show that the given points form a parallelogram :\n$A(2.5, 3.5), B(10, -4), C(2.5, -2.5)$ and $D(-5, 5)$",
+  "opts": null,
+  "page": 227
+ },
+ {
+  "ex": "5.2",
+  "no": "11",
+  "text": "If the points $A(2, 2), B(-2, -3), C(1, -3)$ and $D(x, y)$ form a parallelogram then find the value of $x$ and $y$.",
+  "opts": null,
+  "page": 227
+ },
+ {
+  "ex": "5.2",
+  "no": "12",
+  "text": "Let $A(3, -4), B(9, -4), C(5, -7)$ and $D(7, -7)$. Show that $ABCD$ is a trapezium.",
+  "opts": null,
+  "page": 227
+ },
+ {
+  "ex": "5.2",
+  "no": "13",
+  "text": "A quadrilateral has vertices at $A(-4, -2), B(5, -1), C(6, 5)$ and $D(-7, 6)$. Show that the mid-points of its sides form a parallelogram.",
+  "opts": null,
+  "page": 227
+ },
+ {
+  "ex": "5.3",
+  "no": "1",
+  "text": "Find the equation of a straight line passing through the mid-point of a line segment joining the points $(1, -5)$ , $(4, 2)$ and parallel to (i) $X$ axis (ii) $Y$ axis",
+  "opts": null,
+  "page": 235
+ },
+ {
+  "ex": "5.3",
+  "no": "2",
+  "text": "The equation of a straight line is $2(x - y) + 5 = 0$. Find its slope, inclination and intercept on the $Y$ axis.",
+  "opts": null,
+  "page": 235
+ },
+ {
+  "ex": "5.3",
+  "no": "3",
+  "text": "Find the equation of a line whose inclination is $30^{\\circ}$ and making an intercept $-3$ on the $Y$ axis.",
+  "opts": null,
+  "page": 235
+ },
+ {
+  "ex": "5.3",
+  "no": "4",
+  "text": "Find the slope and $y$ intercept of $\\sqrt{3}x + (1 - \\sqrt{3})y = 3$ .",
+  "opts": null,
+  "page": 235
+ },
+ {
+  "ex": "5.3",
+  "no": "5",
+  "text": "Find the value of ‘$a$’, if the line through $(-2, 3)$ and $(8, 5)$ is perpendicular to $y = ax + 2$",
+  "opts": null,
+  "page": 235
+ },
+ {
+  "ex": "5.3",
+  "no": "6",
+  "text": "The hill in the form of a right triangle has its foot at $(19,3)$. The inclination of the hill to the ground is $45^{\\circ}$. Find the equation of the hill joining the foot and top.",
+  "opts": null,
+  "page": 236
+ },
+ {
+  "ex": "5.3",
+  "no": "7",
+  "text": "Find the equation of a line through the given pair of points (i) $2, \\frac{2}{3}$ and $\\left(\\frac{-1}{2}, -2\\right)$ (ii) $(2,3)$ and $(-7,-1)$",
+  "opts": null,
+  "page": 236
+ },
+ {
+  "ex": "5.3",
+  "no": "8",
+  "text": "A cat is located at the point $(-6,-4)$ in $xy$ plane. A bottle of milk is kept at $(5,11)$. The cat wish to consume the milk travelling through shortest possible distance. Find the equation of the path it needs to take its milk.",
+  "opts": null,
+  "page": 236
+ },
+ {
+  "ex": "5.3",
+  "no": "9",
+  "text": "If the vertices of a $\\Delta ABC$ are $A(6,2)$, $B(-5,-1)$ and $C(1,9)$ (i) find the equation of median (ii) find the equation of altitude",
+  "opts": null,
+  "page": 236
+ },
+ {
+  "ex": "5.3",
+  "no": "10",
+  "text": "Find the equation of a straight line which has slope $\\frac{-5}{4}$ and passing through the point $(-1,2)$.",
+  "opts": null,
+  "page": 236
+ },
+ {
+  "ex": "5.3",
+  "no": "11",
+  "text": "You are downloading a song. The percent $y$ (in decimal form) of mega bytes remaining to get downloaded in $x$ seconds is given by $y = -0.1x + 1$. (i) find the total MB of the song. (ii) after how many seconds will 75% of the song gets downloaded? (iii) after how many seconds the song will be downloaded completely?",
+  "opts": null,
+  "page": 236
+ },
+ {
+  "ex": "5.3",
+  "no": "12",
+  "text": "Find the equation of a line whose intercepts on the $x$ and $y$ axes are given below. (i) $4, -6$ (ii) $-5, \\frac{3}{4}$",
+  "opts": null,
+  "page": 236
+ },
+ {
+  "ex": "5.3",
+  "no": "13",
+  "text": "Find the intercepts made by the following lines on the coordinate axes. (i) $3x - 2y - 6 = 0$ (ii) $4x + 3y + 12 = 0$",
+  "opts": null,
+  "page": 236
+ },
+ {
+  "ex": "5.3",
+  "no": "14",
+  "text": "Find the equation of a straight line (i) passing through $(1, -4)$ and has intercepts which are in the ratio 2:5 (ii) passing through $(-8,4)$ and making equal intercepts on the coordinate axes",
+  "opts": null,
+  "page": 236
+ },
+ {
+  "ex": "5.4",
+  "no": "1",
+  "text": "Find the slope of the following straight lines (i) $5y - 3 = 0$ (ii) $7x - \\frac{3}{17} = 0$",
+  "opts": null,
+  "page": 241
+ },
+ {
+  "ex": "5.4",
+  "no": "2",
+  "text": "Find the slope of the line which is (i) parallel to $y = 0.7x - 11$ (ii) perpendicular to the line $x = -11$",
+  "opts": null,
+  "page": 241
+ },
+ {
+  "ex": "5.4",
+  "no": "3",
+  "text": "Check whether the given lines are parellel or perpendicular (i) $\\frac{x}{3} + \\frac{y}{4} + \\frac{1}{7} = 0$ and $\\frac{2x}{3} + \\frac{y}{2} + \\frac{1}{10} = 0$ (ii) $5x + 23y + 14 = 0$ and $23x - 5y + 9 = 0$",
+  "opts": null,
+  "page": 241
+ },
+ {
+  "ex": "5.4",
+  "no": "4",
+  "text": "If the straight lines $12y = -(p + 3)x + 12, 12x - 7y = 16$ are perpendicular then find 'p'.",
+  "opts": null,
+  "page": 241
+ },
+ {
+  "ex": "5.4",
+  "no": "5",
+  "text": "Find the equation of a straight line passing through the point $P(-5,2)$ and parallel to the line joining the points $Q(3,-2)$ and $R(-5,4)$.",
+  "opts": null,
+  "page": 241
+ },
+ {
+  "ex": "5.4",
+  "no": "6",
+  "text": "Find the equation of a line passing through $(6,-2)$ and perpendicular to the line joining the points $(6,7)$ and $(2,-3)$.",
+  "opts": null,
+  "page": 241
+ },
+ {
+  "ex": "5.4",
+  "no": "7",
+  "text": "$A(-3,0)$ $B(10,-2)$ and $C(12,3)$ are the vertices of $\\Delta ABC$. Find the equation of the altitude through $A$ and $B$.",
+  "opts": null,
+  "page": 241
+ },
+ {
+  "ex": "5.4",
+  "no": "8",
+  "text": "Find the equation of the perpendicular bisector of the line joining the points $A(-4,2)$ and $B(6,-4)$.",
+  "opts": null,
+  "page": 241
+ },
+ {
+  "ex": "5.4",
+  "no": "9",
+  "text": "Find the equation of a straight line through the intersection of lines $7x + 3y = 10, 5x - 4y = 1$ and parallel to the line $13x + 5y + 12 = 0$",
+  "opts": null,
+  "page": 241
+ },
+ {
+  "ex": "5.4",
+  "no": "10",
+  "text": "Find the equation of a straight line through the intersection of lines $5x - 6y = 2, 3x + 2y = 10$ and perpendicular to the line $4x - 7y + 13 = 0$",
+  "opts": null,
+  "page": 241
+ },
+ {
+  "ex": "5.4",
+  "no": "11",
+  "text": "Find the equation of a straight line joining the point of intersection of $3x + y + 2 = 0$ and $x - 2y - 4 = 0$ to the point of intersection of $7x - 3y = -12$ and $2y = x + 3$",
+  "opts": null,
+  "page": 241
+ },
+ {
+  "ex": "5.4",
+  "no": "12",
+  "text": "Find the equation of a straight line through the point of intersection of the lines $8x + 3y = 18, 4x + 5y = 9$ and bisecting the line segment joining the points $(5,-4)$ and $(-7,6)$.",
+  "opts": null,
+  "page": 241
+ },
+ {
+  "ex": "5.5",
+  "no": "1",
+  "text": "The area of triangle formed by the points (-5,0) , (0,-5) and (5,0) is",
+  "opts": [
+   "(A) 0 sq.units",
+   "(B) 25 sq.units",
+   "(C) 5 sq.units",
+   "(D) none of these"
+  ],
+  "page": 241
+ },
+ {
+  "ex": "5.5",
+  "no": "2",
+  "text": "A man walks near a wall, such that the distance between him and the wall is 10 units. Consider the wall to be the $Y$ axis. The path travelled by the man is",
+  "opts": [
+   "(A) $x = 10$",
+   "(B) $y = 10$",
+   "(C) $x = 0$",
+   "(D) $y = 0$"
+  ],
+  "page": 241
+ },
+ {
+  "ex": "5.5",
+  "no": "3",
+  "text": "The straight line given by the equation $x = 11$ is",
+  "opts": [
+   "(A) parallel to $X$ axis",
+   "(B) parallel to $Y$ axis",
+   "(C) passing through the origin",
+   "(D) passing through the point (0,11)"
+  ],
+  "page": 241
+ },
+ {
+  "ex": "5.5",
+  "no": "4",
+  "text": "If $(5,7)$, $(3,p)$ and $(6,6)$ are collinear, then the value of $p$ is",
+  "opts": [
+   "3",
+   "6",
+   "9",
+   "12"
+  ],
+  "page": 242
+ },
+ {
+  "ex": "5.5",
+  "no": "5",
+  "text": "The point of intersection of $3x - y = 4$ and $x + y = 8$ is",
+  "opts": [
+   "(5,3)",
+   "(2,4)",
+   "(3,5)",
+   "(4,4)"
+  ],
+  "page": 242
+ },
+ {
+  "ex": "5.5",
+  "no": "6",
+  "text": "The slope of the line joining $(12,3)$, $(4,a)$ is $\\frac{1}{8}$. The value of 'a' is",
+  "opts": [
+   "1",
+   "4",
+   "-5",
+   "2"
+  ],
+  "page": 242
+ },
+ {
+  "ex": "5.5",
+  "no": "7",
+  "text": "The slope of the line which is perpendicular to a line joining the points $(0,0)$ and $(-8,8)$ is",
+  "opts": [
+   "-1",
+   "1",
+   "\\frac{1}{3}",
+   "-8"
+  ],
+  "page": 242
+ },
+ {
+  "ex": "5.5",
+  "no": "8",
+  "text": "If slope of the line $PQ$ is $\\frac{1}{\\sqrt{3}}$ then slope of the perpendicular bisector of $PQ$ is",
+  "opts": [
+   "\\sqrt{3}",
+   "-\\sqrt{3}",
+   "\\frac{1}{\\sqrt{3}}",
+   "0"
+  ],
+  "page": 242
+ },
+ {
+  "ex": "5.5",
+  "no": "9",
+  "text": "If $A$ is a point on the $Y$ axis whose ordinate is 8 and $B$ is a point on the $X$ axis whose abscissae is 5 then the equation of the line $AB$ is",
+  "opts": [
+   "$8x + 5y = 40$",
+   "$8x - 5y = 40$",
+   "$x = 8$",
+   "$y = 5$"
+  ],
+  "page": 242
+ },
+ {
+  "ex": "5.5",
+  "no": "10",
+  "text": "The equation of a line passing through the origin and perpendicular to the line $7x - 3y + 4 = 0$ is",
+  "opts": [
+   "$7x - 3y + 4 = 0$",
+   "$3x - 7y + 4 = 0$",
+   "$3x + 7y = 0$",
+   "$7x - 3y = 0$"
+  ],
+  "page": 242
+ },
+ {
+  "ex": "5.5",
+  "no": "11",
+  "text": "Consider four straight lines\n(i) $l_1: 3y = 4x + 5$ (ii) $l_2: 4y = 3x - 1$ (iii) $l_3: 4y + 3x = 7$ (iv) $l_4: 4x + 3y = 2$\nWhich of the following statement is true ?",
+  "opts": [
+   "$l_1$ and $l_2$ are perpendicular",
+   "$l_1$ and $l_4$ are parallel",
+   "$l_2$ and $l_4$ are perpendicular",
+   "$l_2$ and $l_3$ are parallel"
+  ],
+  "page": 242
+ },
+ {
+  "ex": "5.5",
+  "no": "12",
+  "text": "A straight line has equation $8y = 4x + 21$. Which of the following is true",
+  "opts": [
+   "The slope is 0.5 and the $y$ intercept is 2.6",
+   "The slope is 5 and the $y$ intercept is 1.6",
+   "The slope is 0.5 and the $y$ intercept is 1.6",
+   "The slope is 5 and the $y$ intercept is 2.6"
+  ],
+  "page": 242
+ },
+ {
+  "ex": "5.5",
+  "no": "13",
+  "text": "When proving that a quadrilateral is a trapezium, it is necessary to show",
+  "opts": [
+   "Two sides are parallel.",
+   "Two parallel and two non-parallel sides.",
+   "Opposite sides are parallel.",
+   "All sides are of equal length."
+  ],
+  "page": 242
+ },
+ {
+  "ex": "5.5",
+  "no": "14",
+  "text": "When proving that a quadrilateral is a parallelogram by using slopes you must find",
+  "opts": [
+   "The slopes of two sides",
+   "The slopes of two pair of opposite sides",
+   "The lengths of all sides",
+   "Both the lengths and slopes of two sides"
+  ],
+  "page": 242
+ },
+ {
+  "ex": "5.5",
+  "no": "15",
+  "text": "$(2, 1)$ is the point of intersection of two lines.",
+  "opts": [
+   "$x - y - 3 = 0$; $3x - y - 7 = 0$",
+   "$x + y = 3$; $3x + y = 7$",
+   "$3x + y = 3$; $x + y = 7$",
+   "$x + 3y - 3 = 0$; $x - y - 7 = 0$"
+  ],
+  "page": 242
+ },
+ {
+  "ex": "Unit Exercise - 5",
+  "no": "1",
+  "text": "PQRS is a rectangle formed by joining the points $P(-1, -1)$, $Q(-1, 4)$, $R(5, 4)$ and $S(5, -1)$. $A, B, C$ and $D$ are the mid-points of $PQ, QR, RS$ and $SP$ respectively. Is the quadrilateral $ABCD$ a square, a rectangle or a rhombus? Justify your answer.",
+  "opts": null,
+  "page": 243
+ },
+ {
+  "ex": "Unit Exercise - 5",
+  "no": "2",
+  "text": "The area of a triangle is 5 sq.units. Two of its vertices are $(2, 1)$ and $(3, -2)$. The third vertex is $(x, y)$ where $y = x + 3$. Find the coordinates of the third vertex.",
+  "opts": null,
+  "page": 243
+ },
+ {
+  "ex": "Unit Exercise - 5",
+  "no": "3",
+  "text": "Find the area of a triangle formed by the lines $3x + y - 2 = 0$, $5x + 2y - 3 = 0$ and $2x - y - 3 = 0$",
+  "opts": null,
+  "page": 243
+ },
+ {
+  "ex": "Unit Exercise - 5",
+  "no": "4",
+  "text": "If vertices of a quadrilateral are at $A(-5, 7)$, $B(-4, k)$, $C(-1, -6)$ and $D(4, 5)$ and its area is 72 sq.units. Find the value of $k$.",
+  "opts": null,
+  "page": 243
+ },
+ {
+  "ex": "Unit Exercise - 5",
+  "no": "5",
+  "text": "Without using distance formula, show that the points $(-2, -1)$, $(4, 0)$, $(3, 3)$ and $(-3, 2)$ are vertices of a parallelogram.",
+  "opts": null,
+  "page": 243
+ },
+ {
+  "ex": "Unit Exercise - 5",
+  "no": "6",
+  "text": "Find the equations of the lines, whose sum and product of intercepts are 1 and -6 respectively.",
+  "opts": null,
+  "page": 243
+ },
+ {
+  "ex": "Unit Exercise - 5",
+  "no": "7",
+  "text": "The owner of a milk store finds that, he can sell 980 litres of milk each week at ₹14/litre and 1220 litres of milk each week at ₹16/litre. Assuming a linear relationship between selling price and demand, how many litres could he sell weekly at ₹17/litre?",
+  "opts": null,
+  "page": 243
+ },
+ {
+  "ex": "Unit Exercise - 5",
+  "no": "8",
+  "text": "Find the image of the point $(3, 8)$ with respect to the line $x + 3y = 7$ assuming the line to be a plane mirror.",
+  "opts": null,
+  "page": 243
+ },
+ {
+  "ex": "Unit Exercise - 5",
+  "no": "9",
+  "text": "Find the equation of a line passing through the point of intersection of the lines $4x + 7y - 3 = 0$ and $2x - 3y + 1 = 0$ that has equal intercepts on the axes.",
+  "opts": null,
+  "page": 243
+ },
+ {
+  "ex": "Unit Exercise - 5",
+  "no": "10",
+  "text": "A person standing at a junction (crossing) of two straight paths represented by the equations $2x - 3y + 4 = 0$ and $3x + 4y - 5 = 0$ seek to reach the path whose equation is $6x - 7y + 8 = 0$ in the least time. Find the equation of the path that he should follow.",
+  "opts": null,
+  "page": 243
+ },
+ {
+  "ex": "6.1",
+  "no": "1",
+  "text": "Prove the following identities.\n(i) $\\cot \\theta + \\tan \\theta = \\sec \\theta \\csc \\theta$\n(ii) $\\tan^4 \\theta + \\tan^2 \\theta = \\sec^4 \\theta - \\sec^2 \\theta$",
+  "opts": null,
+  "page": 255
+ },
+ {
+  "ex": "6.1",
+  "no": "2",
+  "text": "Prove the following identities.\n(i) $\\dfrac{1 - \\tan^2 \\theta}{\\cot^2 \\theta - 1} = \\tan^2 \\theta$\n(ii) $\\dfrac{\\cos \\theta}{1 + \\sin \\theta} = \\sec \\theta - \\tan \\theta$",
+  "opts": null,
+  "page": 255
+ },
+ {
+  "ex": "6.1",
+  "no": "3",
+  "text": "Prove the following identities. (i) $\\sqrt{\\frac{1+\\sin\\theta}{1-\\sin\\theta}} = \\sec\\theta + \\tan\\theta$ (ii) $\\sqrt{\\frac{1+\\sin\\theta}{1-\\sin\\theta}} + \\sqrt{\\frac{1-\\sin\\theta}{1+\\sin\\theta}} = 2\\sec\\theta$",
+  "opts": null,
+  "page": 256
+ },
+ {
+  "ex": "6.1",
+  "no": "4",
+  "text": "Prove the following identities. (i) $\\sec^6\\theta = \\tan^6\\theta + 3\\tan^2\\theta \\sec^2\\theta + 1$ (ii) $(\\sin\\theta + \\sec\\theta)^2 + (\\cos\\theta + \\operatorname{cosec}\\theta)^2 = 1 + (\\sec\\theta + \\operatorname{cosec}\\theta)^2$",
+  "opts": null,
+  "page": 256
+ },
+ {
+  "ex": "6.1",
+  "no": "5",
+  "text": "Prove the following identities. (i) $\\sec^4\\theta(1 - \\sin^4\\theta) - 2\\tan^2\\theta = 1$ (ii) $\\frac{\\cot\\theta - \\cos\\theta}{\\cot\\theta + \\cos\\theta} = \\frac{\\operatorname{cosec}\\theta - 1}{\\operatorname{cosec}\\theta + 1}$",
+  "opts": null,
+  "page": 256
+ },
+ {
+  "ex": "6.1",
+  "no": "6",
+  "text": "Prove the following identities. (i) $\\frac{\\sin A - \\sin B}{\\cos A + \\cos B} + \\frac{\\cos A - \\cos B}{\\sin A + \\sin B} = 0$ (ii) $\\frac{\\sin^3 A + \\cos^3 A}{\\sin A + \\cos A} + \\frac{\\sin^3 A - \\cos^3 A}{\\sin A - \\cos A} = 2$",
+  "opts": null,
+  "page": 256
+ },
+ {
+  "ex": "6.1",
+  "no": "7",
+  "text": "(i) If $\\sin\\theta + \\cos\\theta = \\sqrt{3}$, then prove that $\\tan\\theta + \\cot\\theta = 1$. (ii) If $\\sqrt{3}\\sin\\theta - \\cos\\theta = 0$, then show that $\\tan 3\\theta = \\frac{3\\tan\\theta - \\tan^3\\theta}{1 - 3\\tan^2\\theta}$",
+  "opts": null,
+  "page": 256
+ },
+ {
+  "ex": "6.1",
+  "no": "8",
+  "text": "(i) If $\\frac{\\cos\\alpha}{\\cos\\beta} = m$ and $\\frac{\\cos\\alpha}{\\sin\\beta} = n$, then prove that $(m^2 + n^2)\\cos^2\\beta = n^2$ (ii) If $\\cot\\theta + \\tan\\theta = x$ and $\\sec\\theta - \\cos\\theta = y$, then prove that $(x^2y)^{2/3} - (xy^2)^{2/3} = 1$",
+  "opts": null,
+  "page": 256
+ },
+ {
+  "ex": "6.1",
+  "no": "9",
+  "text": "(i) If $\\sin\\theta + \\cos\\theta = p$ and $\\sec\\theta + \\operatorname{cosec}\\theta = q$, then prove that $q(p^2 - 1) = 2p$ (ii) If $\\sin\\theta(1 + \\sin^2\\theta) = \\cos^2\\theta$, then prove that $\\cos^6\\theta - 4\\cos^4\\theta + 8\\cos^2\\theta = 4$",
+  "opts": null,
+  "page": 256
+ },
+ {
+  "ex": "6.1",
+  "no": "10",
+  "text": "If $\\frac{\\cos\\theta}{1+\\sin\\theta} = \\frac{1}{a}$, then prove that $\\frac{a^2 - 1}{a^2 + 1} = \\sin\\theta$",
+  "opts": null,
+  "page": 256
+ },
+ {
+  "ex": "6.2",
+  "no": "1",
+  "text": "Find the angle of elevation of the top of a tower from a point on the ground, which is 30 m away from the foot of a tower of height $10\\sqrt{3}$ m.",
+  "opts": null,
+  "page": 263
+ },
+ {
+  "ex": "6.2",
+  "no": "2",
+  "text": "A road is flanked on either side by continuous rows of houses of height $4\\sqrt{3}$ m with no space in between them. A pedestrian is standing on the median of the road facing a row house. The angle of elevation from the pedestrian to the top of the house is $30^\\circ$. Find the width of the road.",
+  "opts": null,
+  "page": 263
+ },
+ {
+  "ex": "6.2",
+  "no": "3",
+  "text": "To a man standing outside his house, the angles of elevation of the top and bottom of a window are $60^\\circ$ and $45^\\circ$ respectively. If the height of the man is 180 cm and if he is 5 m away from the wall, what is the height of the window? ($\\sqrt{3} = 1.732$)",
+  "opts": null,
+  "page": 263
+ },
+ {
+  "ex": "6.2",
+  "no": "4",
+  "text": "A statue 1.6 m tall stands on the top of a pedestal. From a point on the ground, the angle of elevation of the top of the statue is $60^\\circ$ and from the same point the angle of elevation of the top of the pedestal is $40^\\circ$. Find the height of the pedestal. ($\\tan 40^\\circ = 0.8391$, $\\sqrt{3} = 1.732$)",
+  "opts": null,
+  "page": 263
+ },
+ {
+  "ex": "6.2",
+  "no": "5",
+  "text": "A flag pole of height ‘h’ metres is on the top of the hemispherical dome of radius ‘r’ metres. A man is standing 7 m away from the dome. Seeing the top of the pole at an angle $45^\\circ$ and moving 5 m away from the dome and seeing the bottom of the pole at an angle $30^\\circ$. Find (i) the height of the pole (ii) radius of the dome. ($\\sqrt{3} = 1.732$)",
+  "opts": null,
+  "page": 263
+ },
+ {
+  "ex": "6.2",
+  "no": "6",
+  "text": "The top of a 15 m high tower makes an angle of elevation of 60° with the bottom of an electronic pole and angle of elevation of 30° with the top of the pole. What is the height of the electric pole?",
+  "opts": null,
+  "page": 264
+ },
+ {
+  "ex": "6.3",
+  "no": "1",
+  "text": "From the top of a rock $50\\sqrt{3}$ m high, the angle of depression of a car on the ground is observed to be $30^\\circ$. Find the distance of the car from the rock.",
+  "opts": null,
+  "page": 267
+ },
+ {
+  "ex": "6.3",
+  "no": "2",
+  "text": "The horizontal distance between two buildings is 70 m. The angle of depression of the top of the first building when seen from the top of the second building is $45^\\circ$. If the height of the second building is 120 m, find the height of the first building.",
+  "opts": null,
+  "page": 267
+ },
+ {
+  "ex": "6.3",
+  "no": "3",
+  "text": "From the top of the tower 60 m high the angles of depression of the top and bottom of a vertical lamp post are observed to be $38^\\circ$ and $60^\\circ$ respectively. Find the height of the lamp post. ($\\tan 38^\\circ = 0.7813, \\sqrt{3} = 1.732$)",
+  "opts": null,
+  "page": 267
+ },
+ {
+  "ex": "6.3",
+  "no": "4",
+  "text": "An aeroplane at an altitude of 1800 m finds that two boats are sailing towards it in the same direction. The angles of depression of the boats as observed from the aeroplane are $60^\\circ$ and $30^\\circ$ respectively. Find the distance between the two boats. ($\\sqrt{3} = 1.732$)",
+  "opts": null,
+  "page": 267
+ },
+ {
+  "ex": "6.3",
+  "no": "5",
+  "text": "From the top of a lighthouse, the angle of depression of two ships on the opposite sides of it are observed to be $30^\\circ$ and $60^\\circ$. If the height of the lighthouse is $h$ meters and the line joining the ships passes through the foot of the lighthouse, show that the distance between the ships is $\\frac{4h}{\\sqrt{3}}$ m.",
+  "opts": null,
+  "page": 267
+ },
+ {
+  "ex": "6.3",
+  "no": "6",
+  "text": "A lift in a building of height 90 feet with transparent glass walls is descending from the top of the building. At the top of the building, the angle of depression to a fountain in the garden is $60^\\circ$. Two minutes later, the angle of depression reduces to $30^\\circ$. If the fountain is $30\\sqrt{3}$ feet from the entrance of the lift, find the speed of the lift which is descending.",
+  "opts": null,
+  "page": 267
+ },
+ {
+  "ex": "6.4",
+  "no": "1",
+  "text": "From the top of a tree of height 13 m the angle of elevation and depression of the top and bottom of another tree are 45° and 30° respectively. Find the height of the second tree. (√3 = 1.732)",
+  "opts": null,
+  "page": 270
+ },
+ {
+  "ex": "6.4",
+  "no": "2",
+  "text": "A man is standing on the deck of a ship, which is 40 m above water level. He observes the angle of elevation of the top of a hill as $60^{\\circ}$ and the angle of depression of the base of the hill as $30^{\\circ}$. Calculate the distance of the hill from the ship and the height of the hill. ($\\sqrt{3} = 1.732$)",
+  "opts": null,
+  "page": 271
+ },
+ {
+  "ex": "6.4",
+  "no": "3",
+  "text": "If the angle of elevation of a cloud from a point 'h' metres above a lake is $\\theta_{1}$ and the angle of depression of its reflection in the lake is $\\theta_{2}$. Prove that the height that the cloud is located from the ground is $\\frac{h(\\tan \\theta_{1} + \\tan \\theta_{2})}{\\tan \\theta_{2} - \\tan \\theta_{1}}$.",
+  "opts": null,
+  "page": 271
+ },
+ {
+  "ex": "6.4",
+  "no": "4",
+  "text": "The angle of elevation of the top of a cell phone tower from the foot of a high apartment is $60^{\\circ}$ and the angle of depression of the foot of the tower from the top of the apartment is $30^{\\circ}$. If the height of the apartment is 50 m, find the height of the cell phone tower. According to radiations control norms, the minimum height of a cell phone tower should be 120 m. State if the height of the above mentioned cell phone tower meets the radiation norms.",
+  "opts": null,
+  "page": 271
+ },
+ {
+  "ex": "6.4",
+  "no": "5",
+  "text": "The angles of elevation and depression of the top and bottom of a lamp post from the top of a 66 m high apartment are $60^{\\circ}$ and $30^{\\circ}$ respectively. Find\n(i) The height of the lamp post.\n(ii) The difference between height of the lamp post and the apartment.\n(iii) The distance between the lamp post and the apartment. ($\\sqrt{3} = 1.732$)",
+  "opts": null,
+  "page": 271
+ },
+ {
+  "ex": "6.4",
+  "no": "6",
+  "text": "Three villagers A, B and C can see each other using telescope across a valley. The horizontal distance between A and B is 8 km and the horizontal distance between B and C is 12 km. The angle of depression of B from A is $20^{\\circ}$ and the angle of elevation of C from B is $30^{\\circ}$. Calculate : (i) the vertical height between A and B. (ii) the vertical height between B and C. ($\\tan 20^{\\circ} = 0.3640, \\sqrt{3} = 1.732$)",
+  "opts": null,
+  "page": 271
+ },
+ {
+  "ex": "6.5",
+  "no": "1",
+  "text": "The value of $\\sin^{2}\\theta + \\frac{1}{1+\\tan^{2}\\theta}$ is equal to",
+  "opts": [
+   "(A) $\\tan^{2}\\theta$",
+   "(B) 1",
+   "(C) $\\cot^{2}\\theta$",
+   "(D) 0"
+  ],
+  "page": 271
+ },
+ {
+  "ex": "6.5",
+  "no": "2",
+  "text": "$\\tan\\theta\\text{cosec}^{2}\\theta - \\tan\\theta$ is equal to",
+  "opts": [
+   "(A) $\\sec\\theta$",
+   "(B) $\\cot^{2}\\theta$",
+   "(C) $\\sin\\theta$",
+   "(D) $\\cot\\theta$"
+  ],
+  "page": 271
+ },
+ {
+  "ex": "6.5",
+  "no": "3",
+  "text": "If $(\\sin \\alpha + \\text{cosec}\\alpha)^{2} + (\\cos \\alpha + \\sec \\alpha)^{2} = k + \\tan^{2}\\alpha + \\cot^{2}\\alpha$, then the value of k is equal to",
+  "opts": [
+   "(A) 9",
+   "(B) 7",
+   "(C) 5",
+   "(D) 3"
+  ],
+  "page": 271
+ },
+ {
+  "ex": "6.5",
+  "no": "4",
+  "text": "If $\\sin \\theta + \\cos \\theta = a$ and $\\sec \\theta + \\text{cosec} \\theta = b$, then the value of $b(a^2 - 1)$ is equal to",
+  "opts": [
+   "$2a$",
+   "$3a$",
+   "$0$",
+   "$2ab$"
+  ],
+  "page": 272
+ },
+ {
+  "ex": "6.5",
+  "no": "5",
+  "text": "If $5x = \\sec \\theta$ and $\\dfrac{5}{y} = \\tan \\theta$, then $x^2 - \\dfrac{1}{y^2}$ is equal to",
+  "opts": [
+   "$25$",
+   "$\\dfrac{1}{25}$",
+   "$5$",
+   "$1$"
+  ],
+  "page": 272
+ },
+ {
+  "ex": "6.5",
+  "no": "6",
+  "text": "If $\\sin \\theta = \\cos \\theta$, then $2\\tan^2 \\theta + \\sin^2 \\theta - 1$ is equal to",
+  "opts": [
+   "$\\dfrac{-3}{2}$",
+   "$\\dfrac{3}{2}$",
+   "$\\dfrac{2}{3}$",
+   "$\\dfrac{-2}{3}$"
+  ],
+  "page": 272
+ },
+ {
+  "ex": "6.5",
+  "no": "7",
+  "text": "If $x = a \\tan \\theta$ and $y = b \\sec \\theta$ then",
+  "opts": [
+   "$\\dfrac{y^2}{b^2} - \\dfrac{x^2}{a^2} = 1$",
+   "$\\dfrac{x^2}{a^2} - \\dfrac{y^2}{b^2} = 1$",
+   "$\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1$",
+   "$\\dfrac{x^2}{a^2} - \\dfrac{y^2}{b^2} = 0$"
+  ],
+  "page": 272
+ },
+ {
+  "ex": "6.5",
+  "no": "8",
+  "text": "$(1 + \\tan \\theta + \\sec \\theta)(1 + \\cot \\theta - \\text{cosec} \\theta)$ is equal to",
+  "opts": [
+   "$0$",
+   "$1$",
+   "$2$",
+   "$-1$"
+  ],
+  "page": 272
+ },
+ {
+  "ex": "6.5",
+  "no": "9",
+  "text": "$a \\cot \\theta + b \\text{cosec} \\theta = p$ and $b \\cot \\theta + a \\text{cosec} \\theta = q$ then $p^2 - q^2$ is equal to",
+  "opts": [
+   "$a^2 - b^2$",
+   "$b^2 - a^2$",
+   "$a^2 + b^2$",
+   "$b - a$"
+  ],
+  "page": 272
+ },
+ {
+  "ex": "6.5",
+  "no": "10",
+  "text": "If the ratio of the height of a tower and the length of its shadow is $\\sqrt{3} : 1$, then the angle of elevation of the sun has measure",
+  "opts": [
+   "$45^\\circ$",
+   "$30^\\circ$",
+   "$90^\\circ$",
+   "$60^\\circ$"
+  ],
+  "page": 272
+ },
+ {
+  "ex": "6.5",
+  "no": "11",
+  "text": "The electric pole subtends an angle of $30^\\circ$ at a point on the same level as its foot. At a second point '$b$' metres above the first, the depression of the foot of the pole is $60^\\circ$. The height of the pole (in metres) is equal to",
+  "opts": [
+   "$\\sqrt{3} b$",
+   "$\\dfrac{b}{3}$",
+   "$\\dfrac{b}{2}$",
+   "$\\dfrac{b}{\\sqrt{3}}$"
+  ],
+  "page": 272
+ },
+ {
+  "ex": "6.5",
+  "no": "12",
+  "text": "A tower is $60\\text{ m}$ heigh. Its shadow reduces by $x$ metres when the angle of elevation of the sun increases from $30^\\circ$ to $45^\\circ$ then $x$ is equal to",
+  "opts": [
+   "$41.92\\text{ m}$",
+   "$43.92\\text{ m}$",
+   "$43\\text{ m}$",
+   "$45.6\\text{ m}$"
+  ],
+  "page": 272
+ },
+ {
+  "ex": "6.5",
+  "no": "13",
+  "text": "The angle of depression of the top and bottom of $20\\text{ m}$ tall building from the top of a multistoried building are $30^\\circ$ and $60^\\circ$ respectively. The height of the multistoried building and the distance between two buildings (in metres) is",
+  "opts": [
+   "$20, 10\\sqrt{3}$",
+   "$30, 5\\sqrt{3}$",
+   "$20, 10$",
+   "$30, 10\\sqrt{3}$"
+  ],
+  "page": 272
+ },
+ {
+  "ex": "6.5",
+  "no": "14",
+  "text": "Two persons are standing '$x$' metres apart from each other and the height of the first person is double that of the other. If from the middle point of the line joining their feet an observer finds the angular elevations of their tops to be complementary, then the height of the shorter person (in metres) is",
+  "opts": [
+   "$\\sqrt{2} x$",
+   "$\\dfrac{x}{2\\sqrt{2}}$",
+   "$\\dfrac{x}{\\sqrt{2}}$",
+   "$2x$"
+  ],
+  "page": 272
+ },
+ {
+  "ex": "6.5",
+  "no": "15",
+  "text": "The angle of elevation of a cloud from a point $h$ metres above a lake is $\\beta$. The angle of depression of its reflection in the lake is $45^\\circ$. The height of location of the cloud from the lake is",
+  "opts": [
+   "$\\frac{h(1 + \\tan \\beta)}{1 - \\tan \\beta}$",
+   "$\\frac{h(1 - \\tan \\beta)}{1 + \\tan \\beta}$",
+   "$h \\tan(45^\\circ - \\beta)$",
+   "none of these"
+  ],
+  "page": 273
+ },
+ {
+  "ex": "Unit Exercise - 6",
+  "no": "1",
+  "text": "Prove that (i) $\\cot^2 A \\left( \\frac{\\sec A - 1}{1 + \\sin A} \\right) + \\sec^2 A \\left( \\frac{\\sin A - 1}{1 + \\sec A} \\right) = 0$ (ii) $\\frac{\\tan^2 \\theta - 1}{\\tan^2 \\theta + 1} = 1 - 2 \\cos^2 \\theta$",
+  "opts": null,
+  "page": 273
+ },
+ {
+  "ex": "Unit Exercise - 6",
+  "no": "2",
+  "text": "Prove that $\\left( \\frac{1 + \\sin \\theta - \\cos \\theta}{1 + \\sin \\theta + \\cos \\theta} \\right)^2 = \\frac{1 - \\cos \\theta}{1 + \\cos \\theta}$",
+  "opts": null,
+  "page": 273
+ },
+ {
+  "ex": "Unit Exercise - 6",
+  "no": "3",
+  "text": "If $x \\sin^3 \\theta + y \\cos^3 \\theta = \\sin \\theta \\cos \\theta$ and $x \\sin \\theta = y \\cos \\theta$, then prove that $x^2 + y^2 = 1$.",
+  "opts": null,
+  "page": 273
+ },
+ {
+  "ex": "Unit Exercise - 6",
+  "no": "4",
+  "text": "If $a \\cos \\theta - b \\sin \\theta = c$, then prove that $(a \\sin \\theta + b \\cos \\theta) = \\pm \\sqrt{a^2 + b^2 - c^2}$.",
+  "opts": null,
+  "page": 273
+ },
+ {
+  "ex": "Unit Exercise - 6",
+  "no": "5",
+  "text": "A bird is sitting on the top of a 80 m high tree. From a point on the ground, the angle of elevation of the bird is $45^\\circ$. The bird flies away horizontally in such away that it remained at a constant height from the ground. After 2 seconds, the angle of elevation of the bird from the same point is $30^\\circ$. Determine the speed at which the bird flies. ($\\sqrt{3} = 1.732$)",
+  "opts": null,
+  "page": 273
+ },
+ {
+  "ex": "Unit Exercise - 6",
+  "no": "6",
+  "text": "An aeroplane is flying parallel to the Earth's surface at a speed of 175 m/sec and at a height of 600 m. The angle of elevation of the aeroplane from a point on the Earth's surface is $37^\\circ$. After what period of time does the angle of elevation increase to $53^\\circ$? ($\\tan 53^\\circ = 1.3270$, $\\tan 37^\\circ = 0.7536$)",
+  "opts": null,
+  "page": 273
+ },
+ {
+  "ex": "Unit Exercise - 6",
+  "no": "7",
+  "text": "A bird is flying from $A$ towards $B$ at an angle of $35^\\circ$, a point 30 km away from $A$. At $B$ it changes its course of flight and heads towards $C$ on a bearing of $48^\\circ$ and distance 32 km away. (i) How far is $B$ to the North of $A$? (ii) How far is $B$ to the West of $A$? (iii) How far is $C$ to the North of $B$? (iv) How far is $C$ to the East of $B$? ($\\sin 55^\\circ = 0.8192$, $\\cos 55^\\circ = 0.5736$, $\\sin 42^\\circ = 0.6691$, $\\cos 42^\\circ = 0.7431$)",
+  "opts": null,
+  "page": 273
+ },
+ {
+  "ex": "Unit Exercise - 6",
+  "no": "8",
+  "text": "Two ships are sailing in the sea on either side of the lighthouse. The angles of depression of two ships as observed from the top of the lighthouse are $60^\\circ$ and $45^\\circ$ respectively. If the distance between the ships is $200 \\left( \\frac{\\sqrt{3} + 1}{\\sqrt{3}} \\right)$ metres, find the height of the lighthouse.",
+  "opts": null,
+  "page": 273
+ },
+ {
+  "ex": "Unit Exercise - 6",
+  "no": "9",
+  "text": "A building and a statue are in opposite side of a street from each other 35 m apart. From a point on the roof of building the angle of elevation of the top of statue is $24^\\circ$ and the angle of depression of base of the statue is $34^\\circ$. Find the height of the statue. ($\\tan 24^\\circ = 0.4452$, $\\tan 34^\\circ = 0.6745$)",
+  "opts": null,
+  "page": 273
+ },
+ {
+  "ex": "7.1",
+  "no": "1",
+  "text": "The radius and height of a cylinder are in the ratio 5:7 and its curved surface area is 5500 sq.cm. Find its radius and height.",
+  "opts": null,
+  "page": 288
+ },
+ {
+  "ex": "7.1",
+  "no": "2",
+  "text": "A solid iron cylinder has total surface area of 1848 sq.cm. Its curved surface area is five - sixth of its total surface area. Find the radius and height of the iron cylinder.",
+  "opts": null,
+  "page": 288
+ },
+ {
+  "ex": "7.1",
+  "no": "3",
+  "text": "The external radius and the length of a hollow wooden log are 16 cm and 13 cm respectively. If its thickness is 4 cm then find its T.S.A.",
+  "opts": null,
+  "page": 288
+ },
+ {
+  "ex": "7.1",
+  "no": "4",
+  "text": "A right angled triangle $PQR$ where $\\angle Q = 90^\\circ$ is rotated about $QR$ and $PQ$. If $QR=16$ cm and $PR=20$ cm, compare the curved surface areas of the right circular cones so formed by the triangle.",
+  "opts": null,
+  "page": 288
+ },
+ {
+  "ex": "7.1",
+  "no": "5",
+  "text": "4 persons live in a conical tent whose slant height is 19 m. If each person require 22 m$^2$ of the floor area, then find the height of the tent.",
+  "opts": null,
+  "page": 288
+ },
+ {
+  "ex": "7.1",
+  "no": "6",
+  "text": "A girl wishes to prepare birthday caps in the form of right circular cones for her birthday party, using a sheet of paper whose area is 5720 cm$^2$, how many caps can be made with radius 5 cm and height 12 cm.",
+  "opts": null,
+  "page": 288
+ },
+ {
+  "ex": "7.1",
+  "no": "7",
+  "text": "The ratio of the radii of two right circular cones of same height is 1:3. Find the ratio of their curved surface area when the height of each cone is 3 times the radius of the smaller cone.",
+  "opts": null,
+  "page": 288
+ },
+ {
+  "ex": "7.1",
+  "no": "8",
+  "text": "The radius of a sphere increases by 25%. Find the percentage increase in its surface area.",
+  "opts": null,
+  "page": 288
+ },
+ {
+  "ex": "7.1",
+  "no": "9",
+  "text": "The internal and external diameters of a hollow hemispherical vessel are 20 cm and 28 cm respectively. Find the cost to paint the vessel all over at ₹ 0.14 per cm$^2$.",
+  "opts": null,
+  "page": 288
+ },
+ {
+  "ex": "7.1",
+  "no": "10",
+  "text": "The frustum shaped outer portion of the table lamp has to be painted including the top part. Find the total cost of painting the lamp if the cost of painting 1 sq.cm is ₹ 2.",
+  "opts": null,
+  "page": 288
+ },
+ {
+  "ex": "7.2",
+  "no": "1",
+  "text": "A 14 m deep well with inner diameter 10 m is dug and the earth taken out is evenly spread all around the well to form an embankment of width 5 m. Find the height of the embankment.",
+  "opts": null,
+  "page": 296
+ },
+ {
+  "ex": "7.2",
+  "no": "2",
+  "text": "A cylindrical glass with diameter 20 cm has water to a height of 9 cm. A small cylindrical metal of radius 5 cm and height 4 cm is immersed completely. Calculate the raise of the water in the glass?",
+  "opts": null,
+  "page": 296
+ },
+ {
+  "ex": "7.2",
+  "no": "3",
+  "text": "If the circumference of a conical wooden piece is 484 cm then find its volume when its height is 105 cm.",
+  "opts": null,
+  "page": 296
+ },
+ {
+  "ex": "7.2",
+  "no": "4",
+  "text": "A conical container is fully filled with petrol. The radius is 10m and the height is 15 m. If the container can release the petrol through its bottom at the rate of 25 cu. meter per minute, in how many minutes the container will be emptied. Round off your answer to the nearest minute.",
+  "opts": null,
+  "page": 296
+ },
+ {
+  "ex": "7.2",
+  "no": "5",
+  "text": "A right angled triangle whose sides are 6 cm, 8 cm and 10 cm is revolved about the sides containing the right angle in two ways. Find the difference in volumes of the two solids so formed.",
+  "opts": null,
+  "page": 296
+ },
+ {
+  "ex": "7.2",
+  "no": "6",
+  "text": "The volumes of two cones of same base radius are 3600 cm$^{3}$ and 5040 cm$^{3}$. Find the ratio of heights.",
+  "opts": null,
+  "page": 296
+ },
+ {
+  "ex": "7.2",
+  "no": "7",
+  "text": "If the ratio of radii of two spheres is 4:7, find the ratio of their volumes.",
+  "opts": null,
+  "page": 296
+ },
+ {
+  "ex": "7.2",
+  "no": "8",
+  "text": "A solid sphere and a solid hemisphere have equal total surface area. Prove that the ratio of their volume is $3\\sqrt{3} : 4$.",
+  "opts": null,
+  "page": 296
+ },
+ {
+  "ex": "7.2",
+  "no": "9",
+  "text": "The outer and the inner surface areas of a spherical copper shell are 576$\\pi$ cm$^{2}$ and 324$\\pi$ cm$^{2}$ respectively. Find the volume of the material required to make the shell.",
+  "opts": null,
+  "page": 296
+ },
+ {
+  "ex": "7.2",
+  "no": "10",
+  "text": "A container open at the top is in the form of a frustum of a cone of height 16 cm with radii of its lower and upper ends are 8 cm and 20 cm respectively. Find the cost of milk which can completely fill a container at the rate of ₹40 per litre.",
+  "opts": null,
+  "page": 296
+ },
+ {
+  "ex": "7.3",
+  "no": "1",
+  "text": "A vessel is in the form of a hemispherical bowl mounted by a hollow cylinder. The diameter is 14 cm and the height of the vessel is 13 cm. Find the capacity of the vessel.",
+  "opts": null,
+  "page": 300
+ },
+ {
+  "ex": "7.3",
+  "no": "2",
+  "text": "Nathan, an engineering student was asked to make a model shaped like a cylinder with two cones attached at its two ends. The diameter of the model is 3 cm and its length is 12 cm. If each cone has a height of 2 cm, find the volume of the model that Nathan made.",
+  "opts": null,
+  "page": 300
+ },
+ {
+  "ex": "7.3",
+  "no": "3",
+  "text": "From a solid cylinder whose height is 2.4 cm and the diameter 1.4 cm, a cone of the same height and same diameter is carved out. Find the volume of the remaining solid to the nearest $cm^3$.",
+  "opts": null,
+  "page": 300
+ },
+ {
+  "ex": "7.3",
+  "no": "4",
+  "text": "A solid consisting of a right circular cone of height 12 cm and radius 6 cm standing on a hemisphere of radius 6 cm is placed upright in a right circular cylinder full of water such that it touches the bottom. Find the volume of the water displaced out of the cylinder, if the radius of the cylinder is 6 cm and height is 18 cm.",
+  "opts": null,
+  "page": 300
+ },
+ {
+  "ex": "7.3",
+  "no": "5",
+  "text": "A capsule is in the shape of a cylinder with two hemisphere stuck to each of its ends. If the length of the entire capsule is 12 mm and the diameter of the capsule is 3 mm, how much medicine it can hold?",
+  "opts": null,
+  "page": 300
+ },
+ {
+  "ex": "7.3",
+  "no": "6",
+  "text": "As shown in figure a cubical block of side 7 cm is surmounted by a hemisphere. Find the surface area of the solid.",
+  "opts": null,
+  "page": 300
+ },
+ {
+  "ex": "7.3",
+  "no": "7",
+  "text": "A right circular cylinder just enclose a sphere of radius r units. Calculate \n(i) the surface area of the sphere\n(ii) the curved surface area of the cylinder\n(iii) the ratio of the areas obtained in (i) and (ii).",
+  "opts": null,
+  "page": 300
+ },
+ {
+  "ex": "7.4",
+  "no": "1",
+  "text": "An aluminium sphere of radius 12 cm is melted to make a cylinder of radius 8 cm. Find the height of the cylinder.",
+  "opts": null,
+  "page": 302
+ },
+ {
+  "ex": "7.4",
+  "no": "2",
+  "text": "Water is flowing at the rate of 15 km per hour through a pipe of diameter 14 cm into a rectangular tank which is 50 m long and 44 m wide. Find the time in which the level of water in the tanks will rise by 21 cm.",
+  "opts": null,
+  "page": 302
+ },
+ {
+  "ex": "7.4",
+  "no": "3",
+  "text": "A conical flask is full of water. The flask has base radius $r$ units and height $h$ units, the water is poured into a cylindrical flask of base radius $xr$ units. Find the height of water in the cylindrical flask.",
+  "opts": null,
+  "page": 302
+ },
+ {
+  "ex": "7.4",
+  "no": "4",
+  "text": "A solid right circular cone of diameter 14 cm and height 8 cm is melted to form a hollow sphere. If the external diameter of the sphere is 10 cm, find the internal diameter.",
+  "opts": null,
+  "page": 303
+ },
+ {
+  "ex": "7.4",
+  "no": "5",
+  "text": "Seenu’s house has an overhead tank in the shape of a cylinder. This is filled by pumping water from a sump (underground tank) which is in the shape of a cuboid. The sump has dimensions 2 m $\\times$ 1.5 m $\\times$ 1 m. The overhead tank has its radius of 60 cm and height 105 cm. Find the volume of the water left in the sump after the overhead tank has been completely filled with water from the sump which has been full, initially.",
+  "opts": null,
+  "page": 303
+ },
+ {
+  "ex": "7.4",
+  "no": "6",
+  "text": "The internal and external diameter of a hollow hemispherical shell are 6 cm and 10 cm respectively. If it is melted and recast into a solid cylinder of diameter 14 cm, then find the height of the cylinder.",
+  "opts": null,
+  "page": 303
+ },
+ {
+  "ex": "7.4",
+  "no": "7",
+  "text": "A solid sphere of radius 6 cm is melted into a hollow cylinder of uniform thickness. If the external radius of the base of the cylinder is 5 cm and its height is 32 cm, then find the thickness of the cylinder.",
+  "opts": null,
+  "page": 303
+ },
+ {
+  "ex": "7.4",
+  "no": "8",
+  "text": "A hemispherical bowl is filled to the brim with juice. The juice is poured into a cylindrical vessel whose radius is 50% more than its height. If the diameter is same for both the bowl and the cylinder then find the percentage of juice that can be transferred from the bowl into the cylindrical vessel.",
+  "opts": null,
+  "page": 303
+ },
+ {
+  "ex": "7.5",
+  "no": "1",
+  "text": "The curved surface area of a right circular cone of height 15 cm and base diameter 16 cm is",
+  "opts": [
+   "(A) 60$\\pi$ cm$^2$",
+   "(B) 68$\\pi$ cm$^2$",
+   "(C) 120$\\pi$ cm$^2$",
+   "(D) 136$\\pi$ cm$^2$"
+  ],
+  "page": 303
+ },
+ {
+  "ex": "7.5",
+  "no": "2",
+  "text": "If two solid hemispheres of same base radius r units are joined together along their bases, then curved surface area of this new solid is",
+  "opts": [
+   "(A) 4$\\pi r^2$ sq. units",
+   "(B) 6$\\pi r^2$ sq. units",
+   "(C) 3$\\pi r^2$ sq. units",
+   "(D) 8$\\pi r^2$ sq. units"
+  ],
+  "page": 303
+ },
+ {
+  "ex": "7.5",
+  "no": "3",
+  "text": "The height of a right circular cone whose radius is 5 cm and slant height is 13 cm will be",
+  "opts": [
+   "(A) 12 cm",
+   "(B) 10 cm",
+   "(C) 13 cm",
+   "(D) 5 cm"
+  ],
+  "page": 303
+ },
+ {
+  "ex": "7.5",
+  "no": "4",
+  "text": "If the radius of the base of a right circular cylinder is halved keeping the same height, then the ratio of the volume of the cylinder thus obtained to the volume of original cylinder is",
+  "opts": [
+   "(A) 1:2",
+   "(B) 1:4",
+   "(C) 1:6",
+   "(D) 1:8"
+  ],
+  "page": 303
+ },
+ {
+  "ex": "7.5",
+  "no": "5",
+  "text": "The total surface area of a cylinder whose radius is $\\frac{1}{3}$ of its height is",
+  "opts": [
+   "(A) $\\frac{9\\pi h^2}{8}$ sq.units",
+   "(B) 24$\\pi h^2$ sq.units",
+   "(C) $\\frac{8\\pi h^2}{9}$ sq.units",
+   "(D) $\\frac{56\\pi h^2}{9}$ sq.units"
+  ],
+  "page": 303
+ },
+ {
+  "ex": "7.5",
+  "no": "6",
+  "text": "In a hollow cylinder, the sum of the external and internal radii is 14 cm and the width is 4 cm. If its height is 20 cm, the volume of the material in it is",
+  "opts": [
+   "(A) 5600$\\pi$ cm$^3$",
+   "(B) 1120$\\pi$ cm$^3$",
+   "(C) 56$\\pi$ cm$^3$",
+   "(D) 3600$\\pi$ cm$^3$"
+  ],
+  "page": 303
+ },
+ {
+  "ex": "7.5",
+  "no": "7",
+  "text": "If the radius of the base of a cone is tripled and the height is doubled then the volume is",
+  "opts": [
+   "(A) made 6 times",
+   "(B) made 18 times",
+   "(C) made 12 times",
+   "(D) unchanged"
+  ],
+  "page": 304
+ },
+ {
+  "ex": "7.5",
+  "no": "8",
+  "text": "The total surface area of a hemi-sphere is how much times the square of its radius.",
+  "opts": [
+   "(A) $\\pi$",
+   "(B) $4\\pi$",
+   "(C) $3\\pi$",
+   "(D) $2\\pi$"
+  ],
+  "page": 304
+ },
+ {
+  "ex": "7.5",
+  "no": "9",
+  "text": "A solid sphere of radius $x$ cm is melted and cast into a shape of a solid cone of same radius. The height of the cone is",
+  "opts": [
+   "(A) $3x$ cm",
+   "(B) $x$ cm",
+   "(C) $4x$ cm",
+   "(D) $2x$ cm"
+  ],
+  "page": 304
+ },
+ {
+  "ex": "7.5",
+  "no": "10",
+  "text": "A frustum of a right circular cone is of height 16cm with radii of its ends as 8cm and 20cm. Then, the volume of the frustum is",
+  "opts": [
+   "(A) $3328\\pi$ cm$^3$",
+   "(B) $3228\\pi$ cm$^3$",
+   "(C) $3240\\pi$ cm$^3$",
+   "(D) $3340\\pi$ cm$^3$"
+  ],
+  "page": 304
+ },
+ {
+  "ex": "7.5",
+  "no": "11",
+  "text": "A shuttle cock used for playing badminton has the shape of the combination of",
+  "opts": [
+   "(A) a cylinder and a sphere",
+   "(B) a hemisphere and a cone",
+   "(C) a sphere and a cone",
+   "(D) frustum of a cone and a hemisphere"
+  ],
+  "page": 304
+ },
+ {
+  "ex": "7.5",
+  "no": "12",
+  "text": "A spherical ball of radius $r_1$ units is melted to make 8 new identical balls each of radius $r_2$ units. Then $r_1 : r_2$ is",
+  "opts": [
+   "(A) 2:1",
+   "(B) 1:2",
+   "(C) 4:1",
+   "(D) 1:4"
+  ],
+  "page": 304
+ },
+ {
+  "ex": "7.5",
+  "no": "13",
+  "text": "The volume (in cm$^3$) of the greatest sphere that can be cut off from a cylindrical log of wood of base radius 1 cm and height 5 cm is",
+  "opts": [
+   "(A) $\\frac{4}{3}\\pi$",
+   "(B) $\\frac{10}{3}\\pi$",
+   "(C) $5\\pi$",
+   "(D) $\\frac{20}{3}\\pi$"
+  ],
+  "page": 304
+ },
+ {
+  "ex": "7.5",
+  "no": "14",
+  "text": "The height and radius of the cone of which the frustum is a part are $h_1$ units and $r_1$ units respectively. Height of the frustum is $h_2$ units and radius of the smaller base is $r_2$ units. If $h_2 : h_1 = 1 : 2$ then $r_2 : r_1$ is",
+  "opts": [
+   "(A) 1 : 3",
+   "(B) 1 : 2",
+   "(C) 2 : 1",
+   "(D) 3 : 1"
+  ],
+  "page": 304
+ },
+ {
+  "ex": "7.5",
+  "no": "15",
+  "text": "The ratio of the volumes of a cylinder, a cone and a sphere, if each has the same diameter and same height is",
+  "opts": [
+   "(A) 1:2:3",
+   "(B) 2:1:3",
+   "(C) 1:3:2",
+   "(D) 3:1:2"
+  ],
+  "page": 304
+ },
+ {
+  "ex": "Unit Exercise - 7",
+  "no": "1",
+  "text": "The barrel of a fountain-pen cylindrical in shape, is 7 cm long and 5 mm in diameter. A full barrel of ink in the pen will be used for writing 330 words on an average. How many words can be written using a bottle of ink containing one fifth of a litre?",
+  "opts": null,
+  "page": 304
+ },
+ {
+  "ex": "Unit Exercise - 7",
+  "no": "2",
+  "text": "A hemi-spherical tank of radius 1.75 m is full of water. It is connected with a pipe which empties the tank at the rate of 7 litre per second. How much time will it take to empty the tank completely?",
+  "opts": null,
+  "page": 304
+ },
+ {
+  "ex": "Unit Exercise - 7",
+  "no": "3",
+  "text": "Find the maximum volume of a cone that can be carved out of a solid hemisphere of radius $r$ units.",
+  "opts": null,
+  "page": 304
+ },
+ {
+  "ex": "Unit Exercise - 7",
+  "no": "4",
+  "text": "An oil funnel of tin sheet consists of a cylindrical portion 10 cm long attached to a frustum of a cone. If the total height is 22 cm, the diameter of the cylindrical portion",
+  "opts": null,
+  "page": 304
+ },
+ {
+  "ex": "8.1",
+  "no": "1",
+  "text": "Find the range and coefficient of range of the following data.\n(i) 63, 89, 98, 125, 79, 108, 117, 68\n(ii) 43.5, 13.6, 18.9, 38.4, 61.4, 29.8",
+  "opts": null,
+  "page": 319
+ },
+ {
+  "ex": "8.1",
+  "no": "2",
+  "text": "If the range and the smallest value of a set of data are 36.8 and 13.4 respectively, then find the largest value.",
+  "opts": null,
+  "page": 319
+ },
+ {
+  "ex": "8.1",
+  "no": "3",
+  "text": "Calculate the range of the following data.\n| Income | 400-450 | 450-500 | 500-550 | 550-600 | 600-650 |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| Number of workers | 8 | 12 | 30 | 21 | 6 |",
+  "opts": null,
+  "page": 319
+ },
+ {
+  "ex": "8.1",
+  "no": "4",
+  "text": "A teacher asked the students to complete 60 pages of a record note book. Eight students have completed only 32, 35, 37, 30, 33, 36, 35 and 37 pages. Find the standard deviation of the pages completed by them.",
+  "opts": null,
+  "page": 319
+ },
+ {
+  "ex": "8.1",
+  "no": "5",
+  "text": "Find the variance and standard deviation of the wages of 9 workers given below:\n₹310, ₹290, ₹320, ₹280, ₹300, ₹290, ₹320, ₹310, ₹280.",
+  "opts": null,
+  "page": 319
+ },
+ {
+  "ex": "8.1",
+  "no": "6",
+  "text": "A wall clock strikes the bell once at 1 o' clock, 2 times at 2 o' clock, 3 times at 3 o' clock and so on. How many times will it strike in a particular day. Find the standard deviation of the number of strikes the bell make a day.",
+  "opts": null,
+  "page": 319
+ },
+ {
+  "ex": "8.1",
+  "no": "7",
+  "text": "Find the standard deviation of first 21 natural numbers.",
+  "opts": null,
+  "page": 319
+ },
+ {
+  "ex": "8.1",
+  "no": "8",
+  "text": "If the standard deviation of a data is 4.5 and if each value of the data is decreased by 5, then find the new standard deviation.",
+  "opts": null,
+  "page": 319
+ },
+ {
+  "ex": "8.1",
+  "no": "9",
+  "text": "If the standard deviation of a data is 3.6 and each value of the data is divided by 3, then find the new variance and new standard deviation.",
+  "opts": null,
+  "page": 319
+ },
+ {
+  "ex": "8.1",
+  "no": "10",
+  "text": "The rainfall recorded in various places of five districts in a week are given below. Find its standard deviation.\n| Rainfall (in mm) | 45 | 50 | 55 | 60 | 65 | 70 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| Number of places | 5 | 13 | 4 | 9 | 5 | 4 |",
+  "opts": null,
+  "page": 319
+ },
+ {
+  "ex": "8.1",
+  "no": "11",
+  "text": "In a study about viral fever, the number of people affected in a town were noted as below. Find its standard deviation.\n\n| Age in years | 0-10 | 10-20 | 20-30 | 30-40 | 40-50 | 50-60 | 60-70 |\n|---|---|---|---|---|---|---|---|\n| Number of people affected | 3 | 5 | 16 | 18 | 12 | 7 | 4 |",
+  "opts": null,
+  "page": 320
+ },
+ {
+  "ex": "8.1",
+  "no": "12",
+  "text": "The measurements of the diameters (in cms) of the plates prepared in a factory are given below. Find its standard deviation.\n\n| Diameter (cm) | 21-24 | 25-28 | 29-32 | 33-36 | 37-40 | 41-44 |\n|---|---|---|---|---|---|---|\n| Number of plates | 15 | 18 | 20 | 16 | 8 | 7 |",
+  "opts": null,
+  "page": 320
+ },
+ {
+  "ex": "8.1",
+  "no": "13",
+  "text": "The time taken by 50 students to complete a 100 meter race are given below. Find its standard deviation.\n\n| Time taken (sec) | 8.5-9.5 | 9.5-10.5 | 10.5-11.5 | 11.5-12.5 | 12.5-13.5 |\n|---|---|---|---|---|---|\n| Number of students | 6 | 8 | 17 | 10 | 9 |",
+  "opts": null,
+  "page": 320
+ },
+ {
+  "ex": "8.1",
+  "no": "14",
+  "text": "For a group of 100 candidates the mean and standard deviation of their marks were found to be 60 and 15 respectively. Later on it was found that the scores 45 and 72 were wrongly entered as 40 and 27. Find the correct mean and standard deviation.",
+  "opts": null,
+  "page": 320
+ },
+ {
+  "ex": "8.1",
+  "no": "15",
+  "text": "The mean and variance of seven observations are 8 and 16 respectively. If five of these are 2, 4, 10, 12 and 14, then find the remaining two observations.",
+  "opts": null,
+  "page": 320
+ },
+ {
+  "ex": "8.2",
+  "no": "1",
+  "text": "The standard deviation and mean of a data are 6.5 and 12.5 respectively. Find the coefficient of variation.",
+  "opts": null,
+  "page": 322
+ },
+ {
+  "ex": "8.2",
+  "no": "2",
+  "text": "The standard deviation and coefficient of variation of a data are 1.2 and 25.6 respectively. Find the value of mean.",
+  "opts": null,
+  "page": 322
+ },
+ {
+  "ex": "8.2",
+  "no": "3",
+  "text": "If the mean and coefficient of variation of a data are 15 and 48 respectively, then find the value of standard deviation.",
+  "opts": null,
+  "page": 322
+ },
+ {
+  "ex": "8.2",
+  "no": "4",
+  "text": "If $n = 5$, $\\bar{x} = 6$, $\\Sigma x^2 = 765$, then calculate the coefficient of variation.",
+  "opts": null,
+  "page": 322
+ },
+ {
+  "ex": "8.2",
+  "no": "5",
+  "text": "Find the coefficient of variation of 24, 26, 33, 37, 29, 31.",
+  "opts": null,
+  "page": 322
+ },
+ {
+  "ex": "8.2",
+  "no": "6",
+  "text": "The time taken (in minutes) to complete a homework by 8 students in a day are given by 38, 40, 47, 44, 46, 43, 49, 53. Find the coefficient of variation.",
+  "opts": null,
+  "page": 322
+ },
+ {
+  "ex": "8.2",
+  "no": "7",
+  "text": "The total marks scored by two students Sathya and Vidhya in 5 subjects are 460 and 480 with standard deviation 4.6 and 2.4 respectively. Who is more consistent in performance?",
+  "opts": null,
+  "page": 322
+ },
+ {
+  "ex": "8.2",
+  "no": "8",
+  "text": "The mean and standard deviation of marks obtained by 40 students of a class in three subjects Mathematics, Science and Social Science are given below. Which of the three subjects shows more consistent and which shows less consistent in marks?\n\n| Subject | Mean | SD |\n| :--- | :--- | :--- |\n| Mathematics | 56 | 12 |\n| Science | 65 | 14 |\n| Social Science | 60 | 10 |",
+  "opts": null,
+  "page": 322
+ },
+ {
+  "ex": "8.3",
+  "no": "1",
+  "text": "Write the sample space for tossing three coins using tree diagram.",
+  "opts": null,
+  "page": 328
+ },
+ {
+  "ex": "8.3",
+  "no": "2",
+  "text": "Write the sample space for selecting two balls at a time from a bag containing 6 balls numbered 1 to 6 (using tree diagram).",
+  "opts": null,
+  "page": 328
+ },
+ {
+  "ex": "8.3",
+  "no": "3",
+  "text": "If $A$ is an event of a random experiment such that $P(A) : P(\\bar{A}) = 17:15$ and $n(S)=640$ then find (i) $P(\\bar{A})$ (ii) $n(A)$.",
+  "opts": null,
+  "page": 328
+ },
+ {
+  "ex": "8.3",
+  "no": "4",
+  "text": "A coin is tossed thrice. What is the probability of getting two consecutive tails?",
+  "opts": null,
+  "page": 328
+ },
+ {
+  "ex": "8.3",
+  "no": "5",
+  "text": "At a fete, cards bearing numbers 1 to 1000, one number on one card are put in a box. Each player selects one card at random and that card is not replaced. If the selected card has a perfect square number greater than 500, the player wins a prize. What is the probability that (i) the first player wins a prize (ii) the second player wins a prize, if the first has won?",
+  "opts": null,
+  "page": 328
+ },
+ {
+  "ex": "8.3",
+  "no": "6",
+  "text": "A bag contains 12 blue balls and $x$ red balls. If one ball is drawn at random (i) what is the probability that it will be a red ball? (ii) If 8 more red balls are put in the bag, and if the probability of drawing a red ball will be twice that of the probability in (i), then find $x$.",
+  "opts": null,
+  "page": 328
+ },
+ {
+  "ex": "8.3",
+  "no": "7",
+  "text": "Two unbiased dice are rolled once. Find the probability of getting (i) a doublet (equal numbers on both dice) (ii) the product as a prime number (iii) the sum as a prime number (iv) the sum as 1",
+  "opts": null,
+  "page": 328
+ },
+ {
+  "ex": "8.3",
+  "no": "8",
+  "text": "Three fair coins are tossed together. Find the probability of getting (i) all heads (ii) atleast one tail (iii) atmost one head (iv) atmost two tails",
+  "opts": null,
+  "page": 329
+ },
+ {
+  "ex": "8.3",
+  "no": "9",
+  "text": "A bag contains 5 red balls, 6 white balls, 7 green balls, 8 black balls. One ball is drawn at random from the bag. Find the probability that the ball drawn is (i) white (ii) black or red (iii) not white (iv) neither white nor black",
+  "opts": null,
+  "page": 329
+ },
+ {
+  "ex": "8.3",
+  "no": "10",
+  "text": "In a box there are 20 non-defective and some defective bulbs. If the probability that a bulb selected at random from the box found to be defective is $\\frac{3}{8}$ then, find the number of defective bulbs.",
+  "opts": null,
+  "page": 329
+ },
+ {
+  "ex": "8.3",
+  "no": "11",
+  "text": "Some boys are playing a game, in which the stone thrown by them landing in a circular region (given in the figure) is considered as win and landing other than the circular region is considered as loss. What is the probability to win the game? ($\\pi = 3.14$)",
+  "opts": null,
+  "page": 329
+ },
+ {
+  "ex": "8.3",
+  "no": "12",
+  "text": "Two customers Priya and Amuthan are visiting a particular shop in the same week (Monday to Saturday). Each is equally likely to visit the shop on any one day as on another day. What is the probability that both will visit the shop on (i) the same day (ii) different days (iii) consecutive days?",
+  "opts": null,
+  "page": 329
+ },
+ {
+  "ex": "8.3",
+  "no": "13",
+  "text": "In a game, the entry fee is ₹150. The game consists of tossing a coin 3 times. Dhana bought a ticket for entry . If one or two heads show, she gets her entry fee back. If she throws 3 heads, she receives double the entry fees. Otherwise she will lose. Find the probability that she (i) gets double entry fee (ii) just gets her entry fee (iii) loses the entry fee.",
+  "opts": null,
+  "page": 329
+ },
+ {
+  "ex": "8.4",
+  "no": "1",
+  "text": "If $P(A) = \\frac{2}{3}, P(B) = \\frac{2}{5}, P(A \\cup B) = \\frac{1}{3}$ then find $P(A \\cap B)$.",
+  "opts": null,
+  "page": 335
+ },
+ {
+  "ex": "8.4",
+  "no": "2",
+  "text": "A and $B$ are two events such that, $P(A) = 0.42, P(B) = 0.48$, and $P(A \\cap B) = 0.16$. Find (i) $P(\\text{not } A)$ (ii) $P(\\text{not } B)$ (iii) $P(A \\text{ or } B)$",
+  "opts": null,
+  "page": 335
+ },
+ {
+  "ex": "8.4",
+  "no": "3",
+  "text": "If $A$ and $B$ are two mutually exclusive events of a random experiment and $P(\\text{not } A) = 0.45, P(A \\cup B) = 0.65$, then find $P(B)$.",
+  "opts": null,
+  "page": 335
+ },
+ {
+  "ex": "8.4",
+  "no": "4",
+  "text": "The probability that atleast one of $A$ and $B$ occur is 0.6. If $A$ and $B$ occur simultaneously with probability 0.2, then find $P(\\overline{A}) + P(\\overline{B})$.",
+  "opts": null,
+  "page": 335
+ },
+ {
+  "ex": "8.4",
+  "no": "5",
+  "text": "The probability of happening of an event $A$ is 0.5 and that of $B$ is 0.3. If $A$ and $B$ are mutually exclusive events, then find the probability that neither $A$ nor $B$ happen.",
+  "opts": null,
+  "page": 335
+ },
+ {
+  "ex": "8.4",
+  "no": "6",
+  "text": "Two dice are rolled once. Find the probability of getting an even number on the first die or a total of face sum 8.",
+  "opts": null,
+  "page": 335
+ },
+ {
+  "ex": "8.4",
+  "no": "7",
+  "text": "A box contains cards numbered 3, 5, 7, 9, ... 35, 37. A card is drawn at random from the box. Find the probability that the drawn card have either multiples of 7 or a prime number.",
+  "opts": null,
+  "page": 335
+ },
+ {
+  "ex": "8.4",
+  "no": "8",
+  "text": "Three unbiased coins are tossed once. Find the probability of getting atmost 2 tails or atleast 2 heads.",
+  "opts": null,
+  "page": 335
+ },
+ {
+  "ex": "8.4",
+  "no": "9",
+  "text": "The probability that a person will get an electrification contract is $\\frac{3}{5}$ and the probability that he will not get plumbing contract is $\\frac{5}{8}$. The probability of getting atleast one contract is $\\frac{5}{7}$. What is the probability that he will get both?",
+  "opts": null,
+  "page": 335
+ },
+ {
+  "ex": "8.4",
+  "no": "10",
+  "text": "In a town of 8000 people, 1300 are over 50 years and 3000 are females. It is known that 30% of the females are over 50 years. What is the probability that a chosen individual from the town is either a female or over 50 years?",
+  "opts": null,
+  "page": 335
+ },
+ {
+  "ex": "8.4",
+  "no": "11",
+  "text": "A coin is tossed thrice. Find the probability of getting exactly two heads or atleast one tail or two consecutive heads.",
+  "opts": null,
+  "page": 335
+ },
+ {
+  "ex": "8.4",
+  "no": "12",
+  "text": "If $A, B, C$ are any three events such that probability of $B$ is twice as that of probability of $A$ and probability of $C$ is thrice as that of probability of $A$ and if $P(A \\cap B) = \\frac{1}{6}$, $P(B \\cap C) = \\frac{1}{4}$, $P(A \\cap C) = \\frac{1}{8}$, $P(A \\cup B \\cup C) = \\frac{9}{10}$, $P(A \\cap B \\cap C) = \\frac{1}{15}$, then find $P(A), P(B)$ and $P(C)$?",
+  "opts": null,
+  "page": 335
+ },
+ {
+  "ex": "8.4",
+  "no": "13",
+  "text": "In a class of 35, students are numbered from 1 to 35. The ratio of boys to girls is 4:3. The roll numbers of students begin with boys and end with girls. Find the probability that a student selected is either a boy with prime roll number or a girl with composite roll number or an even roll number.",
+  "opts": null,
+  "page": 335
+ },
+ {
+  "ex": "8.5",
+  "no": "1",
+  "text": "Which of the following is not a measure of dispersion?",
+  "opts": [
+   "(A) Range",
+   "(B) Standard deviation",
+   "(C) Arithmetic mean",
+   "(D) Variance"
+  ],
+  "page": 336
+ },
+ {
+  "ex": "8.5",
+  "no": "2",
+  "text": "The range of the data 8, 8, 8, 8, 8. . . 8 is",
+  "opts": [
+   "(A) 0",
+   "(B) 1",
+   "(C) 8",
+   "(D) 3"
+  ],
+  "page": 336
+ },
+ {
+  "ex": "8.5",
+  "no": "3",
+  "text": "The sum of all deviations of the data from its mean is",
+  "opts": [
+   "(A) Always positive",
+   "(B) always negative",
+   "(C) zero",
+   "(D) non-zero integer"
+  ],
+  "page": 336
+ },
+ {
+  "ex": "8.5",
+  "no": "4",
+  "text": "The mean of 100 observations is 40 and their standard deviation is 3. The sum of squares of all observations is",
+  "opts": [
+   "(A) 40000",
+   "(B) 160900",
+   "(C) 160000",
+   "(D) 30000"
+  ],
+  "page": 336
+ },
+ {
+  "ex": "8.5",
+  "no": "5",
+  "text": "Variance of first 20 natural numbers is",
+  "opts": [
+   "(A) 32.25",
+   "(B) 44.25",
+   "(C) 33.25",
+   "(D) 30"
+  ],
+  "page": 336
+ },
+ {
+  "ex": "8.5",
+  "no": "6",
+  "text": "The standard deviation of a data is 3. If each value is multiplied by 5 then the new variance is",
+  "opts": [
+   "(A) 3",
+   "(B) 15",
+   "(C) 5",
+   "(D) 225"
+  ],
+  "page": 336
+ },
+ {
+  "ex": "8.5",
+  "no": "7",
+  "text": "If the standard deviation of $x, y, z$ is $p$ then the standard deviation of $3x + 5, 3y + 5, 3z + 5$ is",
+  "opts": [
+   "(A) $3p + 5$",
+   "(B) $3p$",
+   "(C) $p + 5$",
+   "(D) $9p + 15$"
+  ],
+  "page": 336
+ },
+ {
+  "ex": "8.5",
+  "no": "8",
+  "text": "If the mean and coefficient of variation of a data are 4 and 87.5% then the standard deviation is",
+  "opts": [
+   "(A) 3.5",
+   "(B) 3",
+   "(C) 4.5",
+   "(D) 2.5"
+  ],
+  "page": 336
+ },
+ {
+  "ex": "8.5",
+  "no": "9",
+  "text": "Which of the following is incorrect?",
+  "opts": [
+   "(A) $P(A) > 1$",
+   "(B) $0 \\leq P(A) \\leq 1$",
+   "(C) $P(\\phi) = 0$",
+   "(D) $P(A) + P(\\bar{A}) = 1$"
+  ],
+  "page": 336
+ },
+ {
+  "ex": "8.5",
+  "no": "10",
+  "text": "The probability a red marble selected at random from a jar containing $p$ red, $q$ blue and $r$ green marbles is",
+  "opts": [
+   "(A) $\\frac{q}{p+q+r}$",
+   "(B) $\\frac{p}{p+q+r}$",
+   "(C) $\\frac{p+q}{p+q+r}$",
+   "(D) $\\frac{p+r}{p+q+r}$"
+  ],
+  "page": 336
+ },
+ {
+  "ex": "8.5",
+  "no": "11",
+  "text": "A page is selected at random from a book. The probability that the digit at units place of the page number chosen is less than 7 is",
+  "opts": [
+   "(A) $\\frac{3}{10}$",
+   "(B) $\\frac{7}{10}$",
+   "(C) $\\frac{3}{9}$",
+   "(D) $\\frac{7}{9}$"
+  ],
+  "page": 336
+ },
+ {
+  "ex": "8.5",
+  "no": "12",
+  "text": "The probability of getting a job for a person is $\\frac{x}{3}$. If the probability of not getting the job is $\\frac{2}{3}$ then the value of $x$ is",
+  "opts": [
+   "(A) 2",
+   "(B) 1",
+   "(C) 3",
+   "(D) 1.5"
+  ],
+  "page": 336
+ },
+ {
+  "ex": "8.5",
+  "no": "13",
+  "text": "Kamalam went to play a lucky draw contest. 135 tickets of the lucky draw were sold. If the probability of Kamalam winning is $\\frac{1}{9}$, then the number of tickets bought by Kamalam is",
+  "opts": [
+   "5",
+   "10",
+   "15",
+   "20"
+  ],
+  "page": 337
+ },
+ {
+  "ex": "8.5",
+  "no": "14",
+  "text": "If a letter is chosen at random from the English alphabets $\\{a, b, ..., z\\}$, then the probability that the letter chosen precedes $x$",
+  "opts": [
+   "$\\frac{12}{13}$",
+   "$\\frac{1}{13}$",
+   "$\\frac{23}{26}$",
+   "$\\frac{3}{26}$"
+  ],
+  "page": 337
+ },
+ {
+  "ex": "8.5",
+  "no": "15",
+  "text": "A purse contains 10 notes of ₹2000, 15 notes of ₹500, and 25 notes of ₹200. One note is drawn at random. What is the probability that the note is either a ₹500 note or ₹200 note?",
+  "opts": [
+   "$\\frac{1}{5}$",
+   "$\\frac{3}{10}$",
+   "$\\frac{2}{3}$",
+   "$\\frac{4}{5}$"
+  ],
+  "page": 337
+ },
+ {
+  "ex": "Unit Exercise - 8",
+  "no": "1",
+  "text": "The mean of the following frequency distribution is 62.8 and the sum of all frequencies is 50. Compute the missing frequencies $f_1$ and $f_2$. \n\n| Class Interval | 0-20 | 20-40 | 40-60 | 60-80 | 80-100 | 100-120 |\n|---|---|---|---|---|---|---|\n| Frequency | 5 | $f_1$ | 10 | $f_2$ | 7 | 8 |",
+  "opts": null,
+  "page": 337
+ },
+ {
+  "ex": "Unit Exercise - 8",
+  "no": "2",
+  "text": "The diameter of circles (in mm) drawn in a design are given below. \n\n| Diameters | 33-36 | 37-40 | 41-44 | 45-48 | 49-52 |\n|---|---|---|---|---|---|\n| Number of circles | 15 | 17 | 21 | 22 | 25 |\nCalculate the standard deviation.",
+  "opts": null,
+  "page": 337
+ },
+ {
+  "ex": "Unit Exercise - 8",
+  "no": "3",
+  "text": "The frequency distribution is given below. \n\n| $x$ | $k$ | $2 k$ | $3 k$ | $4 k$ | $5 k$ | $6 k$ |\n|---|---|---|---|---|---|---|\n| $f$ | 2 | 1 | 1 | 1 | 1 | 1 |\nIn the table, $k$ is a positive integer, has a varience of 160. Determine the value of $k$.",
+  "opts": null,
+  "page": 337
+ },
+ {
+  "ex": "Unit Exercise - 8",
+  "no": "4",
+  "text": "The standard deviation of some temperature data in degree celsius (°C) is 5. If the data were converted into degree Farenheit (°F) then what is the variance?",
+  "opts": null,
+  "page": 337
+ },
+ {
+  "ex": "Unit Exercise - 8",
+  "no": "5",
+  "text": "If for a distribution, $\\sum(x - 5) = 3$, $\\sum(x - 5)^2 = 43$, and total number of observations is 18, find the mean and standard deviation.",
+  "opts": null,
+  "page": 337
+ },
+ {
+  "ex": "Unit Exercise - 8",
+  "no": "6",
+  "text": "Prices of peanut packets in various places of two cities are given below. In which city, prices were more stable? \n\n| Prices in city A | 20 | 22 | 19 | 23 | 16 |\n|---|---|---|---|---|---|\n| Prices in city B | 10 | 20 | 18 | 12 | 15 |",
+  "opts": null,
+  "page": 337
+ },
+ {
+  "ex": "Unit Exercise - 8",
+  "no": "7",
+  "text": "If the range and coefficient of range of the data are 20 and 0.2 respectively, then find the largest and smallest values of the data.",
+  "opts": null,
+  "page": 337
+ }
+]

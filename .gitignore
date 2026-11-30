@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# macOS / OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Large Data & Ingestion Archives (Do NOT push to Git)
+downloads/
+output/
+textbook/*.pdf
+textbook/pages_*/
+question_bank/raw/
+question_bank/raw_*/
+question_bank/triage/
+*.pdf
+
+# Logs & Backups
+*.log
+*.log.jsonl
+*.bak
+
+# Local Config / Secrets
+.env
+*.local

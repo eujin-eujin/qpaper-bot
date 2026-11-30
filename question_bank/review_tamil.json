@@ -1,0 +1,3122 @@
+[
+ {
+  "id": "ta-18162b3e",
+  "why": "read as unclear: $3x - f - 7 = 0$ misprint in paper",
+  "text": "$(2, 1)$ வெட்டுப் புள்ளியாகக் கொண்ட நேர்கோடுகள்",
+  "options": [
+   "$x - y - 3 = 0, 3x - y - 7 = 0$",
+   "$x + y = 3, 3x + y = 7$",
+   "$3x + y = 3, x + y = 7$",
+   "$4x + 3y - 3 = 0, x - y - 7 = 0$"
+  ],
+  "seen_in": [
+   "blueprints 2019 unknown Q8",
+   "blueprints 2019 viluppuram Q9",
+   "blueprints 2022 unknown Q14",
+   "blueprints 2020 unknown Q9",
+   "blueprints 2020 unknown Q9"
+  ]
+ },
+ {
+  "id": "ta-b621c0c4",
+  "why": "read as unclear: மடங்காகும் (printed as மடங்காகும் with space/split)",
+  "text": "ஓர் அரைக்கோளத்தின் மொத்தப் பரப்பு அதன் ஆரத்தின Mடங்காகும்.",
+  "options": [
+   "$\\pi$",
+   "$4\\pi$",
+   "$3\\pi$",
+   "$2\\pi$"
+  ],
+  "seen_in": [
+   "blueprints 2019 unknown Q10",
+   "blueprints 2020 unknown Q11",
+   "blueprints 2020 unknown Q11",
+   "blueprints 2020 unknown Q9",
+   "blueprints 2020 unknown Q9"
+  ]
+ },
+ {
+  "id": "en-855b7db1",
+  "why": "read as unclear: மடங்காகும் (printed as மடங்காகும் with space/split)",
+  "text": "The total surface area of a hemi-sphere is how much times the square of its radius.",
+  "options": [
+   "$\\pi$",
+   "$4\\pi$",
+   "$3\\pi$",
+   "$2\\pi$"
+  ],
+  "seen_in": [
+   "blueprints 2019 unknown Q10",
+   "blueprints 2023 viluppuram Q11",
+   "halfyearly 2025 unknown Q11",
+   "public 2021 state Q13",
+   "public 2021 state Q13"
+  ]
+ },
+ {
+  "id": "ta-bfc29ebb",
+  "why": "read as unclear: True",
+  "text": "இரு கோளங்களின் ஆரங்களின் விகிதம் $4:7$ எனில், அவற்றின் கன அளவுகளின் விகிதம் காண்க.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2019 unknown Q28",
+   "blueprints 2022 virudhunagar Q23",
+   "blueprints 2023 unknown Q25",
+   "blueprints 2023 viluppuram QII.4",
+   "blueprints 2024 unknown Q21"
+  ]
+ },
+ {
+  "id": "ta-0b6cb1f8",
+  "why": "read as unclear: 413 printed in option (d)",
+  "text": "$65$ மற்றும் $117$ - யின் மீ.பொ.வ-வை $65m - 117$ என்ற வடிவில் எழுதும்போது, $m$-யின் மதிப்பு",
+  "options": [
+   "$4$",
+   "$2$",
+   "$3$",
+   "$1$"
+  ],
+  "seen_in": [
+   "blueprints 2019 virudhunagar Q12",
+   "blueprints 2021 kanchipuram Q7",
+   "blueprints 2022 unknown Q8",
+   "blueprints 2020 unknown Q3",
+   "blueprints 2020 unknown Q3"
+  ]
+ },
+ {
+  "id": "ta-a24624b9",
+  "why": "read as unclear: ோகாவிடம் - ரோகாவிடம்; ோகாவிடம் -> ரோகாவிடம்",
+  "text": "ரேகாவிடம் $10$ செ.மீ, $11$ செ.மீ, $12$ செ.மீ, $\\ldots \\ldots$, $24$ செ.மீ என்ற பக்க அளவுள்ள $15$ சதுர வடிவ வண்ணக் காகிதங்கள் உள்ளன. இந்த வண்ணக் காகிதங்களைக் கொண்டு எவ்வளவு பரப்பை அடைத்து அலங்கரிக்க முடியும்?",
+  "options": null,
+  "seen_in": [
+   "blueprints 2019 virudhunagar Q30",
+   "blueprints 2022 unknown Q33",
+   "blueprints 2023 unknown Q33",
+   "blueprints 2023 mayiladuthurai Q31",
+   "blueprints 2023 viluppuram Q7"
+  ]
+ },
+ {
+  "id": "ta-22b68884",
+  "why": "read as unclear: triangle PQR figure not printed on page",
+  "text": "கொடுக்கப்பட்ட முக்கோணம் $ABC$ - க்கு ஒத்த பக்கங்களின் விகிதம் $\\frac{6}{5}$ என அமையுமாறு ஒரு வடிவொத்த முக்கோணம் வரைக. (அளவு காரணி $\\frac{6}{5}$)",
+  "options": null,
+  "seen_in": [
+   "blueprints 2019 virudhunagar Q44",
+   "blueprints 2022 thoothukudi Q43",
+   "blueprints 2022 unknown Q43",
+   "blueprints 2023 unknown Q44",
+   "blueprints 2023 viluppuram Q1"
+  ]
+ },
+ {
+  "id": "ta-5c7ec9b8",
+  "why": "read as unclear: மிகை முறுலின் -> மிகை முறுலின்",
+  "text": "யூக்ளிடின் வகுத்தல் துணைத் தேற்றத்தை பயன்படுத்தி எந்த மிகை குழுவின் கணத்தையும் 9 ஆல் வகுக்க கிடைக்கும் மீதிகள்",
+  "options": [
+   "$0,1,8$",
+   "$1,4,8$",
+   "$0,1,3$",
+   "$1,3,5$"
+  ],
+  "seen_in": [
+   "blueprints 2021 kanchipuram Q5",
+   "blueprints 2022 dharmapuri Q8",
+   "blueprints 2022 unknown Q7",
+   "blueprints 2023 unknown Q3",
+   "blueprints 2023 தூத்துக்குடி Q4"
+  ]
+ },
+ {
+  "id": "ta-60127630",
+  "why": "read as unclear: 'y + x + 3' printed as is, likely typo for an equation",
+  "text": "$\\{(x,y)\\ /\\ y+x+3\\ ,\\ x,y$ ஆகியவை இயல் எண்கள் $<10\\}$ ஒவ்வொன்றையும் i) அம்புக் குறிபடம் ii) வரைபடம் iii) பட்டியல் முறையில் குறிக்க,",
+  "options": null,
+  "seen_in": [
+   "blueprints 2021 kanchipuram Q31"
+  ]
+ },
+ {
+  "id": "ta-efda5bd6",
+  "why": "read as unclear: alpha in 2/alpha printed in a different symbol (∝)",
+  "text": "$x^{2}+6x-4=0$ ன் மூலங்கள் $\\alpha,\\beta$ எனில் $\\frac{2}{\\alpha},\\frac{2}{\\beta}$ யை மூலங்களாக கொண்ட இருபடிச் சமன்பாட்டை காண்க.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2021 kanchipuram Q41"
+  ]
+ },
+ {
+  "id": "ta-42c6513e",
+  "why": "read as unclear: exponent of first x looks like 3 (probably x^2 intended)",
+  "text": "$(c^{2}-ab)x^{3}-2(a^{2}-bc)x+b^{2}-ac=0$ என்ற சமன்பாட்டின் மூலங்கள் மெய் மற்றும் சமம் எனில் $a=0$ மற்றும் $a^{3}+b^{3}+c^{3}=3abc$ என நிறுவுக.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2021 kanchipuram Q42"
+  ]
+ },
+ {
+  "id": "ta-578f9829",
+  "why": "read as unclear: $r_s$ printed as $r,s$ or $p,q,r,s$?; पतवारु printed instead of $A$",
+  "text": "$A = \\{a, b, p\\}$, $B = \\{2, 3\\}$, $C = \\{p, q, r, s\\}$ எனில் $n[(A \\cup C) \\times B]$ ஆனது",
+  "options": [
+   "8",
+   "20",
+   "12",
+   "16"
+  ],
+  "seen_in": [
+   "blueprints 2022 tiruchirappalli Q1",
+   "blueprints 2022 dharmapuri Q1",
+   "blueprints 2022 unknown Q1",
+   "blueprints 2022 unknown Q1",
+   "blueprints 2023 viluppuram Q2"
+  ]
+ },
+ {
+  "id": "ta-405afa69",
+  "why": "read as unclear: எடுத்த உறுப்பு -> எடுத்த உறுப்பு",
+  "text": "$\\frac{3}{16}, \\frac{1}{8}, \\frac{1}{12}, \\frac{1}{18}, \\ldots$ என்ற தொடர்வரிசையின் அடுத்த உறுப்பு",
+  "options": [
+   "$\\frac{1}{24}$",
+   "$\\frac{1}{27}$",
+   "$\\frac{2}{3}$",
+   "$\\frac{1}{81}$"
+  ],
+  "seen_in": [
+   "blueprints 2022 tiruchirappalli Q6",
+   "blueprints 2022 thoothukudi Q4",
+   "blueprints 2023 viluppuram Q6",
+   "blueprints 2019 karur Q3",
+   "blueprints 2019 salem Q4"
+  ]
+ },
+ {
+  "id": "ta-22b2ad8f",
+  "why": "read as unclear: கோட்டைமன்ற -> ஒரே நேர்க்கோட்டிமைன்ற",
+  "text": "$(5, 7)$, $(3, p)$ மற்றும் $(6, 6)$ என்பன ஒரே கோடமைவன எனில் $p$-யின் மதிப்பு",
+  "options": [
+   "3",
+   "6",
+   "9",
+   "12"
+  ],
+  "seen_in": [
+   "blueprints 2022 tiruchirappalli Q11",
+   "blueprints 2022 unknown Q10",
+   "quarterly 2025 karur Q11"
+  ]
+ },
+ {
+  "id": "ta-4f7b5f5e",
+  "why": "read as unclear: printed 'மறறும்' (typo) kept as is",
+  "text": "If $A \\times B = \\{(3, 2), (3, 4), (5, 2), (5, 4)\\}$ எனில் $A$ மற்றும் $B$ ஐ காண்க :-",
+  "options": null,
+  "seen_in": [
+   "blueprints 2022 tiruchirappalli Q15",
+   "blueprints 2022 unknown Q15",
+   "blueprints 2023 unknown Q15",
+   "blueprints 2023 unknown Q15",
+   "blueprints 2024 unknown Q11"
+  ]
+ },
+ {
+  "id": "ta-f722061d",
+  "why": "read as unclear: stray gap/dash characters in Tamil text near 'A -யின்' and end of sentence",
+  "text": "$A = \\{1, 2, 3, 4, \\ldots 45\\}$ மற்றும் $R$ என்ற உறவு \"$A$-ன் மீது ஓர் எண்ணின் வர்க்கம்\" என வரையறுக்கப்பட்டால், $R$-ஐ $A \\times A$-யின் உட்கணமாக எழுதுக. மேலும் $R$-ன் மதிப்பகத்தையும், வீச்சகத்தையும் காண்க :-",
+  "options": null,
+  "seen_in": [
+   "blueprints 2022 tiruchirappalli Q16",
+   "blueprints 2022 unknown Q18",
+   "midterm1 2024 pudukkottai Q9",
+   "public 2021 state Q16",
+   "public 2025 state Q16"
+  ]
+ },
+ {
+  "id": "ta-34092e4b",
+  "why": "read as unclear: set A and B partly covered by watermark",
+  "text": "$A = \\{1, 2, 3, 4\\}$ மற்றும் $B = \\{2, 5, 8, 11, 14\\}$ என்பன இரு கணங்கள் என்க. $f: A \\to B$ எனும் சார்பு $f(x) = 3x-1$ எனக் கொடுக்கப்பட்டுள்ளது. இச்சார்பினை (i) அம்புகுறி படம் (ii) அட்டவணை (iii) வரிசைச் சோடிகளின் கணம் (iv) வரைபடம் ஆகியவற்றால் குறிக்க :-",
+  "options": null,
+  "seen_in": [
+   "blueprints 2022 tiruchirappalli Q30",
+   "blueprints 2022 thoothukudi Q29",
+   "blueprints 2022 unknown Q30",
+   "blueprints 2023 unknown Q30",
+   "blueprints 2019 chengalpattu Q23"
+  ]
+ },
+ {
+  "id": "ta-a77681d5",
+  "why": "read as unclear: option ஈ printed as (D x A) ⊂ (B x A) - slightly hard to read",
+  "text": "$A=\\{1,2\\}, B=\\{1,2,3,4\\} C=\\{5,6\\}$ மற்றும் $D=\\{5,6,7,8\\}$ எனில் கீழே கொடுக்கப்பட்டவைகளில் எது சரியான கூற்று?",
+  "options": [
+   "$(A \\times C) \\subset (B \\times D)$",
+   "$(B \\times D) \\subset (A \\times C)$",
+   "$(A \\times B) \\subset (A \\times D)$",
+   "$(D \\times A) \\subset (B \\times A)$"
+  ],
+  "seen_in": [
+   "blueprints 2019 viluppuram Q1",
+   "blueprints 2022 dharmapuri Q2",
+   "blueprints 2022 dharmapuri Q2",
+   "blueprints 2023 unknown Q1",
+   "blueprints 2022 unknown Q1"
+  ]
+ },
+ {
+  "id": "ta-cb35a816",
+  "why": "read as unclear: The slop is 5 and y intercept is 1.6",
+  "text": "$8y = 4x + 21$ என்ற நேர்க்கோட்டின் சமன்பாட்டிற்குக் கீழ்க்கண்டவற்றில் எது உண்மை",
+  "options": [
+   "சாய்வு $0.5$ மற்றும் $y$ வெட்டுத்துண்டு $2.6$",
+   "சாய்வு $5$ மற்றும் $y$ வெட்டுத்துண்டு $1.6$",
+   "சாய்வு $0.5$ மற்றும் $y$ வெட்டுத்துண்டு $1.6$",
+   "சாய்வு $5$ மற்றும் $y$ வெட்டுத்துண்டு $2.6$"
+  ],
+  "seen_in": [
+   "blueprints 2019 viluppuram Q8",
+   "blueprints 2022 thoothukudi Q13",
+   "blueprints 2022 unknown Q8",
+   "blueprints 2023 viluppuram QI.6",
+   "blueprints 2025 coimbatore Q5"
+  ]
+ },
+ {
+  "id": "ta-b34c3b48",
+  "why": "read as unclear: options (இ) and (ஈ) appear identical in print",
+  "text": "$16$ செ.மீ உயரமுள்ள ஒரு நேர்வட்ட கூம்பின் இடைக்கண்ட ஆரங்கள் $8$ செ.மீ மற்றும் $20$ செ.மீ எனில், அதன் கன அளவு",
+  "options": [
+   "$3328\\ \\pi$ க.செ.மீ",
+   "$3228\\ \\pi$ க.செ.மீ",
+   "$3240\\ \\pi$ க.செ.மீ",
+   "$3340\\ \\pi$ க.செ.மீ"
+  ],
+  "seen_in": [
+   "blueprints 2019 viluppuram Q12",
+   "blueprints 2022 unknown Q12",
+   "blueprints 2022 virudhunagar Q8",
+   "blueprints 2023 viluppuram QI.5",
+   "blueprints 2023 unknown Q12"
+  ]
+ },
+ {
+  "id": "ta-24f80707",
+  "why": "read as unclear: True",
+  "text": "$P(A)=0.37, P(B)=0.42, P(A \\cap B)=0.09$ எனில், $P(A \\cup B)$ ஐக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2019 viluppuram Q28",
+   "blueprints 2022 unknown Q28",
+   "blueprints 2023 viluppuram Q7",
+   "blueprints 2025 unknown Q27",
+   "halfyearly 2024 kallakurichi Q27"
+  ]
+ },
+ {
+  "id": "ta-fb00c7a4",
+  "why": "marks = 15",
+  "text": "$A=\\{1,2,3\\}$ மற்றும் $B=\\{x/x$ என்பது $10$ -ஐ விடச் சிறிய பகா எண்$\\}$ எனில், $A\\times B$ மற்றும் $B\\times A$ -ஐ காண்க.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2022 unknown Q15"
+  ]
+ },
+ {
+  "id": "ta-6c15f62b",
+  "why": "read as unclear: g(x)-2x+k printed with minus sign, probably typo for =",
+  "text": "$f(x)=3x-2, g(x)=2x+k$ மற்றும் $f\\circ g = g\\circ f$ எனில், $k$-யின் மதிப்பைக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2022 unknown Q17",
+   "blueprints 2023 unknown Q17",
+   "blueprints 2026 theni dt Q16",
+   "blueprints 2026 chennai Q6",
+   "halfyearly 2022 tirupathur Q16"
+  ]
+ },
+ {
+  "id": "ta-59909d7f",
+  "why": "read as unclear: first equation printed as '3x-2y+z' without right-hand side",
+  "text": "தீர்க்க: $3x-2y+z=2, \\quad 2x+3y-z=5, \\quad x+y+z=6$",
+  "options": null,
+  "seen_in": [
+   "blueprints 2022 unknown Q34",
+   "blueprints 2022 dharmapuri Q41",
+   "blueprints 2019 chengalpattu Q26",
+   "blueprints 2023 unknown Q34",
+   "blueprints 2027 unknown Q33"
+  ]
+ },
+ {
+  "id": "ta-deb5aa4f",
+  "why": "read as unclear: Options are blurry/partially obscured by watermark",
+  "text": "$f(x) = 2x^2$ மற்றும் $g(x) = \\frac{1}{3x}$ எனில் $f \\circ g$ ஆனது",
+  "options": [
+   "$\\frac{3}{2x^2}$",
+   "$\\frac{2}{3x^2}$",
+   "$\\frac{2}{9x^2}$",
+   "$\\frac{1}{6x^2}$"
+  ],
+  "seen_in": [
+   "blueprints 2020 unknown Q2",
+   "blueprints 2020 unknown Q2",
+   "blueprints 2020 unknown Q1",
+   "blueprints 2020 unknown Q1",
+   "blueprints 2023 viluppuram Q10"
+  ]
+ },
+ {
+  "id": "ta-d85d9f99",
+  "why": "read as unclear: விைக்குறையான printed for விடக் குறையான",
+  "text": "$R = \\{(x, x^2) \\mid x$ ஆனது $13$-ஐ விடக் குறைவான பகா எண்கள்$\\}$ என்ற உறவின் வீச்சகமானது",
+  "options": [
+   "$\\{2, 3, 5, 7\\}$",
+   "$\\{2, 3, 5, 7, 11\\}$",
+   "$\\{4, 9, 25, 49, 121\\}$",
+   "$\\{1, 4, 9, 25, 49, 121\\}$"
+  ],
+  "seen_in": [
+   "blueprints 2022 dharmapuri Q4",
+   "blueprints 2022 thoothukudi Q1",
+   "blueprints 2023 viluppuram Q5",
+   "blueprints 2023 unknown Q2",
+   "blueprints 2024 unknown Q10"
+  ]
+ },
+ {
+  "id": "ta-13246a56",
+  "why": "read as unclear: பொது வித்தியாசம் value missing in print",
+  "text": "ஒரு கூட்டுத் தொடர்வரிசையில் முதல் உறுப்பு $1$ மற்றும் பொது வித்தியாசம் $4$. இந்தக் கூட்டுத் தொடர்வரிசையின் எத்தனை உறுப்புகளைக் கூட்டினால் அதன் கூடுதல் $120$ கிடைக்கும்?",
+  "options": [
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "seen_in": [
+   "blueprints 2022 dharmapuri Q8",
+   "blueprints 2027 unknown Q4",
+   "halfyearly 2024 tenkasi Q4",
+   "midterm1 2025 madurai Q5",
+   "quarterly 2022 thoothukudi Q12"
+  ]
+ },
+ {
+  "id": "ta-5157307b",
+  "why": "maths not closed ($)",
+  "text": "கொடுக்கப்பட்ட உறவுகள் ஒவ்வொன்றையும் (1) அம்பு குறிப் படம் (2) வரைபடம் (3) பட்டியல் முறையில் குறிக்க. $\\{ (x, y) / y = x + 3, x, y \\text{ ஆகியவை எண்கள் } < 10 \\}",
+  "options": null,
+  "seen_in": [
+   "blueprints 2022 unknown Q30"
+  ]
+ },
+ {
+  "id": "ta-98b24981",
+  "why": "read as unclear: option B 'பெருகுகுத்' as printed (possibly typo for பெருக்குத்)",
+  "text": "$qx^2+px+r^2=0$ என்ற சமன்பாட்டின் மூலங்களின் வர்க்கங்கள் $qx2+px+r=0$ என்ற சமன்பாட்டின் மூலங்கள் எனில்,$q,p,r$ என்பன",
+  "options": [
+   "ஒரு கூட்டுத் தொடர்வரிசையில் உள்ளன.",
+   "ஒரு பெருக்குத் தொடர்வரிசையில் உள்ளன.",
+   "கூட்டுத் தொடர் வரிசை மற்றும் பெருக்குத் தொடர்வரிசை இரண்டிலும் உள்ளன.",
+   "இதில் எதுவும் இல்லை."
+  ],
+  "seen_in": [
+   "blueprints 2022 thoothukudi Q6",
+   "blueprints 2023 unknown Q5",
+   "halfyearly 2023 tirupathur Q6",
+   "halfyearly 2023 tirupathur Q6",
+   "midterm2 2019 tiruchirappalli Q1"
+  ]
+ },
+ {
+  "id": "ta-0317768c",
+  "why": "read as unclear: einander corrected to பின்னவரும்",
+  "text": "einander $A\\times B, A\\times A$ மற்றும் $B\\times A$ ஐக் காண்க.\n$A=B=\\{p,q\\}$",
+  "options": null,
+  "seen_in": [
+   "blueprints 2022 thoothukudi Q15"
+  ]
+ },
+ {
+  "id": "ta-36ffe240",
+  "why": "read as unclear: 'S6=4095=' printed with extra '=' ",
+  "text": "ஒரு பெருக்குத் தொடர்வரிசையில் $S_6=4095$ மற்றும் $r=4$ எனில், அதன் முதல் உறுப்பைக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2022 thoothukudi Q18",
+   "midterm1 2026 krishnagiri Q11",
+   "quarterly 2026 unknown Q16",
+   "revision 2026 theni Q18"
+  ]
+ },
+ {
+  "id": "ta-2dc2fd00",
+  "why": "read as unclear: question stem has no explicit 'find' verb; printed as is",
+  "text": "சார்பு $f:R \\to R$ ஆனது \n$f(x) = \\begin{cases} 2x+7, & x<-2 \\\\ x^2-2, & -2\\le x < 3 \\\\ 3x-2, & x\\ge 3 \\end{cases}$\n(i) $f(4)$\n(ii) $f(-2)$\n(iii) $f(4)+2f(1)$\n(iv) $\\frac{f(1)-3f(4)}{f(-3)}$",
+  "options": null,
+  "seen_in": [
+   "blueprints 2022 thoothukudi Q30",
+   "blueprints 2023 unknown Q29",
+   "quarterly 2026 unknown Q57"
+  ]
+ },
+ {
+  "id": "ta-a25ed8cf",
+  "why": "read as unclear: figure shows DC as 8 செ.மீ but text says 3 செ.மீ",
+  "text": "படம் $4.39$-யில் $\\angle A$ யின் இருசமவெட்டி $AD$ ஆகும் $BD=4$ செ.மீ, $DC=3$ செ.மீ மற்றும் $AB=6$ செ.மீ எனில் $AC$-யைக் காண்க?",
+  "options": null,
+  "seen_in": [
+   "blueprints 2022 thoothukudi Q23",
+   "blueprints 2023 viluppuram Q20",
+   "blueprints 2023 unknown Q15",
+   "blueprints 2023 viluppuram Q20",
+   "blueprints 2024 unknown Q16"
+  ]
+ },
+ {
+  "id": "ta-a0a5859a",
+  "why": "read as unclear: வழிசாகவும் printed as வழிாகவும்",
+  "text": "$5x-6y=2, 3x+2y=10$ ஆகிய நேர்கோடுகள் சந்திக்கும் புள்ளி வழiaாகவும், $4x-7y+13=0$ என்ற நேர்கோட்டிற்கு இணையாகவும் அமையும் நேர்கோட்டின் சமன்பாட்டைக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2022 thoothukudi Q39",
+   "blueprints 2023 viluppuram QIII.6",
+   "quarterly 2026 unknown Q98",
+   "unittest 2025 viluppuram Q6"
+  ]
+ },
+ {
+  "id": "ta-b1b0369c",
+  "why": "read as unclear: given triangle PQR figure not shown on the page",
+  "text": "கொடுக்கப்பட்ட முக்கோணம் $PQR$-க்கு ஒத்த பக்கங்களின் விகிதம் $\\frac{7}{4}$ என அமையுமாறு ஒரு வடிவொத்த முக்கோணம் வரைக.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2022 thoothukudi Q43",
+   "blueprints 2023 viluppuram Q44",
+   "midterm1 2025 ranipet Q22",
+   "midterm1 2025 ranipet Q22",
+   "midterm1 2025 theni Q22"
+  ]
+ },
+ {
+  "id": "ta-1f3d7da2",
+  "why": "read as unclear: angle value in figure is tiny and hard to read",
+  "text": "படத்தில் உள்ளவாறு O -வை மையமாகக் கொண்ட வட்டத்தின் P -ல் தொடுகோடு PR எனில், $\\angle POQ$ ஆனது :",
+  "options": [
+   "$120^\\circ$",
+   "$100^\\circ$",
+   "$110^\\circ$",
+   "$90^\\circ$"
+  ],
+  "seen_in": [
+   "blueprints 2023 unknown Q8",
+   "blueprints 2023 unknown Q6",
+   "blueprints 2023 viluppuram Q7",
+   "blueprints 2025 unknown Q8",
+   "blueprints 2023 unknown Q5"
+  ]
+ },
+ {
+  "id": "ta-80b24b9b",
+  "why": "read as unclear: B^A printed for B^T A^T; entry -1 in matrix A second row slightly smudged; t(AB)^T printed as t(AB)^T",
+  "text": "$A=\\begin{pmatrix}1&2&1\\\\2&-1&1\\end{pmatrix}$ மற்றும் $B=\\begin{pmatrix}2&-1\\\\-1&4\\\\0&2\\end{pmatrix}$ எனில் $(AB)^{T}=B^{T}A^{T}$ என்பதைச் சரிபார்க்க.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2023 unknown Q35",
+   "blueprints 2023 mayiladuthurai Q34",
+   "blueprints 2023 viluppuram Q7",
+   "blueprints 2025 unknown Q35",
+   "halfyearly 2023 thanjavur Q35"
+  ]
+ },
+ {
+  "id": "ta-ae8c881a",
+  "why": "read as unclear: question text partly covered by watermark",
+  "text": "$(5,7),(3,p)$ மற்றும் $(6,6)$ என்பன ஒரு கோட்டமைந்தவை எனில், $p$ -ன் மதிப்பு",
+  "options": [
+   "3",
+   "6",
+   "9",
+   "12"
+  ],
+  "seen_in": [
+   "blueprints 2019 chengalpattu Q6",
+   "blueprints 2023 unknown Q8",
+   "blueprints 2025 coimbatore Q8",
+   "blueprints 2024 unknown Q8",
+   "blueprints 2027 state Q9"
+  ]
+ },
+ {
+  "id": "ta-cfe0d0fe",
+  "why": "read as unclear: printed triangle named ABC although given points are P, Q, R",
+  "text": "$QR=5$ செ.மீ, $\\angle P=30^\\circ$ மற்றும் $P$ -யிலிருந்து $QR$ க்கு வரையப்பட்ட குத்துக்கோட்டின் நீளம் $4.2$ செ.மீ கொண்ட $\\triangle ABC$ வரைக.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2019 chengalpattu Q27",
+   "halfyearly 2023 tirupathur Q43",
+   "halfyearly 2024 erode Q42",
+   "halfyearly 2024 tenkasi Q42",
+   "quarterly 2023 tiruvallur Q43"
+  ]
+ },
+ {
+  "id": "en-0cb32aac",
+  "why": "read as unclear: पतवारु printed instead of $A$",
+  "text": "$A=\\{a, b, p\\}, B=\\{2, 3\\}, C=\\{p, q, r, s\\}$, then $n[(A \\cup C) \\times B]$ is",
+  "options": [
+   "$8$",
+   "$20$",
+   "$12$",
+   "$16$"
+  ],
+  "seen_in": [
+   "blueprints 2023 viluppuram Q2",
+   "public 2023 state Q1",
+   "public 2023 state Q1",
+   "public 2023 state Q1",
+   "public 2023 state Q1"
+  ]
+ },
+ {
+  "id": "en-4521ee3d",
+  "why": "read as unclear: 413 printed in option (d)",
+  "text": "If the HCF of $65$ and $117$ is expressible in the form of $65m - 117$, then the value of $m$ is",
+  "options": [
+   "$4$",
+   "$2$",
+   "$1$",
+   "$3$"
+  ],
+  "seen_in": [
+   "blueprints 2023 viluppuram Q3",
+   "blueprints 2025 coimbatore Q12",
+   "blueprints 2024 unknown Q12",
+   "blueprints 2027 state Q2",
+   "midterm1 2024 pudukkottai Q5"
+  ]
+ },
+ {
+  "id": "ta-9b2960cd",
+  "why": "read as unclear: Options ta and en mismatch in the question paper itself.",
+  "text": "இரண்டு பகடைகள் ஒரு முறை உருட்டப்படுகின்றன. முக மதிப்புகளின் கூடுதல் $9$ கிடைப்பதற்கான நிகழ்தகவு",
+  "options": [
+   "$\\frac{9}{13}$",
+   "$\\frac{3}{13}$",
+   "$\\frac{1}{52}$",
+   "$\\frac{9}{52}$"
+  ],
+  "seen_in": [
+   "blueprints 2023 viluppuram Q14"
+  ]
+ },
+ {
+  "id": "en-db365ad6",
+  "why": "read as unclear: Options ta and en mismatch in the question paper itself.",
+  "text": "Two dice are thrown simultaneously. The probability of getting a total of the face value as $9$ is",
+  "options": [
+   "$\\frac{1}{36}$",
+   "$\\frac{1}{9}$",
+   "$\\frac{9}{36}$",
+   "$\\frac{5}{9}$"
+  ],
+  "seen_in": [
+   "blueprints 2023 viluppuram Q14"
+  ]
+ },
+ {
+  "id": "ta-261694bf",
+  "why": "read as unclear: numerator of fraction x/3 faint",
+  "text": "ஒரு நபருக்கு வேலை கிடைப்பதற்கான நிகழ்தகவானது $\\frac{x}{3}$. வேலை கிடைக்காமல் இருப்பதற்கான நிகழ்தகவு $\\frac{2}{3}$ எனில், $x$ -யின் மதிப்பானது",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "1.5"
+  ],
+  "seen_in": [
+   "blueprints 2022 virudhunagar Q12",
+   "blueprints 2023 viluppuram Q6",
+   "blueprints 2023 unknown Q14",
+   "blueprints 2027 state Q14",
+   "halfyearly 2024 kallakurichi Q14"
+  ]
+ },
+ {
+  "id": "ta-eb307751",
+  "why": "read as unclear: வளைபரப்பபுடைய - misprint for வளைபரப்புடைய",
+  "text": "88 ச.செ.மீ வளைபரப்புடைய ஒரு நேர்வட்ட உருளையின் உயரம் 14 செ.மீ எனில், உருளையின் விட்டம் காண்க.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2022 virudhunagar Q16",
+   "blueprints 2023 viluppuram QII.1",
+   "blueprints 2027 unknown Q26",
+   "halfyearly 2024 erode Q27",
+   "halfyearly 2024 erode Q27"
+  ]
+ },
+ {
+  "id": "ta-62efceae",
+  "why": "read as unclear: பொம்மமையின் - misprint for பொம்மையின்",
+  "text": "ஓர் உருளையின் மீது ஓர் அரைக்கோளம் இணைந்தவாறு உள்ள ஒரு பொம்மையின் மொத்த உயரம் 25 செ.மீ ஆகும். அதன் விட்டம் 12 செ.மீ எனில், பொம்மையின் மொத்தப் புறப்பரப்பைக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2022 virudhunagar Q36",
+   "blueprints 2023 viluppuram QIII.5",
+   "blueprints 2023 unknown Q40",
+   "blueprints 2024 unknown Q28",
+   "halfyearly 2023 tiruppur Q39"
+  ]
+ },
+ {
+  "id": "ta-9933b279",
+  "why": "read as unclear: wording 'உருளையைப் பொருத்திய' partly watermarked",
+  "text": "ஓர் அரைக்கோளத்தின் மேல் ஓர் உள்ளீடற்ற உருளையைப் பொருத்திய வடிவத்தில் அமைந்த ஒரு கிண்ணத்தின் விட்டம் 14 செ.மீ மற்றும் உயரம் 13 செ.மீ எனில், அதன் கொள்ளளவைக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2022 virudhunagar Q37",
+   "blueprints 2023 mayiladuthurai Q39",
+   "blueprints 2023 unknown Q39",
+   "revision 2025 tenkasi Q39"
+  ]
+ },
+ {
+  "id": "ta-bb87bf72",
+  "why": "read as unclear: container shape wording 'வலது வட்டக் கூம்பு' garbled; 'நிமிடத்திருத்தமாக' uncertain",
+  "text": "ஆரம் 10 மீட்டரும், உயரம் 15 மீட்டரும் உடைய வலது வட்டக் கூம்பு வடிவக் கொள்கலன் முழுமையாக பெட்ரோலால் நிரம்பியுள்ளது. நிமிடத்திற்கு 25 க.மீ பெட்ரோல் கொள்கலனின் அடிப்புறம் வழியாக வெளியேற்றப்பட்டால் எத்தனை நிமிடங்களில் காலியாகும். விடையை நிமிடத்திருத்தமாக தருக.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2022 virudhunagar Q43"
+  ]
+ },
+ {
+  "id": "ta-f6f820fd",
+  "why": "read as unclear: printed 'S -ஐ' probably typo for 5",
+  "text": "$A$ என்பது $8$-ஐ விடக் குறைவான இயல் எண்களின் கணம், $B$ என்பது $8$-ஐ விடக் குறைவான பகா எண்களின் கணம் மற்றும் $C$ என்பது இரட்டைப்படை பகா எண்களின் கணம் எனில், கீழ்கண்டவற்றைச் சரிபார்க்க. $(A \\cap B) \\times C = (A \\times C) \\cap (B \\times C)$",
+  "options": null,
+  "seen_in": [
+   "blueprints 2023 viluppuram Q29",
+   "blueprints 2023 unknown Q32",
+   "blueprints 2023 mayiladuthurai Q30",
+   "blueprints 2023 viluppuram Q2",
+   "blueprints 2023 viluppuram Q29"
+  ]
+ },
+ {
+  "id": "ta-b19722f7",
+  "why": "read as unclear: மீ குறைகிறது",
+  "text": "ஒரு கோபுரத்தின் உயரம் 60 மீ ஆகும். சூரியனை காணும் ஏற்றக்கோணம் $30^\\circ$-லிருந்து $45^\\circ$ ஆக உயரும்போது கோபுரத்தின் நிழலானது $x$ மீ குறைகிறது எனில், $x$-ன் மதிப்பு",
+  "options": [
+   "$41.92$ மீ",
+   "$43.92$ மீ",
+   "$43$ மீ",
+   "$45.6$ மீ"
+  ],
+  "seen_in": [
+   "blueprints 2023 viluppuram QI.5",
+   "blueprints 2024 perambalur Q2",
+   "blueprints 2026 unknown Q12",
+   "blueprints 2023 unknown Q11",
+   "blueprints 2027 state Q11"
+  ]
+ },
+ {
+  "id": "ta-a4b91eaf",
+  "why": "read as unclear: paper prints 'விட்டமுள்ள' (diameter) though a 6 cm circle; transcribed as printed",
+  "text": "6 செ.மீ விட்டமுள்ள வட்டம் வரைந்து வட்டத்தின் மையத்திலிருந்து, 8 செ.மீ தொலைவில் $P$ என்ற புள்ளியைக் குறிக்கவும். அப்புள்ளியிலிருந்து $PA$ மற்றும் $PB$ என்ற இரு தொடுகோடுகள் வரைந்து அவற்றின் நீளங்களை அளவிடுக.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2023 viluppuram QIV.1",
+   "blueprints 2023 unknown Q43",
+   "blueprints 2027 unknown Q42",
+   "blueprints 2026 unknown Q43",
+   "blueprints 2023 unknown Q43"
+  ]
+ },
+ {
+  "id": "ta-c91a29af",
+  "why": "read as unclear: printed 'f(x)-x/2 -1' with a minus sign after f(x), probably typo for =",
+  "text": "$f : A \\to B$ என்ற சார்பானது $f(x) = \\frac{x}{2}-1$, என வரையறுக்கப்படுகிறது. இங்கு, $A = \\{2, 4, 6, 10, 12\\}$, $B = \\{0, 1, 2, 4, 5, 9\\}$ ஆக இருக்கும் பொழுது சார்பு f-ஐ பின்வரும் முறைகளில் குறிக்க.\n(i) வரிசைச் சோடிகளின் கணம்\n(ii) அட்டவணை\n(iii) அம்புக்குறி படம்\n(iv) வரைபடம்",
+  "options": null,
+  "seen_in": [
+   "blueprints 2023 தூத்துக்குடி Q14",
+   "blueprints 2026 theni dt Q30",
+   "blueprints 2026 unknown Q29",
+   "blueprints 2019 kanchipuram district Q16",
+   "blueprints 2019 krishnagiri Q16"
+  ]
+ },
+ {
+  "id": "ta-c0ef6a47",
+  "why": "marks = 7",
+  "text": "கொடுக்கப்பட்ட முக்கோணம் $PQR$-க்கு ஒத்த பக்கங்களின் விகிதம் $\\frac{3}{5}$ என அமையுமாறு ஒரு வடிவொத்த முக்கோணம் வரைக. (அளவு காரணி $\\frac{3}{5} < 1$)",
+  "options": null,
+  "seen_in": [
+   "blueprints 2023 தூத்துக்குடி Q20",
+   "blueprints 2023 தூத்துக்குடி Q20",
+   "midterm1 2023 tiruvannamalai Q20"
+  ]
+ },
+ {
+  "id": "ta-c2859384",
+  "why": "marks = 7",
+  "text": "ஒரு பேருந்து 50 கி.மீ/மணி என்ற சீரான வேகத்தில் பயணிக்கிறது. இத்தொடர்புக்கான தூரம் - நேரம் வரைபடம் வரைந்து, பின்வருவனவற்றைக் காண்க.\n(i) விகிதசம மாறிலியைக் காண்க\n(ii) $1\\frac{1}{2}$ மணி நேரத்தில் பயணிக்கும் தூரம் எவ்வளவு?\n(iii) 300 கி.மீ. தூரத்தை பயணிக்க எவ்வளவு நேரம் ஆகும்?",
+  "options": null,
+  "seen_in": [
+   "blueprints 2023 தூத்துக்குடி Q21"
+  ]
+ },
+ {
+  "id": "ta-da7a8821",
+  "why": "marks = 7",
+  "text": "ஒரு பள்ளியானது, குறிப்பிட்ட சில போட்டிகளுக்கு, பரிசுத் தொகையினை எல்லா பங்கேற்பாளர்களுக்கும் பின்வருமாறு சமமாக பிரித்து வழங்குவதாக அறிவிக்கிறது.\n\n பங்கேற்பாளர்களின் எண்ணிக்கை (x) | 2 | 4 | 6 | 8 | 10\n --- | --- | --- | --- | --- | ---\n ஒவ்வொரு பங்கேற்பாளரின் தொகை Rs. (y) | 180 | 90 | 60 | 45 | 36\n\n(i) விகிதசம மாறிலியைக் காண்க\n(ii) மேற்காண் தரவுகளுக்கு வரைபடம் வரைந்து, 12 பங்கேற்பாளர்கள் பங்கேடுத்துக் கொண்டால் ஒவ்வொரு பங்கேற்பாளரும் பெறும் பரிசுத் தொகை எவ்வளவு என்பதைக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2023 தூத்துக்குடி Q21"
+  ]
+ },
+ {
+  "id": "ta-3c352c8d",
+  "why": "read as unclear: கீடுக்கப்பட்டால் -> சீடுக்கப்பட்டால், மத்திப்பானது -> மத்திப்பானது",
+  "text": "$g = \\{(1, 1), (2, 3), (3, 5), (4, 7)\\}$ என்ற சார்பானது $g(x) = \\alpha x + \\beta$ எனக் கொடுக்கப்பட்டால் $\\alpha$ மற்றும் $\\beta$-வின் மதிப்புமானது",
+  "options": [
+   "(-1, 2)",
+   "(2, -1)",
+   "(-1, -2)",
+   "(1, 2)"
+  ],
+  "seen_in": [
+   "blueprints 2023 viluppuram Q14",
+   "blueprints 2023 unknown Q1",
+   "blueprints 2024 unknown Q2",
+   "blueprints 2025 unknown Q1",
+   "blueprints 2026 unknown Q4"
+  ]
+ },
+ {
+  "id": "ta-2ced4f2f",
+  "why": "read as unclear: ஒரு கணச்சாறு printed for ஒரு கனச்சாறு; ஒரு கனச்சாறு printed as ஒரு கனச்சாறு (likely ஒரு கனச் சார்பு)",
+  "text": "$f(x) = (x+1)^3 - (x-1)^3$ குறிப்பிடும் சார்பானது",
+  "options": [
+   "நேரிய சார்பு",
+   "ஒரு கனச் சார்பு",
+   "தலைகீழ்ச் சார்பு",
+   "இருபடிச் சார்பு"
+  ],
+  "seen_in": [
+   "blueprints 2023 viluppuram Q15",
+   "blueprints 2023 unknown Q11",
+   "blueprints 2023 viluppuram Q7",
+   "blueprints 2023 unknown Q1",
+   "blueprints 2024 unknown Q1"
+  ]
+ },
+ {
+  "id": "ta-86b9b8df",
+  "why": "read as unclear: misprint in second fraction slash used",
+  "text": "$\\left(\\frac{\\cos^3 A - \\sin^3 A}{\\cos A - \\sin A}\\right) - \\left(/frac{\\cos^3 A + \\sin^3 A}{\\cos A + \\sin A}\\right) = 2 \\sin A \\cos A$ என்பதை நிரூபிக்கவும்.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2023 unknown Q31",
+   "halfyearly 2023 tiruppur Q37",
+   "halfyearly 2023 tiruppur Q37",
+   "halfyearly 2023 tiruppur Q37",
+   "quarterly 2022 மதுரை மாவட்டம் Q40"
+  ]
+ },
+ {
+  "id": "ta-94a879f7",
+  "why": "read as unclear: xy printed instead of ay or similar, equation has a",
+  "text": "$2y^2 - xy + 64 = 0$ என்ற சமன்பாட்டில் ஒரு மூலம் மற்றவை போல இரு மடங்கு எனில் $a$-வின் மதிப்பு காண்க.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2023 unknown Q34",
+   "blueprints 2023 viluppuram Q5",
+   "quarterly 2024 virudhunagar Q36",
+   "revision 2024 tiruvallur Q34",
+   "revision 2024 virudhunagar Q34"
+  ]
+ },
+ {
+  "id": "ta-1da3d6f1",
+  "why": "read as unclear: கீே (கீழே)",
+  "text": "கீே கொடுக்கப்பட்ட $\\alpha + \\beta$ மற்றும் $\\alpha \\beta$ யில்லாம மாற்றி எழுதுக.\n$\\frac{1}{\\alpha^2 \\beta} + \\frac{1}{\\beta^2 \\alpha}$",
+  "options": null,
+  "seen_in": [
+   "blueprints 2023 mayiladuthurai Q20",
+   "blueprints 2026 chennai Q48"
+  ]
+ },
+ {
+  "id": "ta-24763ee2",
+  "why": "read as unclear: கூாரம் -> கூண்டு/கூடாரம்? paper prints கூாரம்",
+  "text": "கித்தானைக் கொண்டு $7$ மீ ஆரமும் $24$ மீ உயரமும் உடைய ஒரு கூம்பு வடிவக் கூாரம் உருவாக்கப்படுகிறது. செவ்வக வடிவ கித்தானின் அகலம் $4$ மீ எனில், அதன் நீளம் காண்க.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2023 mayiladuthurai Q25",
+   "public 2023 state Q24",
+   "public 2023 state Q24",
+   "public 2023 state Q24"
+  ]
+ },
+ {
+  "id": "ta-f63d3007",
+  "why": "read as unclear: speeds list as printed has only four speeds for five runners; copied as printed",
+  "text": "நிஷாந்தி, 12 கி.மீ தூரத்திற்கான மாரத்தான் ஓட்டத்தின் வெற்றியாளர் ஆவார். அவர் மணிக்கு 12 கி.மீ என்ற சீரான வேகத்தில் ஓடி, இலக்கினை 1 மணி நேரத்தில் அடைந்தார். அவரைத் தொடர்ந்து ஆராதனா, பொன்மொழி, ஜெயந்த், சத்யா மற்றும் சுவேதா ஆகியோர் முறையே 6 கி.மீ/மணி, 4 கி.மீ/மணி, 3 கி.மீ/மணி மற்றும் 2 கி.மீ/மணி என்ற வேகத்தில் ஓடி வந்தனர். அவர்கள் அந்த தூரத்தை முறையே 2 மணி, 3 மணி, 4 மணி, மற்றும் 6 மணி நேரத்தில் அடைந்தனர். வேகம் - நேரம், வரைபடம் வரைந்து அதனைப் பயன்படுத்தி, மணிக்கு 2.4 கி.மீ/மணி வேகத்தில் சென்ற கௌசிக் எடுத்துக்கொண்ட நேரத்தைக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2023 viluppuram QIV.1",
+   "blueprints 2026 unknown Q44",
+   "blueprints 2023 unknown Q44",
+   "halfyearly 2025 thoothukudi Q44",
+   "quarterly 2025 tiruchirappalli Q44"
+  ]
+ },
+ {
+  "id": "ta-10c1ebfd",
+  "why": "read as unclear: option ஆ numerator missing/unreadable",
+  "text": "ஒரு புத்தகத்திலிருந்து சமவாய்ப்பு முறையில் ஒரு பக்கம் தேர்ந்தெடுக்கப்படுகிறது. அந்தப் பக்க எண்ணின் ஒன்றாம் இட மதிப்பானது 7 -ஐ விடக் குறைவாக இருப்பதற்கான நிகழ்தகவானது",
+  "options": [
+   "$\\frac{3}{10}$",
+   "$\\frac{}{10}$",
+   "$\\frac{3}{9}$",
+   "$\\frac{7}{9}$"
+  ],
+  "seen_in": [
+   "blueprints 2023 viluppuram Q5",
+   "halfyearly 2019 unknown Q14",
+   "halfyearly 2023 thanjavur Q14",
+   "halfyearly 2023 krishnagiri Q14",
+   "halfyearly 2023 salem Q14"
+  ]
+ },
+ {
+  "id": "ta-5abb0c0e",
+  "why": "read as unclear: 5-1 printed as (5-1) inside matrix element",
+  "text": "$A = \\begin{pmatrix} 5 & 2 & 9 \\ 1 & 2 & 8 \\end{pmatrix}, B = \\begin{pmatrix} 1 & 7 \\ 1 & 2 \\ 5 & -1 \\end{pmatrix}$ எனில், $(AB)^T = B^T A^T$ என்பதைச் சரிபார்க்கவும்.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2023 unknown Q17",
+   "blueprints 2023 unknown Q34",
+   "halfyearly 2022 tirupathur Q34",
+   "halfyearly 2022 tirupathur Q34",
+   "halfyearly 2024 dharmapuri Q35"
+  ]
+ },
+ {
+  "id": "ta-77e01f6a",
+  "why": "read as unclear: printed text garbled: 'ஆகும்.° மற்றும் Q வின்' (P missing, stray degree sign)",
+  "text": "செ.மீ ஆரமுள்ள வட்டத்தில் $PQ$ ஆனது $8$ செ.மீ நீளமுள்ள நான் ஆகும். $P$ மற்றும் $Q$-வின் வழியே செல்லும் தொடுகோடுகள் $T$ என்ற புள்ளியில் சந்திக்கிறது எனில், $TP$ என்ற தொடுகோட்டின் நீளம் காண்க.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2023 viluppuram Q5",
+   "midterm2 2024 dharmapuri Q17",
+   "midterm2 2024 dindigul Q17",
+   "midterm2 2024 dindigul Q17",
+   "revision 2022 unknown Q31"
+  ]
+ },
+ {
+  "id": "en-fc6c539c",
+  "why": "read as unclear: The slop is 5 and y intercept is 1.6",
+  "text": "A Straight line has equation $8y = 4x + 21$, Which of the following is true?",
+  "options": [
+   "The slope is 0.5 and the $y$ intercept is 1.6",
+   "The slope is 0.5 and the $y$ intercept is 2.6",
+   "The slope is 5 and the $y$ intercept is 2.6",
+   "The slop is 5 and $y$ intercept is 1.6"
+  ],
+  "seen_in": [
+   "blueprints 2025 coimbatore Q5",
+   "blueprints 2024 unknown Q5"
+  ]
+ },
+ {
+  "id": "ta-8740ae55",
+  "why": "read as unclear: நிகழ்தகவு corrected from நிகழ்தகவு",
+  "text": "\"PROBABILITY\", என்ற சொல்லின் எழுத்துக்களிலிருந்து ஒரு எழுத்து தேர்ந்தெடுக்கப்படுகிறது. அது உயிரெழுத்து இல்லாமல் இருப்பதற்கான நிகழ்தகவு",
+  "options": [
+   "$\\frac{4}{11}$",
+   "$\\frac{7}{11}$",
+   "$\\frac{3}{11}$",
+   "$\\frac{6}{11}$"
+  ],
+  "seen_in": [
+   "blueprints 2025 coimbatore Q11",
+   "blueprints 2024 unknown Q11"
+  ]
+ },
+ {
+  "id": "en-51ec4773",
+  "why": "read as unclear: நிகழ்தகவு corrected from நிகழ்தகவு",
+  "text": "A letter is chosen at random from the letter of the word \"PROBABILITY\", Find the probability that it is not a vowel",
+  "options": [
+   "$\\frac{4}{11}$",
+   "$\\frac{7}{11}$",
+   "$\\frac{3}{11}$",
+   "$\\frac{6}{11}$"
+  ],
+  "seen_in": [
+   "blueprints 2025 coimbatore Q11",
+   "blueprints 2024 unknown Q11"
+  ]
+ },
+ {
+  "id": "ta-63aa663e",
+  "why": "read as unclear: Table data missing/unclear",
+  "text": "ஒரு குடும்பத்தில் குறிப்பிட்ட வாரத்தில் உட்கொள்ளப்பட்ட காய்கறிகள் மற்றும் பழங்களின் எண்ணிக்கை கீழே கொடுக்கப்பட்டுள்ளன.\n(Table missing in source)",
+  "options": null,
+  "seen_in": [
+   "blueprints 2025 coimbatore Q39"
+  ]
+ },
+ {
+  "id": "en-88e3456e",
+  "why": "read as unclear: Table data missing/unclear",
+  "text": "The consumption of number of guavas, oranges on a particular week by a family are given below.\n(Table missing in source)",
+  "options": null,
+  "seen_in": [
+   "blueprints 2025 coimbatore Q39"
+  ]
+ },
+ {
+  "id": "ta-72018416",
+  "why": "read as unclear: அவ்வெட்டத்தின் misprinted for அவ்வட்டத்தின்",
+  "text": "இரண்டு பொது மைய வட்டங்களின் ஆரங்கள் $4$ செ.மீ, $5$ செ.மீ ஆகும். ஒரு வட்டத்தின் நாணானது மற்றொரு வட்டத்திற்குத் தொடுகோடாக அமைதால் அவ்வட்டத்தின் நாணின் நீளம் காண்க.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2023 viluppuram Q21",
+   "halfyearly 2022 virudhunagar Q22",
+   "halfyearly 2022 virudhunagar Q22",
+   "midterm2 2022 salem Q7",
+   "midterm2 2023 தூத்துக்குடி Q9"
+  ]
+ },
+ {
+  "id": "ta-18a37481",
+  "why": "read as unclear: table data is not fully parsed due to layout",
+  "text": "ஒரு பள்ளியானது, குறிப்பிட்ட சில போட்டிகளுக்கு, பரிசுத் தொகையினை எல்லா பங்கேற்பாளர்களுக்கும் பின்வருமாறு சமமாக பிரித்து வழங்குவதாக அறிவிக்கிறது.\n\n\n\n\n\\ni) விதிசம வரைபுக் காண்க.\\nii) மேற்கண்ட தரவுகளுக்கு வரைபடம் வரைந்து, 12 பங்கேற்பாளர்கள் பங்கேற்றால் ஒவ்வொரு பங்கேற்பாளரும் பெறும் பரிசுத் தொகை எவ்வளவு என்பதைக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2023 unknown Q44",
+   "quarterly 2026 madurai Q44"
+  ]
+ },
+ {
+  "id": "ta-a229bc78",
+  "why": "read as unclear: True",
+  "text": "$f(x) = \\sqrt{1 + \\sqrt{1 - \\sqrt{1 - x^2}}}$ என்ற சார்பின் மதிப்பகத்தைக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2024 unknown Q20",
+   "halfyearly 2023 tirupathur Q28",
+   "halfyearly 2023 tirupathur Q28",
+   "revision 2024 tirupathur Q16",
+   "revision 2024 unknown Q16"
+  ]
+ },
+ {
+  "id": "ta-6142a92d",
+  "why": "read as unclear: True",
+  "text": "சார்பு $f: R \\to R$ ஆனது $f(x) = \\begin{cases} 2x + 7, & x < -2 \\ x^2 - 2, & -2 \\le x < 3 \\ 3x - 2, & x \\ge 3 \\end{cases}$ என வரையறுக்கப்பட்டால், (i) $f(4)$ (ii) $f(-2)$ (iii) $f(4) + 2f(1)$ (iv) $\\frac{f(1) - 3f(4)}{f(-3)}$ ஆகியவ ்ֵமதிப்புகளைக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2024 unknown Q26",
+   "blueprints 2026 tirupathur Q31",
+   "halfyearly 2024 tirupathur Q30",
+   "halfyearly 2025 salem Q30",
+   "halfyearly 2025 salem Q30"
+  ]
+ },
+ {
+  "id": "ta-a31783b6",
+  "why": "read as unclear: True",
+  "text": "சார்பு $f$ மற்றும் $g$ ஆகியவை $f(x) = 6x + 8$; $g(x) = \\frac{x-2}{3}$ எனில், (i) $gg\\left(\\frac{1}{2}\\right)$ -யின் மதிப்பைக் காண்க. (ii) $gf(x) = $ எனிய வடிவ எழுதுக.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2024 unknown Q31",
+   "midterm1 2025 madurai Q21"
+  ]
+ },
+ {
+  "id": "ta-1ad798af",
+  "why": "maths not closed ($)",
+  "text": "$\\Delta ABC$-யில் $AD$ ஆனது $\\angle A$-யின் இருசமவெட்டி ஆகும். $AB = 5$ செ.மீ., $AC = 10$ செ.மீ., $BD = 1.5$ செ.மீ. மற்றும் $CD = 3.5$ செ.மீ. எனில் \\Delta ABC$-யில் $AD$ ஆனது $\\angle A$-யின் இருசமவெட்டியாகுமா எனச் சோதிக்கவும்.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2025 unknown Q22"
+  ]
+ },
+ {
+  "id": "en-d36e6216",
+  "why": "MCQ with 0 options",
+  "text": "If $f(x)=\\sqrt{x}$ and $g(x)=x^{2}-1$, then $(g\\circ f)(x)$ is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q2"
+  ]
+ },
+ {
+  "id": "en-cf60a60a",
+  "why": "MCQ with 0 options",
+  "text": "If $F_{1}=1$, $F_{2}=3$ and $F_{n}=F_{n-1}+F_{n-2}$, then $F_{5}$ is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q3"
+  ]
+ },
+ {
+  "id": "en-ff50813d",
+  "why": "MCQ with 0 options",
+  "text": "The least number that is divisible by all the numbers from $1$ to $10$ (both inclusive) is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q4"
+  ]
+ },
+ {
+  "id": "en-2bd4347d",
+  "why": "MCQ with 0 options",
+  "text": "If the common ratio of a G.P. is $r=-1/2$ and first term $a=2$, then its $5$-th term $t_{5}$ is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q5"
+  ]
+ },
+ {
+  "id": "en-d58e284b",
+  "why": "MCQ with 0 options",
+  "text": "$(x-1/x)^{2}+4$ is equal to:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q6"
+  ]
+ },
+ {
+  "id": "en-bdf8038b",
+  "why": "MCQ with 0 options",
+  "text": "The nature of roots of the quadratic equation $x^{2}+4x+4=0$ is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q7"
+  ]
+ },
+ {
+  "id": "en-757c8ed2",
+  "why": "MCQ with 0 options",
+  "text": "The perimeters of two similar triangles $\\Delta ABC$ and $\\Delta PQR$ are $36\\text{ cm}$ and $24\\text{ cm}$ respectively. If $PQ=10\\text{ cm}$, then the length of $AB$ is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q8"
+  ]
+ },
+ {
+  "id": "en-20e5bb2b",
+  "why": "MCQ with 0 options",
+  "text": "The point of concurrence of the perpendicular bisectors of the sides of a triangle is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q9"
+  ]
+ },
+ {
+  "id": "en-941bb77b",
+  "why": "MCQ with 0 options",
+  "text": "The angle of inclination $(\\theta)$ of the line joining the points $(0, 0)$ and $(4, 4)$ is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q10"
+  ]
+ },
+ {
+  "id": "en-4f3f2fed",
+  "why": "MCQ with 0 options",
+  "text": "If the lines $3x-y+7=0$ and $px+3y-5=0$ are perpendicular to each other, then the value of $p$ is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q11"
+  ]
+ },
+ {
+  "id": "en-fc81c560",
+  "why": "MCQ with 0 options",
+  "text": "The value of $(1-\\sin^{2}\\theta)\\sec^{2}\\theta$ is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q12"
+  ]
+ },
+ {
+  "id": "en-6a583760",
+  "why": "MCQ with 0 options",
+  "text": "If $x=a\\tan\\theta$ and $y=b\\sec\\theta$, then the value of $(y^{2}/b^{2})-(x^{2}/a^{2})$ is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q13"
+  ]
+ },
+ {
+  "id": "en-7a90be3d",
+  "why": "MCQ with 0 options",
+  "text": "The area of the triangle formed by the points $(a, b+c), (b, c+a)$ and $(c, a+b)$ is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q14"
+  ]
+ },
+ {
+  "id": "en-ca13cef7",
+  "why": "MCQ with 0 options",
+  "text": "If $\\mathbb{N}_a = \\{an : n\\in\\mathbb{N}\\}$ then $N_3 \\cap N_4 = $",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 unknown Q2"
+  ]
+ },
+ {
+  "id": "en-16ce43cd",
+  "why": "MCQ with 0 options",
+  "text": "If $f : A \\to B$ is a bijective function and if $n(B) = 7$, then $n(A)$ is equal to",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 unknown Q3",
+   "public 2024 state Q2",
+   "public 2024 state Q2",
+   "public 2024 state Q2",
+   "public 2024 state Q2"
+  ]
+ },
+ {
+  "id": "en-5677838b",
+  "why": "MCQ with 0 options",
+  "text": "If $g = \\{(1,1), (2,3), (3,5), (4,7)\\}$ is a function given by $g(x) = \\alpha x + \\beta$ then the values of $\\alpha$ and $\\beta$ are",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 unknown Q4",
+   "public 2025 state Q2"
+  ]
+ },
+ {
+  "id": "en-b1f233ce",
+  "why": "MCQ with 0 options",
+  "text": "The point of intersection of $3x - y = 4$ and $x + y = 8$ is",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 unknown Q5"
+  ]
+ },
+ {
+  "id": "en-9a90e5e9",
+  "why": "MCQ with 0 options",
+  "text": "If slope of the line $PQ$ is $\\frac{1}{\\sqrt{3}}$, then the slope of the perpendicular bisector of $PQ$ is",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 unknown Q7"
+  ]
+ },
+ {
+  "id": "en-e9492d68",
+  "why": "MCQ with 0 options",
+  "text": "The distance between the point $(a, b)$ and $(-a, -b)$",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 unknown Q10"
+  ]
+ },
+ {
+  "id": "en-0c9eb925",
+  "why": "MCQ with 0 options",
+  "text": "If $\\sin\\theta + \\cos\\theta = a$ and $\\sec\\theta + \\cosec\\theta = b$, then the value of $b(a^2 - 1)$ is equal to",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 unknown Q11"
+  ]
+ },
+ {
+  "id": "en-b70fa984",
+  "why": "MCQ with 0 options",
+  "text": "A tower is $60\\text{ m}$ height. Its shadow is $x\\text{ metres}$ shorter when the sun's altitude is $45^\\circ$ than when it has been $30^\\circ$, then $x$ is equal to",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 unknown Q12",
+   "blueprints 2027 state Q11",
+   "public 2022 state Q11"
+  ]
+ },
+ {
+  "id": "en-4fbab262",
+  "why": "MCQ with 0 options",
+  "text": "Two persons are standing '$x$' metres apart from each other and the height of the first person is double that of the other. If from the middle point of the line joining their feet an observer finds the angular elevations of their tops to be complementary, then the height of the shorter person (in metres) is",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 unknown Q13"
+  ]
+ },
+ {
+  "id": "en-82253369",
+  "why": "MCQ with 0 options",
+  "text": "$\\frac{\\sin 59^\\circ}{\\cos 31^\\circ} = $",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 unknown Q14"
+  ]
+ },
+ {
+  "id": "ta-71f470b4",
+  "why": "read as unclear: $y = x^2 + x - $ (missing number after minus sign in print)",
+  "text": "$y = x^2 + x$ -யின் வரைபடம் வரைந்து, $x^2 + 1 = 0$ என்ற சமன்பாட்டைத் தீர்க்கவும்.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 unknown Q44",
+   "halfyearly 2024 ariyalur Q44",
+   "halfyearly 2024 ariyalur Q44",
+   "halfyearly 2024 tiruppur Q44",
+   "revision 2024 salem Q44"
+  ]
+ },
+ {
+  "id": "en-def5dd43",
+  "why": "MCQ with 0 options",
+  "text": "The function $f(x) = (x+1)^3 - (x-1)^3$ represents:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q1"
+  ]
+ },
+ {
+  "id": "en-f10a00f0",
+  "why": "MCQ with 0 options",
+  "text": "If $A = \\{a, b, p\\}$, $B = \\{2, 3\\}$, $C = \\{p, q, r, s\\}$, then $n[(A \\cup C) \\times B]$ is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q2",
+   "unittest 2023 unknown Q2"
+  ]
+ },
+ {
+  "id": "en-90a302d5",
+  "why": "MCQ with 0 options",
+  "text": "Using Euclid's division lemma, any positive odd integer is of the form:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q3"
+  ]
+ },
+ {
+  "id": "en-41e51870",
+  "why": "MCQ with 0 options",
+  "text": "The next term ($t_5$) of the G.P. $3/16, 1/8, 1/12, 1/18, \\dots$ is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q4"
+  ]
+ },
+ {
+  "id": "en-d71f32ec",
+  "why": "MCQ with 0 options",
+  "text": "If $t_1, t_2, t_3, \\dots$ are in A.P., then $t_6, t_{12}, t_{18}, \\dots$ forms:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q5"
+  ]
+ },
+ {
+  "id": "en-472b2771",
+  "why": "MCQ with 0 options",
+  "text": "The difference between $(a + b) / (a - b)$ and $(a - b) / (a + b)$ is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q6"
+  ]
+ },
+ {
+  "id": "en-7a1cb702",
+  "why": "MCQ with 0 options",
+  "text": "The condition for the roots of $ax^2 + bx + c = 0$ to be reciprocals of each other is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q7"
+  ]
+ },
+ {
+  "id": "en-ea599cf7",
+  "why": "MCQ with 0 options",
+  "text": "In a right-angled triangle, if the hypotenuse is $15\\text{ cm}$ and one side is $12\\text{ cm}$, then the length of the third side is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q8"
+  ]
+ },
+ {
+  "id": "en-7424ecb1",
+  "why": "MCQ with 0 options",
+  "text": "If the ratio of the sides of two similar triangles is $4 : 9$, then the ratio of their areas is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q9"
+  ]
+ },
+ {
+  "id": "en-9cdf4858",
+  "why": "MCQ with 0 options",
+  "text": "If the points $(a, 0), (0, b)$ and $(1, 1)$ are collinear, then $1/a + 1/b =$",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q10"
+  ]
+ },
+ {
+  "id": "en-9439e59b",
+  "why": "MCQ with 0 options",
+  "text": "The slope of a line whose angle of inclination $\\theta = 60^\\circ$ is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q11"
+  ]
+ },
+ {
+  "id": "en-182d83bd",
+  "why": "MCQ with 0 options",
+  "text": "The value of $(1 + \\tan^2\\theta)\\sin^2\\theta$ is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q12"
+  ]
+ },
+ {
+  "id": "en-051f098d",
+  "why": "MCQ with 0 options",
+  "text": "If $\\sin\\theta = \\cos\\theta$, then the value of $\\theta$ (where $0^\\circ \\le \\theta \\le 90^\\circ$) is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q13"
+  ]
+ },
+ {
+  "id": "en-8dcad634",
+  "why": "MCQ with 0 options",
+  "text": "The equation of a line parallel to Y-axis and passing through $(3, -2)$ is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q14"
+  ]
+ },
+ {
+  "id": "en-ee0c2d4b",
+  "why": "MCQ with 0 options",
+  "text": "If $A = \\{1, 2\\}, B = \\{1, 2, 3, 4\\}, C = \\{5, 6\\}$ and $D = \\{5, 6, 7, 8\\}$, then which of the following statement is true?",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q1"
+  ]
+ },
+ {
+  "id": "en-358b48c1",
+  "why": "MCQ with 0 options",
+  "text": "If $f(x) = 2x^2$ and $g(x) = \\frac{1}{3x}$, then $f \\circ g$ is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q2"
+  ]
+ },
+ {
+  "id": "en-b5cdae1f",
+  "why": "MCQ with 0 options",
+  "text": "Using Euclid's division lemma, if $a$ and $b$ are positive integers such that $a = bq + r$, then $r$ must satisfy:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q3"
+  ]
+ },
+ {
+  "id": "en-0a03015d",
+  "why": "MCQ with 0 options",
+  "text": "The sum of the exponents of the prime factors in the prime factorization of 1729 is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q4",
+   "public 2021 state Q2",
+   "public 2021 state Q2",
+   "public 2022 state Q3",
+   "public 2025 state Q2"
+  ]
+ },
+ {
+  "id": "en-b5199a2c",
+  "why": "MCQ with 0 options",
+  "text": "If $a, b, c$ are in A.P., then $\\frac{a-b}{b-c} =$",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q5"
+  ]
+ },
+ {
+  "id": "en-ad6f8511",
+  "why": "MCQ with 0 options",
+  "text": "The sum of first 6 terms of a G.P. whose first term is 1 and common ratio is 2 is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q6"
+  ]
+ },
+ {
+  "id": "en-7b7bcf6a",
+  "why": "MCQ with 0 options",
+  "text": "The simplified form of $\\frac{y^2+\\frac{1}{y^2}}{y-\\frac{1}{y}}$ is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q7"
+  ]
+ },
+ {
+  "id": "en-c4a3b59d",
+  "why": "MCQ with 0 options",
+  "text": "The LCM of $\\frac{x}{x^2-25}$ and $\\frac{8}{x^2+6x+5}$ has the denominator:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q8"
+  ]
+ },
+ {
+  "id": "en-04cd4867",
+  "why": "MCQ with 0 options",
+  "text": "What should be added to $x^4+64$ to make it a perfect square?",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q9"
+  ]
+ },
+ {
+  "id": "en-eb69ca51",
+  "why": "MCQ with 0 options",
+  "text": "If in an isosceles right triangle $ABC$, $\\angle C = 90^\\circ$ and $AC = 5$ cm, then $AB$ is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q10"
+  ]
+ },
+ {
+  "id": "en-08304667",
+  "why": "MCQ with 0 options",
+  "text": "If $\\Delta ABC \\sim \\Delta PQR$, $\\frac{\\text{area}(\\Delta ABC)}{\\text{area}(\\Delta PQR)} = \\frac{9}{16}$, $BC = 4.5$ cm, then $QR$ is equal to:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q11"
+  ]
+ },
+ {
+  "id": "en-040d18a4",
+  "why": "MCQ with 0 options",
+  "text": "If the points $(5,7), (3,p)$ and $(6,6)$ are collinear, then the value of $p$ is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q12"
+  ]
+ },
+ {
+  "id": "en-647564c4",
+  "why": "MCQ with 0 options",
+  "text": "The equation of a line perpendicular to $8x-2y+9=0$ and passing through the origin is:",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 theni dt Q13"
+  ]
+ },
+ {
+  "id": "ta-3d38dc73",
+  "why": "read as unclear: figure labelled படம் 4.15; side lengths 2,4,1,2 read from figure",
+  "text": "$\\Delta PST \\sim \\Delta PQR$ எனக் காட்டுக.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 chennai Q49",
+   "midterm1 2026 krishnagiri Q13",
+   "quarterly 2026 pudukkottai Q24",
+   "quarterly 2026 unknown Q31"
+  ]
+ },
+ {
+  "id": "ta-51707361",
+  "why": "read as unclear: exponents on 2 and 3 hard to read (a and b assumed)",
+  "text": "$13824 = 2^4 \\times 3^4$ எனில், $a$ மற்றும் $b$-யின் மதிப்புக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 chennai Q103",
+   "quarterly 2026 unknown Q62"
+  ]
+ },
+ {
+  "id": "ta-245f1753",
+  "why": "read as unclear: 13/x^3 printed, likely x^2 intended",
+  "text": "$1 - \\frac{6}{x} + \\frac{13}{x^2} + \\frac{m}{x^3} + \\frac{n}{x^4}$ என்ற பல்லுறுப்புக் கோவை முழு வர்க்கம் எனில், $m$ மற்றும் $n$-யின் மதிப்பு காண்க.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2026 chennai Q134",
+   "quarterly 2026 unknown Q82"
+  ]
+ },
+ {
+  "id": "ta-86295c6e",
+  "why": "read as unclear: $\\angle m$ printed instead of $\\angle M$, $\\angle R$ values boxes printed",
+  "text": "$\\triangle LMN$, யில் $\\angle L = 60^\\circ$, $\\angle m = 50^\\circ$, மேலும் $\\triangle LMN \\sim \\triangle PQR$ எனில் $\\angle R$ மதிப்பு",
+  "options": [
+   "$40^\\circ",
+   "$70^\\circ",
+   "$30^\\circ",
+   "$110^\\circ$"
+  ],
+  "seen_in": [
+   "blueprints 2026 ranipet Q4",
+   "blueprints 2019 karur Q5",
+   "halfyearly 2025 salem Q7",
+   "halfyearly 2025 unknown Q8",
+   "midterm1 2025 tenkasi Q7"
+  ]
+ },
+ {
+  "id": "ta-6a5cc658",
+  "why": "read as unclear: $\\operatorname{Cosec}^2 \\theta$ printed unclearly",
+  "text": "$\\tan \\theta \\operatorname{Cosec}^2 \\theta - \\tan \\theta$ மதிப்பு",
+  "options": [
+   "$\\operatorname{Sec}\\theta$",
+   "$\\operatorname{Cot}^2\\theta$",
+   "$\\operatorname{Sin}\\theta$",
+   "$\\operatorname{Cot}\\theta$"
+  ],
+  "seen_in": [
+   "blueprints 2026 ranipet Q6",
+   "quarterly 2024 erode Q14"
+  ]
+ },
+ {
+  "id": "ta-cda07663",
+  "why": "marks = 10",
+  "text": "$x^2 - 9x + 20 = 0$ என்ற இருபடிச் சமன்பாடுகளின் வரைபடம் வரைந்து அவற்றின் தீர்வுகளின் தன்மையைக் கூறுக. (அல்லது) கொடுக்கப்பட்ட முக்கோணம் $PQR$ ன் ஒத்த பக்கங்களின் விகிதம் $\\frac{2}{3}$ என அமையுமாறு ஒரு வடிவொத்த முக்கோணம் வரைக. (அளவு காரணி $\\frac{2}{3}$)",
+  "options": null,
+  "seen_in": [
+   "blueprints 2019 kanchipuram district Q22"
+  ]
+ },
+ {
+  "id": "ta-de2e8bb4",
+  "why": "marks = 10",
+  "text": "$x^2 - 9x + 20 = 0$ என்ற இருபடிச் சமன்பாடுகளின் வரைபடம் வரைந்து அவற்றின் தீர்வுகளின் தன்மையைக் கூறுக.",
+  "options": null,
+  "seen_in": [
+   "blueprints 2019 krishnagiri Q22"
+  ]
+ },
+ {
+  "id": "ta-c98194f7",
+  "why": "marks = 10",
+  "text": "கொடுக்கப்பட்ட முக்கோணம் $PQR$ இன் ஒத்த பக்கங்களின் விகிதம் $\\frac{2}{3}$ என அமையுமாறு ஒரு வடிவொத்த முக்கோணம் வரைக. (அளவு காரணி $\\frac{2}{3}$)",
+  "options": null,
+  "seen_in": [
+   "blueprints 2019 krishnagiri Q22"
+  ]
+ },
+ {
+  "id": "ta-94c5dd7f",
+  "why": "read as unclear: options b, c, d misprinted",
+  "text": "$4x^{4}-24x^{3}+76x^{2}+ax+b$ ஒரு முழுவர்க்கம் எனில், $a$ மற்றும் $b$-யின் மதிப்பு",
+  "options": [
+   "$100, 200$",
+   "$x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}$",
+   "-",
+   "-"
+  ],
+  "seen_in": [
+   "blueprints 2023 unknown Q5"
+  ]
+ },
+ {
+  "id": "ta-87b5618a",
+  "why": "MCQ with 5 options",
+  "text": "$44 \\equiv 8$ (மட்டு $12$), $113 = 5$ (மட்டு $12$) எனில், $44 \\times 113 = \\rule{1cm}{0.15mm}$ (மட்டு $12$)",
+  "options": [
+   "$4$",
+   "$8$",
+   "$3$",
+   "$2$",
+   "$1$"
+  ],
+  "seen_in": [
+   "blueprints 2023 unknown Q12"
+  ]
+ },
+ {
+  "id": "ta-08df3682",
+  "why": "no chapter",
+  "text": "ஒரு தரவின் திட்டவிலக்கம் $5$. அதிலுள்ள ஒவ்வொரு மதிப்பையும் $2$ - ஆல் பெருக்கக் கிடைக்கும் புதிய தரவின் திட்டவிலக்கம்:",
+  "options": [
+   "$3$",
+   "$10$",
+   "$10$",
+   "$225$"
+  ],
+  "seen_in": [
+   "halfyearly 2019 unknown Q13"
+  ]
+ },
+ {
+  "id": "ta-0e8eaf56",
+  "why": "read as unclear: matrix entry '0.' printed with a dot, read as 0",
+  "text": "$A = \\begin{pmatrix} \\cos \\theta & 0 \\\\ 0 & \\cos \\theta \\end{pmatrix}$ மற்றும் $B = \\begin{pmatrix} \\sin \\theta & 0 \\\\ 0 & \\sin \\theta \\end{pmatrix}$ எனில் $A^{2}+B^{2}=I$ என நிறுவுக.",
+  "options": null,
+  "seen_in": [
+   "halfyearly 2022 tirupathur Q21",
+   "halfyearly 2022 tirupathur Q21",
+   "halfyearly 2023 tirupathur Q20",
+   "halfyearly 2023 tirupathur Q20"
+  ]
+ },
+ {
+  "id": "ta-7d573e22",
+  "why": "read as unclear: 'P-விருந்து' printed as such (likely typo for P-யிலிருந்து)",
+  "text": "$QR=5$ செ.மீ, $\\angle P=30^\\circ$ மற்றும் $P$-விருந்து $QR$ க்கு வரையப்பட்ட குத்துக்கோட்டின் நீளம் $4.2$ செ.மீ கொண்ட முக்கோணம் $\\Delta PQR$ வரைக.",
+  "options": null,
+  "seen_in": [
+   "halfyearly 2023 tirupathur Q43",
+   "quarterly 2024 mayiladuthurai Q43",
+   "quarterly 2024 mayiladuthurai Q43",
+   "quarterly 2024 ramanathapuram Q43",
+   "quarterly 2026 salem Q43"
+  ]
+ },
+ {
+  "id": "ta-ff67437e",
+  "why": "read as unclear: duplicate or alternative wording printed",
+  "text": "கொடுக்கப்பட்ட முக்கோணம் $LMN$ ன் ஒத்த பக்கங்களின் விகிதம் $\\frac{4}{5}$ எனக் கிடைக்கும்படி ஒரு வடிவொத்த முக்கோணம் வரைக. (அளவு காரணி $\\frac{4}{5} < 1$)\n\nஓர் வடிவெொத்த முக்கோணம் வரைக. (அளவு காரணி $\\frac{4}{5} < 1$)",
+  "options": null,
+  "seen_in": [
+   "halfyearly 2023 vellore Q43"
+  ]
+ },
+ {
+  "id": "ta-e154c919",
+  "why": "read as unclear: Text overlaps with previous",
+  "text": "நாங்கள் $12$ கி.மீ தூரத்திற்கான மராத்தான் ஓட்டத்தின் ஓடினார்... (Alternative question not clearly visible or part of 43b mixup, let's transcribe 44a clearly) \n\nநிஷாந்த் $12$ கி.மீ தூரத்திற்கான மராத்தான் ஓட்டத்தில் ஓடினார்.",
+  "options": null,
+  "seen_in": [
+   "halfyearly 2023 vellore Q44"
+  ]
+ },
+ {
+  "id": "ta-dde67212",
+  "why": "read as unclear: printing repetitions",
+  "text": "முதல் $n$ இயல் எண்களின் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச் சராசரி மற்றும் விலக்கவர்க்கச்",
+  "options": null,
+  "seen_in": [
+   "halfyearly 2024 dharmapuri Q40"
+  ]
+ },
+ {
+  "id": "ta-767a69ec",
+  "why": "read as unclear: $x^3 - 8x^2 + mx + 16$ ஆனது முழுவர்க்கம் எனில் $m$ மற்றும் $n$ (incomplete question text in print)",
+  "text": "$x^3 - 8x^2 + mx + 16$ ஆனது $m$ மற்றும் $n$ ஆகியவற்றின் மதிப்புகளைக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "halfyearly 2024 ariyalur Q32"
+  ]
+ },
+ {
+  "id": "ta-1ba0c6c8",
+  "why": "maths not closed ($)",
+  "text": "$t$ என்ற சார்பானது செல்சியஸ் வெப்பநிலையையும் ($C$) பாரன்ஹீட் வெப்பநிலையையும் ($F$) இணைக்கும் சார்பாகும். மேலும் அது $t(C) = F$ என வரையறுக்கப்பட்டுள்ளது, ($ இங்கு $F = \\frac{9}{5}C + 32$)\\ni) $t(0)$\\nii) $t(28)$\\niii) $t(-10)$\\niv) $t(C) = 212$ ஆக இருக்கும்போது $C$-இன் மதிப்பு\\nv) செல்சியஸ் மதிப்பும் பாரன்ஹீட் மதிப்பும் சமமாக இருக்கும் போது வெப்ப நிலையைக் கண்டறிக.",
+  "options": null,
+  "seen_in": [
+   "halfyearly 2024 theni Q30",
+   "halfyearly 2024 theni Q30"
+  ]
+ },
+ {
+  "id": "ta-973c72ac",
+  "why": "strange characters (broken Tamil font?)",
+  "text": "$4x-9y+36=0$ என்ற நேர்கோடு ஆய அச்சுகளை ஏற்படுத்தúc வெட்டுத்துண்டுகளைக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "halfyearly 2024 tiruppur Q22"
+  ]
+ },
+ {
+  "id": "ta-762c2ec2",
+  "why": "read as unclear: திண்ம கனசதுரம் printed for cuboid",
+  "text": "$24$ செ.மீ $\\times 22$ செ.மீ $\\times 12$ செ.மீ அளமுள்ள திண்ம கனசதுரம் உருக்கப்பட்டு $6$ செ.மீ விட்டமுள்ள சிறு கோளப் பந்துகள் உருவாக்கப் பட்டால் எத்தனை பந்துகள் கிடைக்கும்?",
+  "options": null,
+  "seen_in": [
+   "halfyearly 2024 tiruvallur Q28",
+   "halfyearly 2024 tiruvallur Q28"
+  ]
+ },
+ {
+  "id": "ta-ca86bbe1",
+  "why": "maths not closed ($)",
+  "text": "$\\tan\\theta + \\cot\\theta = 2$ எனில் $\\tan^2\\theta + \\cot^2\\theta =?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "4"
+  ],
+  "seen_in": [
+   "halfyearly 2024 virudhunagar Q10",
+   "halfyearly 2024 virudhunagar Q10"
+  ]
+ },
+ {
+  "id": "ta-568f164a",
+  "why": "read as unclear: அறிவியல் printed for மற்றும்",
+  "text": "$A=\\{1,2,3\\}$ மற்றும் அறிவியல் $B=\\{x/x$ என்பது $10$-ஐ விடச் சிறிய பகா எண்$\\}$ எனில் $A\\times B$ ஐக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "halfyearly 2025 dharmapuri Q15",
+   "midterm1 2026 theni Q8",
+   "midterm1 2026 theni Q8",
+   "midterm1 2026 theni Q8",
+   "public 2025 state Q15"
+  ]
+ },
+ {
+  "id": "ta-60d8764d",
+  "why": "read as unclear: True",
+  "text": "ஆதிப்புள்ளி வழியாகவும் மற்றும் $X$ - அச்சுடன் சாய்வுக் கோணம் $30^\\circ$ ஏற்படுத்தும் கோட்டின் சமன்பாட்டைக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "halfyearly 2025 salem Q28",
+   "halfyearly 2025 salem Q28"
+  ]
+ },
+ {
+  "id": "ta-00706156",
+  "why": "marks = 7",
+  "text": "4 செ.மீ ஆரமுள்ள வட்டம் வரைந்து அதன் மையத்திலிருந்து 11 செ.மீ தொலைவிலுள்ள ஒரு புள்ளியைக் குறித்து அப்புள்ளியிலிருந்து வட்டத்திற்கு இரண்டு தொடுகோடுகள் வரைக.",
+  "options": null,
+  "seen_in": [
+   "midterm1 2023 tiruvannamalai Q20"
+  ]
+ },
+ {
+  "id": "ta-83602c4d",
+  "why": "marks = 7",
+  "text": "ஒரு பேருந்து 50 கி.மீ / மணி என்ற சீரான வேகத்தில் பயணிக்கிறது. இத்தொடர்புக்கான தூரம் - நேரம் வரைபடம் வரைந்து பின்வருவனவற்றைக் காண்க. i) விகித சம மாறிலியைக் காண்க. 2) 90 நிமிடங்களில் பயணிக்கும் தூரம் எவ்வளவு? 3) 300 கி.மீ தூரத்தை பயணிக்க எவ்வளவு நேரம் ஆகும்.",
+  "options": null,
+  "seen_in": [
+   "midterm1 2023 tiruvannamalai Q21"
+  ]
+ },
+ {
+  "id": "ta-61b3b046",
+  "why": "marks = 7",
+  "text": "ஒரு புள்ளியானது குறிப்பிட்ட சில போட்டிகளுக்கு பரிசுத் தொகையை எல்லா பங்கேற்பாளர்களுக்கும் பின்வருமாறு சமமாக பிரித்து வழங்குவதாக அறிவிக்கிறது.\nபங்கேற்பாளர்களின் எண்ணிக்கை ($x$) | 2 | 4 | 6 | 8 | 10\nஒவ்வொரு பங்கேற்பாளரின் தொகை ($Y$) | 180 | 90 | 60 | 45 | 36\n1) விகிதசம மாறிலியைக் காண்க. 2) மேற்காணும் தரவுகளுக்கு வரைபடம் வரைந்து 12 பங்கேற்பாளர்கள் பங்குபெற்றுக் கொண்டால் ஒவ்வொரு பங்கேற்பாளரும் பெறும் பரிசுத் தொகை காண்க.",
+  "options": null,
+  "seen_in": [
+   "midterm1 2023 tiruvannamalai Q21"
+  ]
+ },
+ {
+  "id": "ta-9e84e1c1",
+  "why": "read as unclear: $1 \\le x \\le 1$ printed as given",
+  "text": "$f$ என்ற சார்பானது $f(x) = \\begin{cases} x + 2 & \\text{if } x > 1 \\ 2 & \\text{if } -1 \\le x \\le 1 \\ x - 1 & \\text{if } -3 < x < -1 \\end{cases}$ என வரையறுக்கப்பட்டால்\\ni) $f(3)$ \\quad ii) $f(0)$ \\quad iii) $f(-15)$ \\quad iv) $f(2) + f(-2)$ ஆகியவற்றின் மதிப்புகளைக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "midterm1 2023 sivaganga Q14",
+   "midterm1 2024 salem Q18",
+   "midterm1 2024 salem Q18",
+   "midterm1 2024 tiruvannamalai Q18",
+   "midterm1 2024 tiruvannamalai Q18"
+  ]
+ },
+ {
+  "id": "en-7865b5b0",
+  "why": "read as unclear: stray gap/dash characters in Tamil text near 'A -யின்' and end of sentence",
+  "text": "Let $A=\\{1, 2, 3, 4, ..., 45\\}$ and $R$ be the relation defined as \"square is of a number\" on $A$. Write $R$ as a subset of $AxA$. Also find the domain and range of $R$.",
+  "options": null,
+  "seen_in": [
+   "midterm1 2024 pudukkottai Q9",
+   "public 2021 state Q16",
+   "public 2025 state Q16",
+   "quarterly 2024 theni Q6"
+  ]
+ },
+ {
+  "id": "ta-07bb5222",
+  "why": "read as unclear: given triangle LMN figure not shown on the page",
+  "text": "கொடுக்கப்பட்ட முக்கோணம் LMN-ன் ஒத்த பக்கங்களின் விகிதம் $\\frac{4}{5}$ என அமையுமாறு ஒரு வடிவொத்த முக்கோணம் வரைக. ($\\frac{4}{5}<1$)",
+  "options": null,
+  "seen_in": [
+   "midterm1 2025 ranipet Q22",
+   "midterm1 2025 ranipet Q22",
+   "midterm1 2025 theni Q22",
+   "midterm1 2025 tiruvallur Q22",
+   "revision 2023 tiruvannamalai Q42"
+  ]
+ },
+ {
+  "id": "ta-493cc139",
+  "why": "read as unclear: இருந்.....",
+  "text": "$ax^{2}+bx+c=0$ என்ற இருபடிச் சமன்பாட்டில் நிலைத்த மதிப்பு $0$ வாக இருந்..... இதன் மூலங்களின் கூடுதல் மற்றும் பெருக்கப் பலன் முறையே ................. ஆகும்.",
+  "options": [
+   "$\\frac{a}{b},1$",
+   "$-\\frac{b}{a},0$",
+   "$\\frac{c}{a},1$",
+   "$-\\frac{a}{c},-1$"
+  ],
+  "seen_in": [
+   "midterm2 2022 dindigul Q1",
+   "midterm2 2022 dindigul Q1",
+   "midterm2 2022 tiruvannamalai Q1"
+  ]
+ },
+ {
+  "id": "ta-7de1e471",
+  "why": "MCQ with 0 options",
+  "text": "அனைத்து கேள்விகளுக்கு பதிலளிக்கவும் (கேள்வி எண் 18 அவசியமானது) \n $R$ என்ற உறவு க்கோவை கொடுக்கப்பட்டுள்ளது, $R=\\{(x,y)/y=x+3, x\\in\\{0,1,2,3,4,5\\}\\}$ இதன் கார்ட மற்றும் வீச்சகம் காண்க.",
+  "options": null,
+  "seen_in": [
+   "midterm1 2026 tirupathur Q11"
+  ]
+ },
+ {
+  "id": "ta-97c1319c",
+  "why": "read as unclear: தத்தின் -> வட்டத்தின்",
+  "text": "$3$ செ.மீ ஆரமுள்ள வட்ட த্ত்தின் மையத்திலிருந்து $5$ செ.மீ தொலைவில் உள்ள ஒரு புள்ளியிலிருந்து வட்டத்திற்கு வரையப்பட்ட தொடுகோட்டின் நீளம்",
+  "options": [
+   "$6$ செ.மீ",
+   "$5$ செ.மீ",
+   "$8$ செ.மீ",
+   "$4$ செ.மீ"
+  ],
+  "seen_in": [
+   "midterm2 2023 தூத்துக்குடி Q2",
+   "midterm2 2023 unknown Q2",
+   "revision 2026 erode Q8"
+  ]
+ },
+ {
+  "id": "ta-2f3a56cd",
+  "why": "marks = 3",
+  "text": "$a_{ij} = \\frac{|3i - 4j|}{4}, m = 3, n = 4$ என இருக்கும் உறுப்புகளைக் கொண்ட mxn வரிசை உடைய $A = [a_{ij}]$ அணிகளை உருவாக்குக.",
+  "options": null,
+  "seen_in": [
+   "midterm2 2024 unknown Q17",
+   "midterm2 2024 unknown Q17"
+  ]
+ },
+ {
+  "id": "ta-54028b2c",
+  "why": "marks = 3",
+  "text": "$(-2, -3), (3, 2), (-1, -8)$ என்ற உச்சிப்புள்ளிகளைக் கொண்ட முக்கோணத்தின் பரப்பைக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "midterm2 2024 unknown Q18",
+   "midterm2 2024 unknown Q18"
+  ]
+ },
+ {
+  "id": "ta-b0a1fe0a",
+  "why": "marks = 3",
+  "text": "$5\\hat{i} + 3\\hat{j} + 4\\hat{k}$ மற்றும் $6\\hat{i} - 8\\hat{j} - \\hat{k}$ ஆகிய வெக்டர்களுக்கு இடைப்பட்ட கோணத்தைக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "midterm2 2024 unknown Q19",
+   "midterm2 2024 unknown Q19"
+  ]
+ },
+ {
+  "id": "ta-474c577d",
+  "why": "marks = 3",
+  "text": "கணக்கிடுக: $\\lim_{x \\to 1} \\frac{\\sqrt{x} - 1}{x - 1}$",
+  "options": null,
+  "seen_in": [
+   "midterm2 2024 unknown Q20",
+   "midterm2 2024 unknown Q20"
+  ]
+ },
+ {
+  "id": "ta-f994efa7",
+  "why": "marks = 3",
+  "text": "பின்வருவனவற்றின் மதிப்பைக் காண்க: $\\lim_{x \\to 0} \\frac{\\tan 2x}{x}$",
+  "options": null,
+  "seen_in": [
+   "midterm2 2024 unknown Q21",
+   "midterm2 2024 unknown Q21"
+  ]
+ },
+ {
+  "id": "ta-59059e5b",
+  "why": "marks = 3",
+  "text": "$\\vec{a}$ மற்றும் $\\vec{b}$ என்ற ஏதேனும் இரு வெக்டர்களுக்கு $|\\vec{a} \\times \\vec{b}|^2 + (\\vec{a} \\cdot \\vec{b})^2 = |\\vec{a}|^2 |\\vec{b}|^2$ என நிரூபிக்க.",
+  "options": null,
+  "seen_in": [
+   "midterm2 2024 unknown Q22",
+   "midterm2 2024 unknown Q22"
+  ]
+ },
+ {
+  "id": "ta-26972fe6",
+  "why": "read as unclear: Incomplete question text at the end",
+  "text": "$f(x) = \\begin{cases} \\frac{x^4 - 1}{x - 1} & ; x \\neq 1 \\\\ \\alpha & ; x = 1 \\end{cases}$ என வரையறுக்கப்பட்ட சார்பில் $x = 1$ இல் சார்பு தொடர்ச்சியானது எனில்...",
+  "options": null,
+  "seen_in": [
+   "midterm2 2024 unknown Q26",
+   "midterm2 2024 unknown Q26"
+  ]
+ },
+ {
+  "id": "ta-3f3a42d1",
+  "why": "read as unclear: rhs misprinted in paper",
+  "text": "ஆ) $\\begin{vmatrix} 1 & x & x^2 \\\\ x & 1 & x \\\\ x & x & 1 \\end{vmatrix} = 1 - 2x^2 - x^3 - x^2 - 2x$ என நிரூப.",
+  "options": null,
+  "seen_in": [
+   "midterm2 2024 unknown Q23"
+  ]
+ },
+ {
+  "id": "ta-9a97b184",
+  "why": "read as unclear: வரையுது written for வரையறு",
+  "text": "மூலைவிட்ட அணி வரையுது.",
+  "options": null,
+  "seen_in": [
+   "midterm2 2024 krishnagiri Q8",
+   "midterm2 2024 krishnagiri Q8"
+  ]
+ },
+ {
+  "id": "ta-38d47ebd",
+  "why": "read as unclear: 6 செ.மீ P வட்டத்தில் misprinted",
+  "text": "அ) 6 செ.மீ P வட்டத்தில் வட்டத்திற்கு அதன் மையத்திலிருந்து 5 செ.மீ தொலைவில் உள்ள புள்ளி P- லிருந்து இரு தொடுகோடுகள் வரைக . தொடுகோட்டின் நீளங்களைக்கணக்கிடுக. (அல்லது)",
+  "options": null,
+  "seen_in": [
+   "midterm2 2024 krishnagiri Q22",
+   "midterm2 2024 krishnagiri Q22"
+  ]
+ },
+ {
+  "id": "ta-b5353fce",
+  "why": "marks = None",
+  "text": "பின்வருவனவற்றை எடுத்துக்காட்டுகளுடன் வரையறு.\\ni) மூலவிட்ட அணி ($3 \\times 3$)\\nii) திசையிலி அணி ($4 \\times 4$)\\niii) அலகு அணி ($3 \\times 3$)",
+  "options": null,
+  "seen_in": [
+   "midterm2 2024 ranipet Q15"
+  ]
+ },
+ {
+  "id": "ta-46309a97",
+  "why": "marks = 10",
+  "text": "(அ) $4.5$ செ.மீ ஆரமுள்ள வட்டம் வரைக. வட்டத்தின் மீது ஏதேனும் ஒரு புள்ளிக்கு மாற்று வட்டத்துண்டு தத்துவத்தைப் பயன்படுத்தி தொடுகோடு வரைக. (அல்லது)",
+  "options": null,
+  "seen_in": [
+   "midterm2 2024 salem Q24"
+  ]
+ },
+ {
+  "id": "ta-45b7d2e2",
+  "why": "marks = 10",
+  "text": "(ஆ) $4$ செ.மீ ஆரமுள்ள வட்டம் வரைந்து அதன் மையத்திலிருந்து $11$ செ.மீ தொலைவிலுள்ள ஒரு புள்ளியைக் குறித்து அப்புள்ளியிலிருந்து வட்டத்திற்கு இரண்டு தொடுகோடுகள் வரைக:",
+  "options": null,
+  "seen_in": [
+   "midterm2 2024 salem Q24"
+  ]
+ },
+ {
+  "id": "ta-1ef7ac72",
+  "why": "marks = 10",
+  "text": "(அ) $x^2 + x - 12 = 0$ என்ற இருபடிச் சமன்பாட்டின் வரைபடம் வரைந்து தீர்வின் தன்மையைக் காண்க: (அல்லது)",
+  "options": null,
+  "seen_in": [
+   "midterm2 2024 salem Q25",
+   "midterm2 2024 salem Q25"
+  ]
+ },
+ {
+  "id": "ta-5f32fcf7",
+  "why": "read as unclear: Option c in paper is printed as (c) instead of c)",
+  "text": "$A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 3 & 2 & 1 \\end{pmatrix}, B = \\begin{pmatrix} 1 & 0 \\\\ 2 & -1 \\\\ 0 & 2 \\end{pmatrix}$ மற்றும் $C = \\begin{pmatrix} 0 & 1 \\\\ -2 & 5 \\end{pmatrix}$ எனில் பின்வருவனவற்றுள் எவை சரி?\\ni) $AB+C = \\begin{pmatrix} 5 & 5 \\\\ 5 & 5 \\end{pmatrix}$\\nii) $BC = \\begin{pmatrix} 0 & 1 \\\\ 2 & -3 \\\\ -4 & 10 \\end{pmatrix}$\\niii) $BA+C = \\begin{pmatrix} 2 & 5 \\\\ 3 & 0 \\end{pmatrix}$\\niv) $(AB)C = \\begin{pmatrix} -8 & 20 \\\\ -8 & 13 \\end{pmatrix}$",
+  "options": [
+   "(i) மற்றும் (ii) மட்டும்",
+   "(ii) மற்றும் (iii) மட்டும்",
+   "(iii) மற்றும் (iv) மட்டும்",
+   "அனைத்தும்"
+  ],
+  "seen_in": [
+   "midterm2 2024 tirupathur Q3",
+   "midterm2 2024 tirupathur Q3",
+   "revision 2023 tiruvannamalai Q5",
+   "unknown 2026 viluppuram Q10"
+  ]
+ },
+ {
+  "id": "en-cd9cc786",
+  "why": "MCQ with 0 options",
+  "text": "Find the matrix $X$ if $2X + \\begin{pmatrix} 1 & 3 \\ 5 & 7 \\end{pmatrix} = \\begin{pmatrix} 5 & 7 \\ 9 & 5 \\end{pmatrix}$",
+  "options": null,
+  "seen_in": [
+   "midterm2 2026 tiruvallur Q2"
+  ]
+ },
+ {
+  "id": "ta-f4e3ecae",
+  "why": "read as unclear: matrix B and C formatting is slightly messy in print",
+  "text": "$A = \\begin{pmatrix} 1 & 1 & 1 \\\\ 2 & 3 & 2 \\\\ -1 & 3 & -3 \\end{pmatrix}, B = \\begin{pmatrix} -7 & 6 & \\\\ -4 & 2 & \\end{pmatrix}, C = \\begin{pmatrix} -7 & 6 \\\\ 3 & 2 \\end{pmatrix}$ எனில் $A(B + C) = AB + AC$ என்பதைச் சரிபார்க்க:",
+  "options": null,
+  "seen_in": [
+   "midterm2 2026 salem Q23",
+   "revision 2023 tirupathur Q34",
+   "revision 2023 tirupathur Q34",
+   "revision 2025 virudhunagar Q41",
+   "revision 2025 tenkasi Q34"
+  ]
+ },
+ {
+  "id": "en-40102504",
+  "why": "read as unclear: விைக்குறையான printed for விடக் குறையான",
+  "text": "The range of the relation $R=\\{(x, x^2)/x$ is a Prime number less than $13\\}$ is :",
+  "options": [
+   "$\\{2, 3, 5, 7\\}$",
+   "$\\{2, 3, 5, 7, 11\\}$",
+   "$\\{4, 9, 25, 49, 121\\}$",
+   "$\\{1, 4, 9, 25, 49, 121\\}$"
+  ],
+  "seen_in": [
+   "public 2022 state Q2",
+   "public 2025 state Q1",
+   "public 2025 state Q1",
+   "public 2025 state Q1",
+   "revision 2023 unknown Q1"
+  ]
+ },
+ {
+  "id": "ta-4c9cc8b2",
+  "why": "read as unclear: Tamil prints median AD, English prints bisector of angle A meets BC at D such that AD=6cm",
+  "text": "$BC=8$ செ.மீ, $\\angle A=60^\\circ$ மற்றும் $\\text{median } AD=6$ செ.மீ உடைய முக்கோணம் $ABC$ வரைக.",
+  "options": null,
+  "seen_in": [
+   "public 2023 state Q43"
+  ]
+ },
+ {
+  "id": "en-30d30c41",
+  "why": "read as unclear: Tamil prints median AD, English prints bisector of angle A meets BC at D such that AD=6cm",
+  "text": "Draw a triangle $ABC$ of base $BC=8$ cm, $\\angle A=60^\\circ$ and the bisector of $\\angle A$ meets $BC$ at $D$ such that $AD=6$ cm. [Note: the Tamil text has median AD, English has bisector]",
+  "options": null,
+  "seen_in": [
+   "public 2023 state Q43"
+  ]
+ },
+ {
+  "id": "ta-a31e5330",
+  "why": "read as unclear: Tamil and English text mismatch in question 44(a)",
+  "text": "கொடுக்கப்பட்ட அட்டவணைக்கான மதிப்புகளைக் குறித்து $y=x^2-5x-6$-ன் வரைபடம் வரைந்து அதன் மூலம் $x^2-5x-14=0$ என்ற சமன்பாட்டைத் தீர்க்கவும்.",
+  "options": null,
+  "seen_in": [
+   "public 2023 state Q44"
+  ]
+ },
+ {
+  "id": "en-a9a12deb",
+  "why": "read as unclear: Tamil and English text mismatch in question 44(a)",
+  "text": "Varshika drew 6 circles with different sizes. Draw a graph for the relationship between the diameter and circumference (approximately related) of each circle as shown in the table and use it to find the circumference of a circle when its diameter is $6$ cm.\n[Note: Tamil and English questions are different in the printed paper]",
+  "options": null,
+  "seen_in": [
+   "public 2023 state Q44"
+  ]
+ },
+ {
+  "id": "ta-4a884b2c",
+  "why": "read as unclear: Tamil translation differs from English text significantly in this scanned question.",
+  "text": "$\\text{150}$ நபர்கள் பங்குபெறும் ஒரு குடும்ப விழாவில் ஒரு கூம்பு அமைகிறார். கூம்பு வடிவத்தின் அடிப்பகுதி உருளை வடிவிலும் மற்றும் $4$ மீ அடிப்பகுதி பரப்பும் $40$ மீ காற்றும் தேவைப்படுகிறது. கூம்பின் உயரம் மற்றும் உருளையின் உயரம் முறையே $8$ மீ எனில் கூம்பின் உயரம் காண்க.",
+  "options": null,
+  "seen_in": [
+   "public 2023 state Q40"
+  ]
+ },
+ {
+  "id": "en-cac89c12",
+  "why": "read as unclear: Tamil translation differs from English text significantly in this scanned question.",
+  "text": "Arul has to make arrangements for the accommodation of $150$ persons for his family function. For this purpose, he plans to build a big tent which is in the form of a cylinder surmounted by a cone. If the height of the cylindrical portion is $8$ m, total height of the tent is $13$ m and base radius is $56$ m, find the canvas needed to make the tent.",
+  "options": null,
+  "seen_in": [
+   "public 2023 state Q40"
+  ]
+ },
+ {
+  "id": "ta-d2258215",
+  "why": "marks = None",
+  "text": "ஒரு கலங்கரை விளக்கத்தின் உச்சியிலிருந்து எதிரெதிர் பக்கங்களில் உள்ள இரண்டு கப்பல்கள் முறையே $30^\\circ$ மற்றும் $60^\\circ$ இறக்கக் கோணத்தில் பார்க்கப்படுகின்றன. கலங்கரை விளக்கத்தின் உயரம் $h$ மீ. இரு கப்பல்களும் மற்றும் கலங்கரை விளக்கத்தின் அடிபகுதி ஆகியவையும் ஒரே நேர்க்கோட்டில் அமைகின்றன எனில், இரு கப்பல்களுக்கு இடைப்பட்ட தொலைவு $\\frac{4h}{\\sqrt{3}}$ மீ என நிரூபிக்கவும்.",
+  "options": null,
+  "seen_in": [
+   "public 2023 state Q38"
+  ]
+ },
+ {
+  "id": "en-41c610b0",
+  "why": "marks = None",
+  "text": "From the top of a lighthouse, the angle of depression of two ships on the opposite sides of it are observed to be $30^\\circ$ and $60^\\circ$. If the height of the lighthouse is $h$ metres and the line joining the ships passes through the foot of the lighthouse, show that the distance between the ships is $\\frac{4h}{\\sqrt{3}}$ m.",
+  "options": null,
+  "seen_in": [
+   "public 2023 state Q38"
+  ]
+ },
+ {
+  "id": "ta-dc8e286c",
+  "why": "read as unclear: True",
+  "text": "$\\sqrt{2},\\sqrt{8},\\sqrt{18},\\sqrt{32},\\sqrt{50},\\ldots\\ldots$ என்ற தொடர்வரிசை ஒரு கூட்டுத்தொடர்வரிசையா இல்லையா என்பதைச் சோதிக்க. இது ஒரு கூட்டுத்தொடர்வரிசை எனில் அதன் பொது வித்தியாசம் காண்க.",
+  "options": null,
+  "seen_in": [
+   "public 2025 state Q28",
+   "public 2025 state Q28"
+  ]
+ },
+ {
+  "id": "en-33a123c3",
+  "why": "read as unclear: True",
+  "text": "Check whether the sequence $\\sqrt{2},\\sqrt{8},\\sqrt{18},\\sqrt{32},\\sqrt{50},\\ldots\\ldots$ is an A.P or not ? If it is an A.P, then find the common difference.",
+  "options": null,
+  "seen_in": [
+   "public 2025 state Q28",
+   "public 2025 state Q28"
+  ]
+ },
+ {
+  "id": "ta-96696a23",
+  "why": "read as unclear: 300 கி.மீ (question text has typo 300 கி.மீ in marathon problem)",
+  "text": "நிலாங்கு, $12$ கி.மீ தூரத்திற்கான மாரத்தான் ஓட்டத்தில் பங்கேற்றார். அவர் மணிக்கு $12$ கி.மீ வேகத்தில் ஓடி இலக்கை அடைந்தார். அவர் ஓடிய தூரத்திற்கும், அவர் எடுத்துக் கொண்ட நேரத்திற்குமான வரைபடம் வரைக.\n(i) வரைபடத்தைப் பயன்படுத்தி $2$ மணி நேரத்தில் அவர் கடந்த தூரத்தைக் காண்க.\n(ii) $1$ மணி நேரத்தில் அவர் அடைந்த இடத்தை ஆராய்க?\n(iii) $300$ கி.மீ தூரத்தைப் பயணிக்க ஆகும் நேரம் யாது?",
+  "options": null,
+  "seen_in": [
+   "quarterly 2022 kallakurichi Q44"
+  ]
+ },
+ {
+  "id": "ta-1c100a61",
+  "why": "read as unclear: Repetition of question 8 text",
+  "text": "தந்தையின் வயதானது மகனின் வயதைப் போல ஆறு மடங்கும், $7$ வது உறுப்பின் $7$ மடங்கும் சமம், எனில் அக்கூட்டுத் தொடர் வரிசையின் $13$ வது உறுப்பு (Note: The text repeats the question 8 text due to misprint in paper).",
+  "options": null,
+  "seen_in": [
+   "quarterly 2024 dharmapuri Q28"
+  ]
+ },
+ {
+  "id": "ta-640e1cff",
+  "why": "read as unclear: அதிகபரவளையம் printed for அதிபரவளையம்",
+  "text": "ஒரு இருபடிச் சமன்பாட்டின் வரைபடம் ஒரு $\\dots\\dots\\dots$",
+  "options": [
+   "நேர்க்கோடு",
+   "வட்டம்",
+   "பரவளையம்",
+   "அதிகபரவளையம்"
+  ],
+  "seen_in": [
+   "quarterly 2024 kallakurichi Q7"
+  ]
+ },
+ {
+  "id": "ta-b41fc593",
+  "why": "read as unclear: சார்பானது choices have trailing u0bcd due to font",
+  "text": "$f(x) = (x + 1)^{3} - (x - 1)^{3}$ குறிப்பிடும் சார்பானது",
+  "options": [
+   "நேரிய சார்பu0bcd",
+   "ஒரு கனச்சாறுb",
+   "தலைகீழ்ச் சார்பu0bcd",
+   "இருபடிச் சார்பu0bcd"
+  ],
+  "seen_in": [
+   "quarterly 2024 mayiladuthurai Q2"
+  ]
+ },
+ {
+  "id": "ta-9544d8f0",
+  "why": "read as unclear: True",
+  "text": "$1 + 3 + 5 + \\dots + 51$ இன் கூடுதல் காண்க.",
+  "options": null,
+  "seen_in": [
+   "quarterly 2024 mayiladuthurai Q28",
+   "quarterly 2024 mayiladuthurai Q28",
+   "revision 2023 theni Q18"
+  ]
+ },
+ {
+  "id": "ta-6ea1e5d8",
+  "why": "read as unclear: மிலிச் சார்பு (printed as மாறிளி சார்பu or similar)",
+  "text": "$f : \\mathbb{R} \\to \\mathbb{R}$ என்ற சார்பானது $f(x) = ax^2 + bx + c$, ($a \\neq 0$) என வரையறுக்கப்பட்டால் அது ஒரு",
+  "options": [
+   "நேரிய சார்பு",
+   "மிலிச் சார்பு",
+   "இருபடிச் சார்பு",
+   "சமனிச் சார்பு"
+  ],
+  "seen_in": [
+   "quarterly 2025 madurai Q3"
+  ]
+ },
+ {
+  "id": "ta-221d1a13",
+  "why": "read as unclear: لிருந்து misprinted for ிலிருந்து",
+  "text": "$R$ لிருந்து $R$ க்கான $f(x) = 3x - 5$ என வரையறுக்கப்படுகிறது $(2, 4)$ மற்றும் $(1, b)$ எனில் $a, b$ காண்க",
+  "options": null,
+  "seen_in": [
+   "quarterly 2025 theni Q12"
+  ]
+ },
+ {
+  "id": "ta-2f3622fd",
+  "why": "read as unclear: நுடுக்கும் -> நடுக்கும்",
+  "text": "ஒரு காரின் அருகே நடந்து சென்று கொண்டிருக்கும் ஒரு நுடுக்கும் கார்குக்கும் இடையே உள்ள தூரம் $10$ அலகுகள் வரை $Y$ எச்சாகச் சுழ்ந்தால், எந்த நுடு செல்லும் பாதை என்பது",
+  "options": [
+   "$x=10$",
+   "$y=10$",
+   "$x=0$",
+   "$y=0$"
+  ],
+  "seen_in": [
+   "quarterly 2025 karur Q10"
+  ]
+ },
+ {
+  "id": "ta-3d691ba2",
+  "why": "read as unclear: வகுத்தல் algoritmo corrected from printed",
+  "text": "வகுத்தல் algoritmo-ஐப் பயன்படுத்தி $2x^4 + 13x^3 + 27x^2 + 23x + 7, x^3 + 3x^2 + 3x + 1, x^2 + 2x + 1$ ஆகியவற்றின் மீ.பொ.வ. காண்க.",
+  "options": null,
+  "seen_in": [
+   "quarterly 2025 theni Q36"
+  ]
+ },
+ {
+  "id": "ta-a95b2f50",
+  "why": "read as unclear: $\\sin\\theta$ printed at end of equation",
+  "text": "$\\frac{\\cos\\theta}{1 + \\sin\\theta} = \\frac{1}{a^2 - 1}$ எனில் $\\frac{1}{1 + \\sin\\theta} = \\frac{a^2 - 1}{a^2 + 1} = \\sin\\theta$ என்பதை நிரூபிக்கவும்.",
+  "options": null,
+  "seen_in": [
+   "quarterly 2025 tirunelveli Q41"
+  ]
+ },
+ {
+  "id": "ta-9c256d6b",
+  "why": "maths not closed ($)",
+  "text": "கொடுக்கப்பட்ட வரைபடம் $f(x)$-ன் மூலமாக $f(9)=2$ என்பது தெளிவாகிறது.\n$1) f(7)$ மதிப்பு காண்க\n$2) x$-இன் மதிப்பிற்கு $f(x)=1$ ஆகும்?\n$3) படத்தில் (1) சார்பகம் (2) வீச்சகம் காண்க\n$4) f$ என்ற சார்பின் 6-ன் நிழல் உரு என்ன?",
+  "options": null,
+  "seen_in": [
+   "quarterly 2026 pudukkottai Q30"
+  ]
+ },
+ {
+  "id": "ta-110ffca5",
+  "why": "read as unclear: roman numerals in q40 have repetitive text in (ii), (iii), (iv)",
+  "text": "இரண்டு சீரான பகடைகள் முறையே ஒரே நேரத்தில் உருட்டப்படுகின்றன.\n(i) இரு முகங்களின் பெருக்கற்பலன் பகா எண்ணாக கிடைக்க நிகழ்தகவு காண்க.\n(ii) முக மதிப்புகளின் கூடுதல் $1$-க கிடைக்க நிகழ்தகவு காண்க.\n(iii) முக மதிப்புகளின் கூடுதல் $1$ கிடைக்க நிகழ்தகவு காண்க.\n(iv) முக மதிப்புகளின் கூடுதல் $1$ கிடைக்க நிகழ்தகவு காண்க.",
+  "options": null,
+  "seen_in": [
+   "quarterly 2026 madurai Q40"
+  ]
+ },
+ {
+  "id": "ta-87c62dea",
+  "why": "read as unclear: printed '24z' where '24x' may be intended",
+  "text": "$16x^{2}+9y^{2}-24xy+24z-18y+9$ ன் வர்க்கமூலம் காண்க.",
+  "options": null,
+  "seen_in": [
+   "quarterly 2026 unknown Q75"
+  ]
+ },
+ {
+  "id": "ta-0366fd6a",
+  "why": "read as unclear: subpart iv printed as f(1-x) = f(1-x)",
+  "text": "ஒரு சார்பு $f$ ஆனது $f(x)=2x-3$ என வரையறுக்கப்பட்டால் (i) $\\frac{f(0)+f(1)}{2}$ -ஐக் காண்க. (ii) $f(x)=0$ எனில் $x$-ஐக் காண்க. (iii) $f(x)=x$ எனில் $x$-ஐக் காண்க. (iv) $f(1-x)=f(1-x)$ [unclear: misprinted as $f(1-x)=f(1-x)$ or $f(x)=f(1-x)$] எனில் $x$-ஐக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "revision 2024 tiruvallur Q29"
+  ]
+ },
+ {
+  "id": "ta-c22a41db",
+  "why": "read as unclear: mixed with English words sailing and respectively",
+  "text": "இரு கப்பல்கள் கடலில் ஒரு கலங்கரை விளக்கத்தின் இரு பக்கங்களிலும் sailing [unclear: English word printed] செய்கின்றன. இரு கப்பல்களிலிருந்து கலங்கரை விளக்கத்தின் உச்சி காணும் ஏற்றக்கோணங்கள் முறையே $30^\\circ$ மற்றும் $45^\\circ$respectively. [unclear: English word] If the lighthouse is $200\\text{m}$ high, find the distance between the two ships. $(\\sqrt{3}=1.732)$",
+  "options": null,
+  "seen_in": [
+   "revision 2024 tiruvallur Q38"
+  ]
+ },
+ {
+  "id": "ta-9ae84010",
+  "why": "read as unclear: first word printed as উரம்",
+  "text": "উரம் [unclear: misprinted or Tamil translation of A container] $16\\text{ செ.மீ}$ உடைய ஒரு கூம்பின் இடைக்கண்ட வடிவில் அமைந்த கொள்ளளவு ஒன்றின் மேற்புறத் திறந்த நிலையில் உள்ளது. கீழ்ப்புற ஆரம் $8\\text{ செ.மீ}$ மற்றும் மேற்புற ஆரம் $20\\text{ செ.மீ}$ கொண்ட கொள்ளளவில் முழுமையாகப் பால் நிரப்பப்படுகிறது. ஒரு லிட்டர் பாலின் விலை ரூ. $40$ எனில், நிரப்பப்படும் பாலின் மொத்த விலையைக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "revision 2024 tiruvallur Q39"
+  ]
+ },
+ {
+  "id": "ta-d7fb9ede",
+  "why": "read as unclear: mixed with English phrase Find the probability",
+  "text": "ஒரு நாணயம் மூன்று முறை சுண்டப்படுகிறது. Find the probability [unclear: English phrase] of getting exactly two heads or atleast one tail or two consecutive heads.",
+  "options": null,
+  "seen_in": [
+   "revision 2024 tiruvallur Q42"
+  ]
+ },
+ {
+  "id": "ta-a4b91eaf",
+  "why": "marks = 6",
+  "text": "$6$ செ.மீ விட்டமுள்ள வட்டம் வரைந்து வட்டத்தின் மையத்திலிருந்து $8$ செ.மீ தொலைவில் $P$ என்ற புள்ளியைக் குறிக்கவும். அப்புள்ளியிலிருந்து $PA$ மற்றும் $PB$ என்ற இரு தொடுகோடுகள் வரைந்து அவற்றின் நீளங்களை அளவிடுக.",
+  "options": null,
+  "seen_in": [
+   "revision 2021 unknown Q20"
+  ]
+ },
+ {
+  "id": "ta-5a56f76f",
+  "why": "marks = 6",
+  "text": "$4$ செ.மீ ஆரமுள்ள வட்டம் வரைக. வட்டத்தின் மீதுள்ள $L$ என்ற புள்ளி வழியாக மாற்று வட்டத்துண்டு தேற்றத்தைப் பயன்படுத்தி வட்டத்திற்கு தொடுகோடு வரைக.",
+  "options": null,
+  "seen_in": [
+   "revision 2021 unknown Q20"
+  ]
+ },
+ {
+  "id": "ta-0948b871",
+  "why": "marks = 6",
+  "text": "$y = x^2 + 3x - 4$ யின் வரைபடம் வரைந்து அதனைப் பயன்படுத்தி $x^2 + 3x - 4 = 0$ என்ற சமன்பாட்டைத் தீர்க்கவும்.",
+  "options": null,
+  "seen_in": [
+   "revision 2021 unknown Q21"
+  ]
+ },
+ {
+  "id": "ta-a171a8b2",
+  "why": "marks = 6",
+  "text": "$y = 2x^2$ என்ற வரைபடம் வரைக.",
+  "options": null,
+  "seen_in": [
+   "revision 2021 unknown Q21"
+  ]
+ },
+ {
+  "id": "ta-af6ca1d2",
+  "why": "marks = 3",
+  "text": "$A = \\{1, 2, 3, 4\\}$ மற்றும் $B = \\{2, 5, 8, 11, 14\\}$ என்பன இரு கணங்கள் என்க. $f: A \\to B$ எனும் சார்பு $f(x) = 3x - 1$ எனக் கொடுக்கப்பட்டுள்ளது. இச்சார்பினை\n(i) அம்புக்குறி படம்\n(ii) அட்டவணை\n(iii) வரிசச் சோடிகளின் கணம்\n(iv) வரைபடம் ஆகியவற்றால் குறிக்க.",
+  "options": null,
+  "seen_in": [
+   "revision 2019 unknown Q13"
+  ]
+ },
+ {
+  "id": "ta-205d1f64",
+  "why": "marks = 3",
+  "text": "$f: \\mathbb{N} \\to \\mathbb{N}$ என்ற சார்பானது $f(x) = 3x + 2, x \\in \\mathbb{N}$ என வரையறுக்கப்பட்டால்\n(i) $1, 2, 3$-இன் நிழல் உருக்களைக் காண்க\n(ii) 29 மற்றும் 53-இன் முன் உருக்களைக் காண்க.\n(iii) சார்பின் வகையைக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "revision 2019 unknown Q14"
+  ]
+ },
+ {
+  "id": "ta-862fe168",
+  "why": "marks = 3",
+  "text": "$0.40 + 0.43 + 0.46 + ... + 1$ என்ற தொடரின் கூடுதல் காண்க.",
+  "options": null,
+  "seen_in": [
+   "revision 2019 unknown Q15"
+  ]
+ },
+ {
+  "id": "ta-3a1e5de9",
+  "why": "marks = 3",
+  "text": "$1 + 5 + 9 + ...$ என்ற தொடரில் எத்தனை உறுப்புகளைக் கூட்டினால் கூடுதல் 190 கிடைக்கும்?",
+  "options": null,
+  "seen_in": [
+   "revision 2019 unknown Q16"
+  ]
+ },
+ {
+  "id": "ta-8d85cfe8",
+  "why": "marks = 3",
+  "text": "300-க்கும் 600-க்கும் இடையே 7-ஆல் வகுபடும் அனைத்து இயல் எண்களின் கூடுதல் காண்க.",
+  "options": null,
+  "seen_in": [
+   "revision 2019 unknown Q17"
+  ]
+ },
+ {
+  "id": "ta-d33275f3",
+  "why": "marks = 3",
+  "text": "$S_1, S_2, S_3$ என்பன முறையே ஒரு கூட்டுத் தொடர்வரிசையின் முதல் $n, 2n, 3n$ உறுப்புகளின் கூடுதல் ஆகும். $S_3 = 3(S_2 - S_1)$ என நிரூபிக்க.",
+  "options": null,
+  "seen_in": [
+   "revision 2019 unknown Q18"
+  ]
+ },
+ {
+  "id": "ta-c55def98",
+  "why": "marks = 3",
+  "text": "$5 + 55 + 555 + ...$ என்ற தொடர்வரிசையின் முதல் $n$ உறுப்புகளின் கூடுதல் காண்க.",
+  "options": null,
+  "seen_in": [
+   "revision 2019 unknown Q19"
+  ]
+ },
+ {
+  "id": "ta-fe91b695",
+  "why": "MCQ with 0 options",
+  "text": "பின்வரும் இருபடிச் சமன்பாடுகளின் மூலங்கள் மெய் மற்றும் சமம் எனில் '$k$'-ன் மதிப்பைக் காண்க: $Kx^2+(6k+2)x+16=0$",
+  "options": null,
+  "seen_in": [
+   "revision 2024 unknown Q20"
+  ]
+ },
+ {
+  "id": "ta-3b4a1a6e",
+  "why": "maths not closed ($)",
+  "text": "$74^K \\equiv \\underline{\\hspace{1cm}} \\pmod{100}",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "seen_in": [
+   "revision 2025 theni Q3"
+  ]
+ },
+ {
+  "id": "ta-97a9a817",
+  "why": "read as unclear: இதivன்றுமில்லை (இதில் எதுவுமில்லை)",
+  "text": "$(2x-1)^2 = 9$ -யின் தீர்வு",
+  "options": [
+   "-1",
+   "2",
+   "-1, 2",
+   "இதivன்றுமில்லை"
+  ],
+  "seen_in": [
+   "revision 2025 விருதுநகர் Q5"
+  ]
+ },
+ {
+  "id": "ta-a61505ea",
+  "why": "MCQ with 0 options",
+  "text": "$3+1+\\dots$ என்ற தொடரின் கூடுதல் காண்க.",
+  "options": null,
+  "seen_in": [
+   "revision 2025 விருதுநகர் Q17"
+  ]
+ },
+ {
+  "id": "ta-bfae5de8",
+  "why": "read as unclear: options b and c are printed identically as \\sqrt{2}x",
+  "text": "ஒரு கூம்பின் ஆரமும் உயரமும் சமஅளவில் $x$ என இருந்தால், அக்கூம்பின் சாய்வுயரம்",
+  "options": [
+   "$2\\sqrt{x}$",
+   "$\\sqrt{2}x$",
+   "$\\sqrt{2}x$",
+   "$2x$"
+  ],
+  "seen_in": [
+   "revision 2025 விருதுநகர் மாவட்டம் Q12"
+  ]
+ },
+ {
+  "id": "en-eaa44c23",
+  "why": "read as unclear: cube number instead of cube",
+  "text": "A number taken randomly from the series $1$ to $100$. Find the probability that is perfect cube number.",
+  "options": null,
+  "seen_in": [
+   "revision 2023 unknown Q28"
+  ]
+ },
+ {
+  "id": "ta-8dcfee47",
+  "why": "read as unclear: formula has 'a' which is defined implicitly or misprinted from textbook problem.",
+  "text": "$\\frac{\\cos \\theta}{1 + \\sin \\theta} = \\frac{1}{\\sec \\theta - \\tan \\theta} = \\sin \\theta$ என்பதை நிரூபிக்கவும். [Note: printed as $\\frac{\\cos \\theta}{1 + \\sin \\theta} = \\frac{a^2 - 1}{a^2 + 1} = \\sin \\theta$ where $a = \\sec \\theta$ or similar, wait text says $\\frac{\\cos \\theta}{1 + \\sin \\theta} = \\frac{a^2 - 1}{a^2 + 1} = \\sin \\theta$ where $\\frac{a - 1}{a + 1}$? Let's transcribe exact: $\\frac{\\cos \\theta}{1 + \\sin \\theta} = \\frac{a - 1}{a + 1} = \\sin \\theta$ with $\\frac{a^2 - 1}{a^2 + 1}$? Let's check text: $\\frac{\\cos \\theta}{1 + \\sin \\theta} = \\frac{a - 1}{a + 1}$ or $\\frac{a^2 - 1}{a^2 + 1}$? It is $\\frac{\\cos \\theta}{1 + \\sin \\theta} = \\frac{a^2 - 1}{a^2 + 1} = \\sin \\theta$ with $a = \\sec \\theta \\dots$ wait, printed as $\\frac{\\cos \\theta}{1 + \\sin \\theta} = \\frac{a^2 - 1}{a^2 + 1} = \\sin \\theta$ where $\\dots$ let's look closely: $\\frac{\\cos \\theta}{1 + \\sin \\theta} = \\frac{a^2 - 1}{a^2 + 1} = \\sin \\theta$ where $a = \\sec \\theta + \\tan \\theta$. Let's use exact transcription.]",
+  "options": null,
+  "seen_in": [
+   "revision 2025 unknown Q37"
+  ]
+ },
+ {
+  "id": "ta-813658c8",
+  "why": "no chapter",
+  "text": "பரிபாடல் அடியில் ''விசும்பில், இசையில்'' ஆகிய சொற்கள் குறிப்பவை முறையே?",
+  "options": [
+   "வானத்தையும் பாட்டையும்",
+   "வான்வெளியில், பேரொளியில்",
+   "வானத்தில், பூமியையும்",
+   "வானத்தையும் பேரொளியையும்"
+  ],
+  "seen_in": [
+   "revision 2026 erode Q1"
+  ]
+ },
+ {
+  "id": "ta-95963a4f",
+  "why": "no chapter",
+  "text": "இராவீந்திரநாத் தாகூர் .......... மொழியில் எழுதிய கவிதத் தொகுப்பான கீதாஞ்சலியை ...... மொழியில், மொழிபெயர்த்த பிறகுதான் அவருக்கு நோபல் பரிசு கிடைத்தது",
+  "options": [
+   "ஆங்கில, வங்காளம்",
+   "வங்காள, ஆங்கிலம்",
+   "வங்காள, தெலுங்கு",
+   "தெலுங்கு, ஆங்கிலம்"
+  ],
+  "seen_in": [
+   "revision 2026 erode Q2"
+  ]
+ },
+ {
+  "id": "ta-8fac2236",
+  "why": "no chapter",
+  "text": "முதற்பொருள் என்பது",
+  "options": [
+   "கருப்பொருள், உரிப்பொருள்",
+   "நிலமும், பொழுதும்",
+   "கார் காலமும், குளிர்காலமும்",
+   "அகப்பொருள், புறப்பொருள்"
+  ],
+  "seen_in": [
+   "revision 2026 erode Q3"
+  ]
+ },
+ {
+  "id": "ta-72d318e0",
+  "why": "no chapter",
+  "text": "தமிழினத்தை ஒன்றுபடுத்தும் இலக்கியமாக ம.பொ.சி கருதியது .........",
+  "options": [
+   "திருக்குறள்",
+   "புறநானூறு",
+   "கம்பராமாயணம்",
+   "சிலப்பதிகாரம்"
+  ],
+  "seen_in": [
+   "revision 2026 erode Q4"
+  ]
+ },
+ {
+  "id": "ta-ffccb520",
+  "why": "read as unclear: அறியவமற்ற நதி (அறியப்படாத நதி); no chapter",
+  "text": "வண்ணதாசனுக்குச் சாாகித்திய அகாதமி விருது பெற்றுத் தந்த நூல் எது?",
+  "options": [
+   "ஒரு சிறு இசை",
+   "முன்பின்",
+   "அறியவமற்ற நதி",
+   "உயரப்பறத்தல்"
+  ],
+  "seen_in": [
+   "revision 2026 erode Q5"
+  ]
+ },
+ {
+  "id": "ta-990e7f88",
+  "why": "no chapter",
+  "text": "இட்டலிப்பூ என்று அழைக்கப்படுவது",
+  "options": [
+   "வெட்சி",
+   "வஞ்சி",
+   "காஞ்சி",
+   "கரந்தை"
+  ],
+  "seen_in": [
+   "revision 2026 erode Q6"
+  ]
+ },
+ {
+  "id": "ta-e25a0ab6",
+  "why": "no chapter",
+  "text": "உலகம் என்பது ஐம்பெரும் பூதங்களால் ஆனது என்கிறார் ...",
+  "options": [
+   "ஔவையார்",
+   "கம்பர்",
+   "தொல்காப்பியர்",
+   "திருவள்ளுவர்"
+  ],
+  "seen_in": [
+   "revision 2026 erode Q7"
+  ]
+ },
+ {
+  "id": "ta-57d2374e",
+  "why": "no chapter",
+  "text": "இடைக்காடாரின் பாடலை இகழ்ந்தவர் ........ இடைக்காடனாரிடம் அன்பு வைத்தவர்....",
+  "options": [
+   "அமைச்சர், மன்னன்",
+   "அமைச்சர், இறைவன்",
+   "இறைவன், மன்னன்",
+   "மன்னன், இறைவன்"
+  ],
+  "seen_in": [
+   "revision 2026 erode Q8"
+  ]
+ },
+ {
+  "id": "ta-986ef84c",
+  "why": "no chapter",
+  "text": "இருநாட்டு அரசர்களும் தும்பைப் பூவைச் சூடிப் போரிடுவதன் காரணம் ..........",
+  "options": [
+   "நாட்டைக் கைப்பற்றல்",
+   "ஆநிரை கவர்த்தல்",
+   "வலிமையை நிலை நாட்டம்",
+   "கோட்டையை முற்றுகையிடல்"
+  ],
+  "seen_in": [
+   "revision 2026 erode Q9"
+  ]
+ },
+ {
+  "id": "ta-749a2225",
+  "why": "no chapter",
+  "text": "மேன்மை தரும் அறம் என்பது",
+  "options": [
+   "கைம்மாறு கருதாமல் அறம் செய்வது",
+   "மறுபிறப்பில் பயன்பெறலாம் என்ற நோக்கில் அறம் செய்வது",
+   "புகழ் கருதி அறம் செய்வது",
+   "பதில்வி பெறவதற்காக அறம் செய்வது"
+  ],
+  "seen_in": [
+   "revision 2026 erode Q10"
+  ]
+ },
+ {
+  "id": "ta-da2640df",
+  "why": "no chapter",
+  "text": "நாகூர் ரூமியின் புகழ் பெற்ற நாவல் ..........",
+  "options": [
+   "நதியின் கால்கள்",
+   "குமுதம்",
+   "கணையாலி",
+   "கப்பலுக்குப் போன மச்சான்"
+  ],
+  "seen_in": [
+   "revision 2026 erode Q11"
+  ]
+ },
+ {
+  "id": "ta-c76625e6",
+  "why": "no chapter",
+  "text": "இப்பாடல் இடம் பெற்றுள்ள நூல் எது?",
+  "options": [
+   "முத்தொள்ளாயிரம்",
+   "சிலப்பதிகாரம்",
+   "திருவிளையாடற்புராணம்",
+   "கம்பராமாயணம்"
+  ],
+  "seen_in": [
+   "revision 2026 erode Q12"
+  ]
+ },
+ {
+  "id": "ta-e2ee67e2",
+  "why": "no chapter",
+  "text": "கொல்யானை - இலக்கணக்குறிப்பு",
+  "options": [
+   "இருபெயரொட்டுப் பண்புத்தொகை",
+   "பண்புத்தொகை",
+   "வினைத்தொகை",
+   "உவமைத்தொகை"
+  ],
+  "seen_in": [
+   "revision 2026 erode Q13"
+  ]
+ },
+ {
+  "id": "ta-4944887e",
+  "why": "no chapter",
+  "text": "'நாவலோ' என்பதன் பொருள்",
+  "options": [
+   "நாவால் உரைத்தல்",
+   "பாடுதல்",
+   "சங்கு",
+   "நாள் வாழ்க"
+  ],
+  "seen_in": [
+   "revision 2026 erode Q14"
+  ]
+ },
+ {
+  "id": "ta-02929d39",
+  "why": "no chapter",
+  "text": "இப்பாடலில் இடம் பெற்றுள்ள அடி எதுகை சொற்கள்",
+  "options": [
+   "காவல் - களத்து",
+   "நாவலோ - நாளோதை",
+   "கொல்யானை - மேலிருந்து",
+   "நல்யானைக் - கோக்கின்னி"
+  ],
+  "seen_in": [
+   "revision 2026 erode Q15"
+  ]
+ },
+ {
+  "id": "ta-e9c516a6",
+  "why": "no chapter",
+  "text": "விடைக்கேற்ற வினாக்கள் அமைக்க\nஅ) சொற்பொழிவுகளைக் கேட்பதன் மூலமாக ம.பொ.சி இலக்கிய அறிவு பெற்றார்.\nஆ) 'மொழிபெயர்த்தல்' என்ற தொடரைத் தொல்காப்பியர் மரபியலில் குறிப்பிட்டுள்ளார்.",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q16"
+  ]
+ },
+ {
+  "id": "ta-74406b81",
+  "why": "no chapter",
+  "text": "விருந்தினரை மகிழ்வூக் கூறும் முகமன் சொற்களை எழுதுக",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q17"
+  ]
+ },
+ {
+  "id": "ta-91b08007",
+  "why": "no chapter",
+  "text": "'செல்வம் பெருகுவதும் வறுமை வந்து சேர்வதும்' எதனால் என்று வள்ளுவர் உரைக்கின்றார்?",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q18"
+  ]
+ },
+ {
+  "id": "ta-6978c865",
+  "why": "no chapter",
+  "text": "பழங்களை விடவும் நுகய்கிப் போனதாக கல்யாணி எதைக் குறிப்பிடுகிறார்?",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q19"
+  ]
+ },
+ {
+  "id": "ta-3a4de0ba",
+  "why": "no chapter",
+  "text": "குறிப்பு வரைக. அவையம்",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q20"
+  ]
+ },
+ {
+  "id": "ta-c3b634d9",
+  "why": "no chapter",
+  "text": "'தறிவு' என முடியும் திருக்குறளை எழுதுக",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q21"
+  ]
+ },
+ {
+  "id": "ta-042cdbd1",
+  "why": "no chapter",
+  "text": "கல்வியும், செல்வமும் பெற்ற பெண்கள் விருந்தும், ஈகையும் செய்வதாகக் கம்பர் குறிப்பிட்டுள்ளார். அடிகோடிட்ட சொற்களை உம்மைத் தொகையாக மாற்றி எழுதுக",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q22"
+  ]
+ },
+ {
+  "id": "ta-9bc631e6",
+  "why": "no chapter",
+  "text": "பகுபத உறுப்பிலக்கணம் தருக : அறையேன்",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q23"
+  ]
+ },
+ {
+  "id": "ta-543f4e68",
+  "why": "no chapter",
+  "text": "தேம், மலர் - இத்தனிமொழிகளுடன் சொற்களைச் சேர்த்துத் தொடர்மொழிகளாக்குக",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q24"
+  ]
+ },
+ {
+  "id": "ta-333882e4",
+  "why": "no chapter",
+  "text": "படிப்போம்; பயன்படுத்துவோம்\nஅ) Tempest ஆ) Charity",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q25"
+  ]
+ },
+ {
+  "id": "ta-e5948af6",
+  "why": "no chapter",
+  "text": "தொடரைப் படித்து விடையை எழுதுக\nஅ) கல்லை ஆகுபெயரில், நெல் ....... ஆகும்\nஆ) குரலில் இருந்து பேச்சு எனில், விரலில் இருந்து ........",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q26"
+  ]
+ },
+ {
+  "id": "ta-6586eeb4",
+  "why": "no chapter",
+  "text": "இரு சொற்களையும் பயன்படுத்தி ஒருதொடர் அமைக்க.\nஅ) கொடு - கோடு ஆ) சிறு - சீறு",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q27"
+  ]
+ },
+ {
+  "id": "ta-96ca4159",
+  "why": "no chapter",
+  "text": "மரபுத்தொடருக்கான பொருள் அறிந்து தொடர் அமைத்து எழுதுக.\nஅ) அள்ளி இறைத்தல் ஆ) மனக்கோட்டை",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q28"
+  ]
+ },
+ {
+  "id": "ta-ea344087",
+  "why": "marks = 3; no chapter",
+  "text": "வாய்மை பற்றி சங்க இலக்கியங்கள் குறிப்பிடும் கருத்துக்கள் யாவை?",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q29"
+  ]
+ },
+ {
+  "id": "ta-79a8b279",
+  "why": "marks = 3; no chapter",
+  "text": "உரைப் பத்தியைப் படித்து பின்வரும் வினாக்களுக்கு விடையளி\nதமிழ் பண்பாட்டில் வாழை இலைக்குத் தனி இடமுண்டு. தலைவாழை இலையில் விருந்தினருக்குஉணவளிப்பது நம் மரபாகக் கருதப்படுகிறது. நம் மக்கள் வாழை இலையில் மருத்துவப் பயன்களை அன்றே அறிந்திருந்தனர். உண்பவரின் மனமறிந்து உணவு வகைகளைப் பரிமாறுவர்.",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q30"
+  ]
+ },
+ {
+  "id": "ta-1b138e90",
+  "why": "marks = 3; no chapter",
+  "text": "பல துறை வளர்ச்சிக்கு மொழிபெயர்ப்பு எவ்வாறு பயன்படுகிறது?",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q31"
+  ]
+ },
+ {
+  "id": "ta-9bd07487",
+  "why": "marks = 3; no chapter",
+  "text": "சேர, சோழ, பாண்டி நாட்டிவ வளங்களை-முத்தொள்ளாயிரம் வழி விளக்குக.",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q32"
+  ]
+ },
+ {
+  "id": "ta-4968f585",
+  "why": "marks = 3; no chapter",
+  "text": "'உள்வாய் வார்த்தை உடம்புொடாது' - இடம்குட்டிப் பொருள் விளக்குக.\n(அல்லது)\n'அள்ளல் பழனத்து' எனத் தொடங்கும் முத்தொள்ளாயிரப் பாடல்",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q33"
+  ]
+ },
+ {
+  "id": "ta-9c49d77b",
+  "why": "marks = 3; no chapter",
+  "text": "அடிபிறாமல் எழுதுக\nஅ) 'விருந்தினனாக' எனத்தொடங்கும் காசிக்காண்டப் பாடல்\n(அல்லது)\nஆ) 'அள்ளல் பழனத்து' எனத்தொடங்கும் முத்தொள்ளாயிரப் பாடல்",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q34"
+  ]
+ },
+ {
+  "id": "ta-99791368",
+  "why": "marks = 3; no chapter",
+  "text": "வகுப்பறையில் ஆசிரியர் மாணவர்களிடம் சுற்றுச்சூழல் பற்றிய பாடலைப் பாடிக்காட்டினார். இதை மாணவர்கள் கவனமாகக் கேட்டடினர். மாணவர் சில வினாக்களைக் கேட்டார். ஆசிரியர் குறித்த உங்கள் கருத்துக்களை எழுதி வாருங்கள். நன்றாக எழுதுபவர்களுக்கு பரிசு உள்ளது என்றும் ஆசிரியர் கூறினார்.\nஅடிகோடிட்ட சொற்களுக்கான தொகா நிலைத் தொடர்களைக் கண்டறிக",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q35"
+  ]
+ },
+ {
+  "id": "ta-e01da778",
+  "why": "marks = 3; no chapter",
+  "text": "அ) சொல் பின்வருநிலை அணி விளக்குக\n(அல்லது)\nஆ) வஞ்சப்புகழ்ச்சி அணி விளக்குக",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q36"
+  ]
+ },
+ {
+  "id": "ta-808d149c",
+  "why": "marks = 3; no chapter",
+  "text": "'உலகத்தோடா ஒட்ட ஒழுகல் பலகற்றார்\nகல்லார் அறிவிலாதார்'\n- இக்குறட்பாவை அலகிட்டு வாய்பாடு தருக",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q37"
+  ]
+ },
+ {
+  "id": "ta-bf6ad993",
+  "why": "no chapter",
+  "text": "அ) 'பசித்தவருக்கு உணவிடுதல்' என்ற அறச்செயலும் 'விருந்தினருக்கு உணவிடுதல்' என்ற பண்பாட்டுச் செயலும் ஒப்பிட்டு எழுதுக (அல்லது)\nஆ) கருணையனின் தாய் மறைவிற்கு கிராமத்தார்கள் பூக்கள் போன்ற உவமைகளால் உருவக்க மலர்களைக் குறித்து விவரிக்க",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q38"
+  ]
+ },
+ {
+  "id": "ta-0430c9be",
+  "why": "no chapter",
+  "text": "அ) மாநில அளவில் நடைபெற்ற கலைத்திருவிழாவில் பங்கேற்று, 'கலையரசன்' பட்டம் பெற்ற தோழனைப் பாராட்டி வாழ்த்து மடல் எழுதுக.\n(அல்லது)\nஆ) பள்ளிக்கூடத்தில் நடைபெற்ற பனைமரத்தைப் பற்றிய விழிப்புணர்வு ஒப்படைக் கூட்டத்தில் உமது பங்களிப்புப் பற்றியும் பெற்ற பயன் பற்றியும் நண்பனுக்குக் கடிதம் எழுதுக.",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q39"
+  ]
+ },
+ {
+  "id": "ta-6009850a",
+  "why": "no chapter",
+  "text": "காட்சியாகக் கண்டு கவினுற எழுதுக",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q40"
+  ]
+ },
+ {
+  "id": "ta-5b99ad26",
+  "why": "no chapter",
+  "text": "வீட்டு எண் 10, மூவேந்தர் நகர், மதுரை மாவட்டத்தில் அரசு உயர்நிலைப்பள்ளியில், பத்தாம் வகுப்பில் நிறைவு செய்த கிருஷ்ணன் மகன் திவாகர், மேல்நிலைப் வகுப்பில் விரும்புகிறார். தேர்வர் தன்னை திவாகராகக் கருதி கொடுக்கப்பட்ட மேல்நிலைப் வகுப்புச் சேர்க்கை விண்ணப்பத்தைப் பூர்த்தி செய்க.",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q41"
+  ]
+ },
+ {
+  "id": "ta-5da7c8d6",
+  "why": "no chapter",
+  "text": "அ) மொழிபெயர்க்க\n(i) If you talk to a man in a language he understands, that goes to his head. If you talk to him in his language - it goes to his heart. - Nelson Mandela\n(ii) Language is the road Map of a cultures. It tells you where its people come from and where they are going. - Rita Mae Brown\n(அல்லது)\nஆ) மாணவர் நிலையில் நாம் பின்பற்ற வேண்டிய அறங்களைச் சுட்டிக் காட்டி நல்வழிப்படுத்துக.",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q42"
+  ]
+ },
+ {
+  "id": "ta-cd0857f4",
+  "why": "no chapter",
+  "text": "அ) காற்று மாசுப்பாட்டைத் தடுக்கும் வழிமுறைகளை விவரித்து எழுதுக\n(அல்லது)\nஆ) சங்க இலக்கியங்கள் காட்டும் அறங்கள், 'இன்றைக்கும் தேவையானவையே' என்பதை விவரிக்க",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q43"
+  ]
+ },
+ {
+  "id": "ta-d10c508a",
+  "why": "no chapter",
+  "text": "அ) 'பாய்ச்சல்' கதையில் மையக் கருத்தைக் குறிப்பிட்டுச் சுருக்கி எழுதுக.\n(அல்லது)\nஆ) 'திருப்பூர் குமரன்' கதை உணர்த்தும் வீரமும் தியாகமும் தம் உயிர் போல் நேசிக்கும் பண்பும் விவரிக்க.",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q44"
+  ]
+ },
+ {
+  "id": "ta-a81670a0",
+  "why": "no chapter",
+  "text": "அ) நாட்டு விழாக்கள் - விடுதலைப் போராட்டத்தில் தமிழர்கள் பங்கு - நாட்டின் முன்னേറ്റத்தில் மாணவர் பங்கு - 'மாணவப் பருவமும் தேசப்பற்றும்' என்ற தலைப்பில் கட்டுரை எழுதுக\n(அல்லது)\nஆ) 'சான்றோர் வளர்த்த தமிழ்' என்னும் தலைப்பில் கட்டுரை எழுதுக.",
+  "options": null,
+  "seen_in": [
+   "revision 2026 erode Q45"
+  ]
+ },
+ {
+  "id": "ta-78cc4db9",
+  "why": "marks = None",
+  "text": "$7^{4k} \\equiv$ ___ (மட்டு 100)",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "seen_in": [
+   "revision 2026 madurai Q4"
+  ]
+ },
+ {
+  "id": "ta-baa7df51",
+  "why": "read as unclear: 1215 printed as 1215",
+  "text": "ஒரு பெருக்குத்தொடர் வரிசையின் $9$-வது உறுப்பு $32805$ மற்றும் $2$-வது உறுப்பு $1215$ எனில், $12$-வது உறுப்பைக் காண்க.",
+  "options": null,
+  "seen_in": [
+   "revision 2026 thoothukudi Q19"
+  ]
+ },
+ {
+  "id": "ta-ed434d6e",
+  "why": "read as unclear: algoritrutai printed as algorithm",
+  "text": "யூக்ளிடின் வகுத்தல் algoritrutai பயன்படுத்தி மீ.பொ.வ காண்க. 340 மற்றும் 412",
+  "options": null,
+  "seen_in": [
+   "unittest 2022 viluppuram Q11"
+  ]
+ },
+ {
+  "id": "ta-3fe483c3",
+  "why": "marks = 10",
+  "text": "$QR = 5$ செ.மீ, $\\angle P = 40^{\\circ}$ மற்றும் $\\$P யிலிருந்து $QR$ க்கு வரையப்பட்ட நடுக்கோட்டின் நீளம் $PG = 4.4$ செ.மீ ஆகும் $\\triangle PQR$ வரைக. மேலும் $P$ லிருந்து $QR$ க்கு வரையப்பட்ட குத்துக் கோட்டின் நீளம் காண்க. (அல்லது) $6$ செ.மீ விட்டமுள்ள வட்டம் வரைக. வட்டத்தின் மையத்திலிருந்து $5$ செ.மீ தொலைவிலுள்ள ஒரு புள்ளி குறிக்கவும். அப்புள்ளியிலிருந்து வட்டத்திற்குத் தொடுகோடுகள் வரைந்து, தொடுகோடுகளின் நீளங்களைக் கணக்கிடுக.",
+  "options": null,
+  "seen_in": [
+   "unittest 2022 salem Q22"
+  ]
+ },
+ {
+  "id": "ta-480afaf0",
+  "why": "marks = 10",
+  "text": "$xy = 24, x, y > 0$ என்ற வரைபடம் வரைக. வரைபடத்தைப் பயன்படுத்தி, (i) $x = 3$ எனில் $y$ ஐக் காண்க. (ii) $y = 6$ எனில் $x$ ஐக் காண்க. (அல்லது) $y = x^2 + 3x + 2$ வரைபடம் வரைந்து, அதனைப் பயன்படுத்தி $x^2 + 2x + 1 = 0$ என்ற சமன்பாட்டைத் தீர்க்கவும்.",
+  "options": null,
+  "seen_in": [
+   "unittest 2022 salem Q23"
+  ]
+ },
+ {
+  "id": "ta-eaf6c91b",
+  "why": "read as unclear: x^2 -- 4x + 4 = 0 printed with double minus",
+  "text": "தீர்க்க: $x^2 -- 4x + 4 = 0$.",
+  "options": null,
+  "seen_in": [
+   "unittest 2023 tirunelveli Q19"
+  ]
+ },
+ {
+  "id": "en-629beeb7",
+  "why": "MCQ with 0 options",
+  "text": "If $n(A) = \\{1,3\\}$ and $n(A \\times B) = 6$, then $n(B)$ is",
+  "options": null,
+  "seen_in": [
+   "unittest 2023 unknown Q1"
+  ]
+ },
+ {
+  "id": "ta-ea4040af",
+  "why": "no chapter",
+  "text": "$f(x) = \\frac{1}{x^2 - 5x + 6}$ எனில் $f$-ன் மதிப்பகம்",
+  "options": [
+   "$R - \\{-2, 3\\}$",
+   "$R - \\{3, -2\\}$",
+   "$R - \\{2, 3\\}$",
+   "$R - \\{-2, -3\\}$"
+  ],
+  "seen_in": [
+   "unittest 2026 unknown Q4"
+  ]
+ },
+ {
+  "id": "ta-dd5178fe",
+  "why": "no chapter",
+  "text": "$a_n = \\frac{5n}{n+2}$ எனில் $a_6$ மற்றும் $a_{13}$-ன் மதிப்பு",
+  "options": [
+   "$\\frac{15}{4}, \\frac{13}{3}$",
+   "$\\frac{11}{8}, \\frac{6}{5}$",
+   "$\\frac{15}{3}, \\frac{13}{4}$",
+   "$\\frac{30}{4}, \\frac{65}{3}$"
+  ],
+  "seen_in": [
+   "unittest 2026 unknown Q8"
+  ]
+ },
+ {
+  "id": "ta-ff48a37b",
+  "why": "maths not closed ($)",
+  "text": "முதல் 20 இயல் எண்களின் விலக்க வர்க்கச் சராசரி (a) $32.25$ (b) $44.25$ (c) $33.25$ (d) $30",
+  "options": [
+   "$32.25$",
+   "$44.25$",
+   "$33.25$",
+   "30"
+  ],
+  "seen_in": [
+   "unknown 2026 viluppuram Q75"
+  ]
+ }
+]
