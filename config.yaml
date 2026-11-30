@@ -1,0 +1,56 @@
+# qpaper-bot settings. Edit freely — nothing here needs the AI to be re-run.
+
+standard: 10
+subject: Mathematics
+syllabus_from: 2019          # new Samacheer Kalvi syllabus started 2019-20
+mediums: [english, tamil]
+
+ai:
+  provider: ollama           # ollama (free, local)  |  gemini (paid, later)
+  ollama:
+    host: http://localhost:11434
+    model: gemma3:4b         # ~3.3 GB, fits 8 GB RAM, decent Tamil; alt: qwen2.5:7b (~4.7 GB, better maths, slower)
+    temperature: 0.2
+  gemini:
+    model: gemini-2.5-flash
+    api_key_env: GEMINI_API_KEY   # put the key in ~/.zshrc as: export GEMINI_API_KEY=...
+    temperature: 0.2
+
+extract:                     # step 3: reading papers (page images -> questions)
+  provider: gemini_api       # gemini_api: Gemini API, key in GEMINI_API_KEY (~/.zshrc), no billing set up | claude_cli (uses Claude limits)
+  model: gemini-3.1-flash-lite    # other models the key lists: gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-2.5-pro. For claude_cli: sonnet
+  thinking: low              # Gemini thinking level: low | medium | high (higher = slower, more tokens)
+  timeout_seconds: 900       # longest wait for Gemini to start answering (busy Google took 4-5 min); then the paper waits for the next run
+  max_request_seconds: 1500  # a reply still being written after this long is stopped; its pages are asked again in two halves
+  max_output_tokens: 65536   # the model's longest reply
+  chunk_pages: 0             # 0 = whole paper in one request (fewest requests); 2 = two pages per request
+  triage_model: haiku        # claude_cli only: quick page-1 look
+  max_pages: 12              # a full paper never needs more
+  page_px: 1568              # longest side of each page image
+
+downloader:
+  delay_seconds: 0.5         # min gap between request starts to the same host
+  parallel_per_host: 4       # max requests at once to one host
+  workers_per_site: 6        # posts processed at once per site
+  timeout_seconds: 40
+  max_posts_per_site: 0      # 0 = every matching post
+  recheck_days: 30           # posts checked within this many days are skipped on the next run
+  years: [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
+  # Google Drive's robots.txt asks bots not to download. You asked (26 Nov 2026) to fetch the publicly
+  # shared Drive papers anyway, slowly (one request per delay_seconds). Remove these to respect it again.
+  robots_override_hosts: [drive.google.com, drive.usercontent.google.com, docs.google.com]
+  sites:                     # set enabled: false to skip a site
+    dge:          {enabled: true, type: official, pages: [https://apply1.tndge.org/dge-notification/questbank, https://apply1.tndge.org/dge-notification/samques]}
+    padasalai:    {enabled: true, sitemap: https://www.padasalai.net/sitemap.xml}
+    kalviimayam:  {enabled: true, sitemap: https://www.kalviimayam.com/sitemap.xml}
+    tnstudy:      {enabled: true, sitemap: https://www.tnstudy.in/sitemap.xml}
+    schools360:   {enabled: true, tn_only: true, sitemap: https://www.schools360.in/sitemap_index.xml}
+    aglasem:      {enabled: false, why: "Cloudflare human check - skipped; official DGE papers cover it", sitemap: https://schools.aglasem.com/sitemap.xml}
+
+paper:                       # defaults for the header; override per paper
+  school_name: "Your School Name"
+  test_name: "Unit Test"
+  class_line: "Mathematics - 10th Standard"
+  time: "1½ hours"
+  total_marks: 50
+  tamil_font: "Noto Serif Tamil"
