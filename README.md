@@ -48,3 +48,6 @@ python3 -u downloader/download_papers.py --relabel        # re-check every file 
 - Each request is tried 3 times. A link that fails 3 runs in a row is given up. If the network drops (Mac asleep), it waits up to 60 minutes, then carries on.
 
 **Tools**: `downloader/bin/pdftool` is a tiny macOS PDFKit helper, built from `pdftool.swift` with no installs. It reads PDF text and cuts out page ranges.
+
+## Note: protobuf version
+protobuf is kept at 4.x because mediapipe needs it. Do not upgrade it to 5+ or 6+ without checking mediapipe still works.

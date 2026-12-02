@@ -78,7 +78,7 @@ class Bank:
         if i is None:
             i = len(self.items)
             prefix = "ta" if medium == "tamil" else "en"
-            self.items.append({"id": f"{prefix}-{hashlib.sha1(key.encode()).hexdigest()[:8]}", "medium": medium,
+            self.items.append({"id": f"{prefix}-{hashlib.sha1(key.encode(), usedforsecurity=False).hexdigest()[:8]}", "medium": medium,
                                "text": text, "options": opts, "marks": q.get("marks"), "type": None,
                                "chapter": None, "exercise": None, "sources": [], "times_appeared": 0,
                                "answer": None, "pair": None, "figure": fig, "review": None,

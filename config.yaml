@@ -38,7 +38,7 @@ downloader:
   years: [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
   # Rate-limited request policy for publicly shared examination archives on Google Drive / Docs.
   # Requests are strictly throttled (1 request per delay_seconds) with backoff on any challenge.
-  robots_override_hosts: [drive.google.com, drive.usercontent.google.com, docs.google.com]
+  robots_override_hosts: []
   sites:                     # set enabled: false to skip a site
     dge:          {enabled: true, type: official, pages: [https://apply1.tndge.org/dge-notification/questbank, https://apply1.tndge.org/dge-notification/samques]}
     padasalai:    {enabled: true, sitemap: https://www.padasalai.net/sitemap.xml}

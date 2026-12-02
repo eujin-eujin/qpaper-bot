@@ -101,7 +101,7 @@ def cfg():
 
 
 def paper_id(path):
-    return hashlib.sha1(Path(path).read_bytes()).hexdigest()[:12]
+    return hashlib.sha1(Path(path).read_bytes(), usedforsecurity=False).hexdigest()[:12]
 
 
 def render(pdf, pid, px, max_pages):
